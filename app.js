@@ -423,7 +423,7 @@ if (contactForm) {
 
     if (formStatus) {
       formStatus.hidden = false;
-      formStatus.textContent = `Demo preview: Thanks, ${senderName}! No message was transmitted because this demo has no backend yet—connect via GitHub or LinkedIn above.`;
+      formStatus.textContent = `Demo preview: Thanks, ${senderName}! No message was transmitted because this demo has no backend yet—reach out directly via Email, WhatsApp, LinkedIn, Instagram, or GitHub.`;
     }
     contactForm.reset();
     for (const field of fields) {

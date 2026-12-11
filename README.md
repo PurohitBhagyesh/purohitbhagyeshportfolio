@@ -4,8 +4,11 @@
 
 - **Live Website:** [https://purohitbhagyesh.devs.li](https://purohitbhagyesh.devs.li)
 - **Repository:** [https://github.com/PurohitBhagyesh/purohitbhagyeshportfolio](https://github.com/PurohitBhagyesh/purohitbhagyeshportfolio)
-- **GitHub Profile:** [@PurohitBhagyesh](https://github.com/PurohitBhagyesh)
-- **LinkedIn:** [Bhagyesh Purohit](https://www.linkedin.com/in/bhagyesh-purohit-193766413/)
+- **GitHub:** [@PurohitBhagyesh](https://github.com/PurohitBhagyesh)
+- **LinkedIn:** [linkedin.com/in/purohitbhgyesh](https://www.linkedin.com/in/purohitbhgyesh)
+- **Instagram:** [@purohitshivam23](https://www.instagram.com/purohitshivam23/)
+- **WhatsApp:** [Chat on WhatsApp](https://wa.me/917861965480)
+- **Email:** [purohitunofficialbhagyesh@gmail.com](mailto:purohitunofficialbhagyesh@gmail.com)
 
 ---
 
