@@ -1,13 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#121722"/>
-  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#1c2333" stroke="#d4a853" stroke-opacity="0.28" stroke-width="2"/>
-  <circle cx="980" cy="315" r="145" fill="none" stroke="#d4a853" stroke-opacity="0.32" stroke-width="1.5"/>
-  <ellipse cx="980" cy="315" rx="185" ry="52" fill="none" stroke="#d4a853" stroke-opacity="0.24" stroke-width="1.5" transform="rotate(-18 980 315)"/>
-  <circle cx="980" cy="170" r="5" fill="#f2ede4" fill-opacity="0.7"/>
-  <circle cx="1115" cy="340" r="5" fill="#d4a853" fill-opacity="0.85"/>
-  <circle cx="855" cy="270" r="4" fill="#f2ede4" fill-opacity="0.6"/>
-  <text x="108" y="268" fill="#f2ede4" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-weight="600" font-size="68" letter-spacing="-2">Purohit Bhagyesh</text>
-  <text x="108" y="330" fill="#d4a853" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-weight="500" font-size="34" letter-spacing="-0.5">Software Developer</text>
-  <text x="108" y="395" fill="#c2bcb2" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-weight="400" font-size="26">Web Applications · 3D Interfaces · Python &amp; AI · macOS / Swift</text>
-  <text x="108" y="510" fill="#969188" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22">https://purohitbhagyesh.devs.li</text>
+  <rect width="1200" height="630" fill="#dbe8d8"/>
+  <rect x="640" y="0" width="560" height="630" fill="#01949a"/>
+  <circle cx="920" cy="315" r="150" fill="none" stroke="#dbe8d8" stroke-opacity="0.35" stroke-width="2"/>
+  <ellipse cx="920" cy="315" rx="200" ry="56" fill="none" stroke="#dbe8d8" stroke-opacity="0.3" stroke-width="2" transform="rotate(-18 920 315)"/>
+  <circle cx="920" cy="165" r="6" fill="#dbe8d8"/>
+  <circle cx="1070" cy="345" r="5" fill="#dbe8d8" fill-opacity="0.85"/>
+  <text x="80" y="260" fill="#0f292c" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-weight="600" font-size="60" letter-spacing="-2">Purohit Bhagyesh</text>
+  <text x="80" y="320" fill="#006c72" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-weight="600" font-size="32" letter-spacing="-0.5">Software Developer</text>
+  <text x="80" y="388" fill="#27474a" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-weight="400" font-size="22">Web · 3D Interfaces · Python &amp; AI · macOS</text>
+  <text x="80" y="530" fill="#3d5e61" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">https://purohitbhagyesh.devs.li</text>
 </svg>

@@ -29,13 +29,13 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ---
 
-## Design System (Warm Luxury Apple Aesthetic & 60-30-10 Color Rule)
+## Design System (Mint Green & Teal Blue — Apple 60-30-10 Color Rule)
 
-Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a strict **60-30-10 color rule** (avoiding stark `#000000` black or `#ffffff` white in screen palettes):
+Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a **Mint Green (`#dbe8d8`) & Teal Blue (`#01949a`)** 60-30-10 color palette (no stark `#000000` black or `#ffffff` white in screen palettes):
 
-- **60% Dominant Canvas:** Warm Alabaster `#f4efe6` (Light) / Midnight Slate `#121722` (Dark)
-- **30% Secondary Surfaces & Structural Cards:** `#eae3d6`, `#faf7f2`, `#e4dccd` (Light) / `#171d2b`, `#1c2333`, `#252e42` (Dark)
-- **10% Accent:** Prussian Sapphire `#1b4d89` (Light) / Champagne Gold `#d4a853` (Dark) reserved for primary CTAs, role accent, links, active segmented tabs, and the 3D orbital mesh
+- **60% Dominant Canvas:** Mint Green `#dbe8d8` (Light) / Deep Teal `#072226` (Dark)
+- **30% Secondary Surfaces & Structural Cards:** `#d0e0cc`, `#eef5ec`, `#c5d8c1` (Light) / `#0a2a2f`, `#0e353b`, `#14444b` (Dark)
+- **10% Accent:** Teal Blue `#01949a` / WCAG AA `#006c72` (Light) / `#2fc4ca` (Dark) reserved for primary CTAs, role accent, links, active segmented controls, and the 3D orbital mesh
 - **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, clean top navigation bar, squircle cards, segmented pill controls, macOS window chrome, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -51,9 +51,9 @@ Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/u
 ├── index.html                       # Semantic document structure, landmarks, workbench & modal
 ├── resume.html                      # Printable ATS-friendly web resume
 ├── RESUME.md                        # Markdown resume compiled from GitHub & profile links
-├── styles.css                       # Ink ramp tokens, light-dark() themes, layout & print rules
+├── styles.css                       # Mint Green & Teal Blue 60-30-10 tokens, layout & print rules
 ├── app.js                           # Theme toggle, nav fit observer, workbench tabs, 3D & print
-├── favicon.svg                      # Midnight Slate & Champagne Gold PB SVG favicon
+├── favicon.svg                      # Deep Teal & Mint Green PB SVG favicon
 ├── og-image.svg                     # Open Graph / social preview card (1200x630)
 ├── google5fefb455a4f252a7.html      # Google Search Console site verification file
 ├── robots.txt                       # Search engine crawler directives

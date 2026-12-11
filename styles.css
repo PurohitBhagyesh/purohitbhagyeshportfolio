@@ -1,56 +1,58 @@
 :root {
   /* =========================================================
-     Warm Luxury Apple System — 60-30-10 Color Architecture
-     Light: 60% Warm Alabaster | 30% Soft Ivory & Sand | 10% Prussian Sapphire
-     Dark:  60% Midnight Slate | 30% Elevated Slate    | 10% Champagne Gold
+     Mint Green (#dbe8d8) & Teal Blue (#01949a) — 60-30-10 System
+     Light: 60% Mint Green (#dbe8d8) | 30% Soft Mint Surfaces | 10% Teal Blue
+     Dark:  60% Deep Teal (#072226)  | 30% Elevated Teal      | 10% Mint & Teal
      ========================================================= */
   /* 60% Canvas */
-  --bg-light: #f4efe6;
+  --bg-light: #dbe8d8;
   /* 30% Surfaces */
-  --bg-tint-light: #eae3d6;
-  --surface-light: #faf7f2;
-  --surface-raised-light: #e4dccd;
-  --text-light: #1e2430;
-  --text-secondary-light: #434b5c;
-  --text-muted-light: #5c6475;
-  --hairline-light: rgb(30 36 48 / 0.1);
-  --border-control-light: #706b61;
-  /* 10% Accent (Prussian Sapphire) */
-  --accent-light: #1b4d89;
-  --accent-hover-light: #153d6e;
-  --accent-soft-light: rgb(27 77 137 / 0.11);
-  --btn-primary-bg-light: #1b4d89;
-  --btn-primary-hover-light: #153d6e;
-  --btn-primary-text-light: #faf7f2;
-  --positive-light: #1f6e43;
-  --negative-light: #b42318;
-  --header-bg-light: rgb(244 239 230 / 0.84);
-  --shadow-sm-light: 0 2px 10px rgb(30 36 48 / 0.05);
-  --shadow-lg-light: 0 14px 36px rgb(30 36 48 / 0.09);
+  --bg-tint-light: #d0e0cc;
+  --surface-light: #eef5ec;
+  --surface-raised-light: #c5d8c1;
+  --text-light: #0f292c;
+  --text-secondary-light: #27474a;
+  --text-muted-light: #3d5e61;
+  --hairline-light: rgb(15 41 44 / 0.11);
+  --border-control-light: #4a6d70;
+  /* 10% Accent (Teal Blue #01949a / WCAG AA #006c72) */
+  --accent-brand-light: #01949a;
+  --accent-light: #006c72;
+  --accent-hover-light: #00555a;
+  --accent-soft-light: rgb(1 148 154 / 0.14);
+  --btn-primary-bg-light: #006c72;
+  --btn-primary-hover-light: #00555a;
+  --btn-primary-text-light: #eef5ec;
+  --positive-light: #166534;
+  --negative-light: #9f1239;
+  --header-bg-light: rgb(219 232 216 / 0.86);
+  --shadow-sm-light: 0 2px 10px rgb(15 41 44 / 0.06);
+  --shadow-lg-light: 0 14px 36px rgb(15 41 44 / 0.1);
 
-  /* 60% Canvas (Midnight Slate) */
-  --bg-dark: #121722;
-  /* 30% Surfaces (Elevated Slate) */
-  --bg-tint-dark: #171d2b;
-  --surface-dark: #1c2333;
-  --surface-raised-dark: #252e42;
-  --text-dark: #f2ede4;
-  --text-secondary-dark: #c2bcb2;
-  --text-muted-dark: #969188;
-  --hairline-dark: rgb(242 237 228 / 0.11);
-  --border-control-dark: #6e768a;
-  /* 10% Accent (Champagne Gold) */
-  --accent-dark: #d4a853;
-  --accent-hover-dark: #e2bc6f;
-  --accent-soft-dark: rgb(212 168 83 / 0.14);
-  --btn-primary-bg-dark: #d4a853;
-  --btn-primary-hover-dark: #e2bc6f;
-  --btn-primary-text-dark: #121722;
-  --positive-dark: #58c28a;
-  --negative-dark: #e87266;
-  --header-bg-dark: rgb(18 23 34 / 0.82);
-  --shadow-sm-dark: 0 2px 12px rgb(10 14 22 / 0.28);
-  --shadow-lg-dark: 0 16px 40px rgb(10 14 22 / 0.45);
+  /* 60% Canvas (Deep Teal Ocean) */
+  --bg-dark: #072226;
+  /* 30% Surfaces (Elevated Teal) */
+  --bg-tint-dark: #0a2a2f;
+  --surface-dark: #0e353b;
+  --surface-raised-dark: #14444b;
+  --text-dark: #dbe8d8;
+  --text-secondary-dark: #b4cbb1;
+  --text-muted-dark: #8fb098;
+  --hairline-dark: rgb(219 232 216 / 0.12);
+  --border-control-dark: #4b7f84;
+  /* 10% Accent (Teal Blue) */
+  --accent-brand-dark: #01949a;
+  --accent-dark: #2fc4ca;
+  --accent-hover-dark: #54d8dd;
+  --accent-soft-dark: rgb(47 196 202 / 0.16);
+  --btn-primary-bg-dark: #2fc4ca;
+  --btn-primary-hover-dark: #54d8dd;
+  --btn-primary-text-dark: #072226;
+  --positive-dark: #4ade80;
+  --negative-dark: #fb7185;
+  --header-bg-dark: rgb(7 34 38 / 0.84);
+  --shadow-sm-dark: 0 2px 12px rgb(3 15 17 / 0.3);
+  --shadow-lg-dark: 0 16px 40px rgb(3 15 17 / 0.48);
 
   /* Fallbacks for browsers without light-dark() */
   --bg: var(--bg-light);
