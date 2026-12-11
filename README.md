@@ -24,6 +24,7 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 - **Light & Dark Theme Support:** System-first `color-scheme: light dark` using CSS `light-dark()` tokens on an Ink neutral ramp, FOUC prevention, and an accessible two-state theme override toggle.
 - **Featured Projects & Interactive Filtering:** Showcases real public repositories across Web, Python & AI, and macOS / Swift with category filters and a native `<dialog>` quick-preview modal.
 - **Capabilities & Toolkit:** Overview of core engineering areas (Web applications, Python & AI workflows, Native macOS apps).
+- **Full Printable Resume:** Dedicated [resume.html](resume.html) (`https://purohitbhagyesh.devs.li/resume.html`) and [RESUME.md](RESUME.md) compiled from verified GitHub repositories and social profiles, with print-to-PDF styling.
 - **Contact:** Direct links for Email, WhatsApp, LinkedIn, GitHub, and Instagram plus an accessible contact form with validation and `mailto:` handoff.
 
 ---
@@ -46,8 +47,10 @@ This workspace includes the [`unslop`](.agents/skills/unslop/SKILL.md) skill imp
 │   └── skills/
 │       └── unslop/                  # Imported unslop skill (SKILL.md, references/, scripts/)
 ├── index.html                       # Semantic document structure, landmarks, workbench & modal
-├── styles.css                       # Ink ramp tokens, light-dark() themes, layout & motion rules
-├── app.js                           # Theme toggle, nav fit observer, workbench tabs, filters & modal
+├── resume.html                      # Printable ATS-friendly web resume
+├── RESUME.md                        # Markdown resume compiled from GitHub & profile links
+├── styles.css                       # Ink ramp tokens, light-dark() themes, layout & print rules
+├── app.js                           # Theme toggle, nav fit observer, workbench tabs, 3D & print
 ├── favicon.svg                      # Flat PB monogram SVG favicon
 ├── google5fefb455a4f252a7.html      # Google Search Console site verification file
 └── README.md                        # Project documentation

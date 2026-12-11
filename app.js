@@ -721,3 +721,10 @@ if (contactForm) {
     }
   });
 }
+
+/* =========================================================
+   8. Resume Print-to-PDF Button
+   ========================================================= */
+document.getElementById("print-resume")?.addEventListener("click", () => {
+  window.print();
+});
