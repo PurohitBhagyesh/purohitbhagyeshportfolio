@@ -57,11 +57,11 @@ Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/u
 ├── CONTRIBUTING.md                  # Contribution guidelines & design checklist
 ├── SECURITY.md                      # Responsible vulnerability reporting policy
 ├── CODE_OF_CONDUCT.md               # Contributor Covenant Code of Conduct
-├── index.html                       # Semantic document structure, landmarks, workbench & modal
+├── index.html                       # Semantic document structure, landmarks, 3D stage & modal
 ├── resume.html                      # Printable ATS-friendly web resume
 ├── RESUME.md                        # Markdown resume compiled from GitHub & profile links
 ├── styles.css                       # 50/50 Nude & Mist Blue tokens, layout & print rules
-├── app.js                           # Theme toggle, nav fit observer, workbench tabs, 3D & print
+├── app.js                           # Theme toggle, nav fit observer, filters, 3D & print
 ├── favicon.svg                      # Espresso-Slate & Nude PB SVG favicon
 ├── og-image.svg                     # Open Graph / social preview card (1200x630)
 ├── google5fefb455a4f252a7.html      # Google Search Console site verification file

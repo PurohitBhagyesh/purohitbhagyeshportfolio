@@ -452,7 +452,7 @@ body {
 }
 
 /* =========================================================
-   Hero & Workbench Moment
+   Hero & 3D Spatial Stage
    ========================================================= */
 .hero {
   padding-block: clamp(3rem, 6dvw, 6rem);
@@ -1173,7 +1173,7 @@ body {
 /* Forced Colors Mode */
 @media (forced-colors: active) {
   .site-header,
-  .workbench,
+  .hero-stage,
   .pillar-card,
   .project-card,
   .skill-group,
