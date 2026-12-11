@@ -18,9 +18,9 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ### Features
 
-- **Header & 3D Hero Workbench:** Features **Purohit Bhagyesh** · **Software Developer** in the sticky site header and hero section, paired with an interactive 3D geodesic lattice canvas (drag-to-orbit, pause/play, reset view) and a 3D-tilting **Shipped Software Workbench** (`OpenLid`, `SynapseLab`, `AnimeSenpai`).
+- **Header & 3D Hero Workbench:** Features **Purohit Bhagyesh** · **Software Developer** in the site header and hero section, paired with an interactive 3D geodesic lattice canvas (drag-to-orbit, pause/play, reset view) and a 3D-tilting **Shipped Software Workbench** (`OpenLid`, `SynapseLab`, `AnimeSenpai`).
 - **3D Surface Depth:** Capability, project, and toolkit cards respond to pointer hover with subtle CSS `perspective` 3D tilt while respecting `prefers-reduced-motion`.
-- **Adaptive Navigation & Scrollspy:** Single semantic `<nav>` landmark that switches seamlessly between an inline header bar and a native `popover="auto"` menu with CSS Anchor Positioning fallback and active-section tracking.
+- **Adaptive Navigation:** Single semantic `<nav>` landmark that switches seamlessly between an inline header bar and a native `popover="auto"` menu with CSS Anchor Positioning fallback.
 - **Light & Dark Theme Support:** System-first `color-scheme: light dark` using CSS `light-dark()` tokens on an Ink neutral ramp, FOUC prevention, and an accessible two-state theme override toggle.
 - **Featured Projects & Interactive Filtering:** Showcases real public repositories across Web, Python & AI, and macOS / Swift with category filters and a native `<dialog>` quick-preview modal.
 - **Capabilities & Toolkit:** Overview of core engineering areas (Web applications, Python & AI workflows, Native macOS apps).
@@ -36,7 +36,7 @@ Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/u
 - **60% Dominant Canvas:** Warm Alabaster `#f4efe6` (Light) / Midnight Slate `#121722` (Dark)
 - **30% Secondary Surfaces & Structural Cards:** `#eae3d6`, `#faf7f2`, `#e4dccd` (Light) / `#171d2b`, `#1c2333`, `#252e42` (Dark)
 - **10% Accent:** Prussian Sapphire `#1b4d89` (Light) / Champagne Gold `#d4a853` (Dark) reserved for primary CTAs, role accent, links, active segmented tabs, and the 3D orbital mesh
-- **Apple Surfaces & Typography:** SF Pro system font stack paired with SF/JetBrains Mono, translucent `saturate(180%) blur(20px)` sticky navigation bar, squircle cards, segmented pill controls, macOS window chrome, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
+- **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, clean top navigation bar, squircle cards, segmented pill controls, macOS window chrome, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---

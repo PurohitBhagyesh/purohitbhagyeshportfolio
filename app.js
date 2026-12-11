@@ -160,44 +160,7 @@ for (const tab of wbTabs) {
 }
 
 /* =========================================================
-   4. Scrollspy (Native scroll-target-group + IntersectionObserver fallback)
-   ========================================================= */
-const navLinks = Array.from(document.querySelectorAll('.site-menu a[href^="#"]'));
-const trackedSections = Array.from(document.querySelectorAll("main section[id]"));
-
-if (CSS.supports("scroll-target-group: auto")) {
-  const syncAriaCurrent = () => {
-    const currentLink = document.querySelector(".site-menu a:target-current");
-    for (const link of navLinks) {
-      link.setAttribute("aria-current", link === currentLink ? "true" : "false");
-    }
-  };
-  syncAriaCurrent();
-  document.addEventListener("scrollend", syncAriaCurrent);
-} else if (navLinks.length > 0 && trackedSections.length > 0) {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) {
-          const id = entry.target.getAttribute("id");
-          for (const link of navLinks) {
-            const isActive = link.getAttribute("href") === `#${id}`;
-            link.classList.toggle("target-current", isActive);
-            link.setAttribute("aria-current", isActive ? "true" : "false");
-          }
-        }
-      }
-    },
-    { rootMargin: "-45% 0px -45% 0px", threshold: 0 }
-  );
-
-  for (const section of trackedSections) {
-    observer.observe(section);
-  }
-}
-
-/* =========================================================
-   5. Project Filtering & Native <dialog> Quick Preview
+   4. Project Filtering & Native <dialog> Quick Preview
    ========================================================= */
 const filterChips = Array.from(document.querySelectorAll(".filter-chip"));
 const projectCards = Array.from(document.querySelectorAll(".project-card"));
