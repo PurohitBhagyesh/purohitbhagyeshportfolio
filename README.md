@@ -18,7 +18,7 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ### Features
 
-- **Header & 3D Hero Workbench:** Features **Purohit Bhagyesh** · **Software Developer** in the site header and hero section, paired with an interactive 3D geodesic lattice canvas (drag-to-orbit, pause/play, reset view) and a 3D-tilting **Shipped Software Workbench** (`OpenLid`, `SynapseLab`, `AnimeSenpai`).
+- **Header & 3D Hero Stage:** Features **Purohit Bhagyesh** · **Software Developer** in the site header and hero section, paired with an interactive 3D geodesic lattice canvas on the right half of the hero split.
 - **3D Surface Depth:** Capability, project, and toolkit cards respond to pointer hover with subtle CSS `perspective` 3D tilt while respecting `prefers-reduced-motion`.
 - **Adaptive Navigation:** Single semantic `<nav>` landmark that switches seamlessly between an inline header bar and a native `popover="auto"` menu with CSS Anchor Positioning fallback.
 - **Light & Dark Theme Support:** System-first `color-scheme: light dark` using CSS `light-dark()` tokens on an Ink neutral ramp, FOUC prevention, and an accessible two-state theme override toggle.
@@ -35,7 +35,7 @@ Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/u
 
 - **50% Mist Blue:** `#e3e8e9` (Light) / `#1b2226` (Dark) — Header, Hero content, Projects, Contact, and Resume canvas
 - **50% Nude:** `#bca88e` (Light) / `#2a231b` (Dark) — Hero 3D stage, About, Skills, and Footer bands
-- **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, seamless tonal section transitions without horizontal divider lines, squircle cards, segmented pill controls, macOS window chrome, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
+- **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, seamless tonal section transitions without horizontal divider lines, squircle cards, segmented pill controls, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---

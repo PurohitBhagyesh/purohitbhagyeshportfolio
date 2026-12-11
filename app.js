@@ -103,64 +103,7 @@ if (siteHeader && headerInner && siteMenu) {
 }
 
 /* =========================================================
-   3. Hero Interactive Workbench Switcher
-   ========================================================= */
-const WORKBENCH_ITEMS = {
-  openlid: {
-    domain: "openlid.devs.li",
-    href: "https://openlid.devs.li",
-    platform: "macOS · Swift · Homebrew",
-    purpose: "Keep MacBooks running cleanly with the lid closed without an external display",
-    state: "HTTP 200 · Public",
-    repo: "https://github.com/PurohitBhagyesh/openlid"
-  },
-  synapselab: {
-    domain: "synapselab.devs.li",
-    href: "https://synapselab.devs.li/",
-    platform: "Web · 3D Visualizer · Python",
-    purpose: "Interactive neural network visualizer and live Python code lab with zero dependencies",
-    state: "HTTP 200 · Public",
-    repo: "https://github.com/PurohitBhagyesh/synapselab"
-  },
-  animesenpai: {
-    domain: "animesenpai.online",
-    href: "https://www.animesenpai.online/",
-    platform: "TypeScript · GraphQL · AniList",
-    purpose: "Ad-free anime discovery catalog, seasonal tracker, and personal watchlist",
-    state: "HTTP 200 · Public",
-    repo: "https://github.com/PurohitBhagyesh/anime-watch-recommendation"
-  }
-};
-
-const wbTabs = Array.from(document.querySelectorAll(".wb-tab"));
-const wbDomain = document.getElementById("wb-domain");
-const wbPlatform = document.getElementById("wb-platform");
-const wbPurpose = document.getElementById("wb-purpose");
-const wbState = document.getElementById("wb-state");
-const wbRepo = document.getElementById("wb-repo");
-
-for (const tab of wbTabs) {
-  tab.addEventListener("click", () => {
-    const key = tab.dataset.wb;
-    const item = WORKBENCH_ITEMS[key];
-    if (!item) return;
-
-    for (const btn of wbTabs) {
-      btn.setAttribute("aria-selected", btn === tab ? "true" : "false");
-    }
-    if (wbDomain) {
-      wbDomain.textContent = item.domain;
-      wbDomain.href = item.href;
-    }
-    if (wbPlatform) wbPlatform.textContent = item.platform;
-    if (wbPurpose) wbPurpose.textContent = item.purpose;
-    if (wbState) wbState.textContent = item.state;
-    if (wbRepo) wbRepo.href = item.repo;
-  });
-}
-
-/* =========================================================
-   4. Project Filtering & Native <dialog> Quick Preview
+   3. Project Filtering & Native <dialog> Quick Preview
    ========================================================= */
 const filterChips = Array.from(document.querySelectorAll(".filter-chip"));
 const projectCards = Array.from(document.querySelectorAll(".project-card"));
@@ -350,20 +293,16 @@ dialog?.addEventListener("click", (event) => {
 });
 
 /* =========================================================
-   6. Interactive 3D Geodesic Mesh & Surface Tilt Engine
+   4. Interactive 3D Geodesic Mesh & Surface Tilt Engine
    ========================================================= */
 const heroStage = document.getElementById("hero-stage");
 const canvas3d = document.getElementById("scene-3d");
-const workbench3d = document.getElementById("workbench-3d");
-const toggle3dBtn = document.getElementById("toggle-3d-motion");
-const reset3dBtn = document.getElementById("reset-3d-view");
 const motionReduced = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 if (heroStage && canvas3d) {
   const ctx = canvas3d.getContext("2d");
   const phi = (1 + Math.sqrt(5)) / 2;
 
-  // Normalized icosahedron vertices + subdivided edge midpoints for a 3D lattice
   const rawVerts = [
     [-1, phi, 0], [1, phi, 0], [-1, -phi, 0], [1, -phi, 0],
     [0, -1, phi], [0, 1, phi], [0, -1, -phi], [0, 1, -phi],
@@ -395,7 +334,6 @@ if (heroStage && canvas3d) {
     addEdge(c, a);
   }
 
-  // Add tilted equatorial orbital ring points
   const ringStart = rawVerts.length;
   const ringCount = 24;
   for (let i = 0; i < ringCount; i++) {
@@ -406,17 +344,9 @@ if (heroStage && canvas3d) {
 
   let rotX = 0.42;
   let rotY = 0.55;
-  let isPlaying = !motionReduced.matches;
   let isDragging = false;
   let lastX = 0;
   let lastY = 0;
-  let rafId = 0;
-
-  const updateToggleLabel = () => {
-    if (toggle3dBtn) {
-      toggle3dBtn.textContent = isPlaying ? "Pause 3D" : "Play 3D";
-    }
-  };
 
   const resizeCanvas = () => {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -437,12 +367,12 @@ if (heroStage && canvas3d) {
     const y2 = vy * cosX - z1 * sinX;
     const z2 = vy * sinX + z1 * cosX;
 
-    const scaleBase = Math.min(width, height) * 0.36;
+    const scaleBase = Math.min(width, height) * 0.44;
     const fov = 3.2;
     const perspective = fov / (fov + z2 + 1.4);
     return {
       x: width * 0.5 + x1 * scaleBase * perspective,
-      y: height * 0.48 + y2 * scaleBase * perspective,
+      y: height * 0.5 + y2 * scaleBase * perspective,
       z: z2,
       p: perspective
     };
@@ -470,9 +400,9 @@ if (heroStage && canvas3d) {
       .sort((u, v) => v.depth - u.depth);
 
     for (const edge of sortedEdges) {
-      const alpha = Math.max(0.08, Math.min(0.42, 0.28 - edge.depth * 0.1));
+      const alpha = Math.max(0.14, Math.min(0.65, 0.42 - edge.depth * 0.14));
       ctx.strokeStyle = `rgba(${lineRgb}, ${alpha.toFixed(3)})`;
-      ctx.lineWidth = edge.depth < 0 ? 1.35 : 0.9;
+      ctx.lineWidth = edge.depth < 0 ? 1.5 : 1;
       ctx.beginPath();
       ctx.moveTo(edge.a.x, edge.a.y);
       ctx.lineTo(edge.b.x, edge.b.y);
@@ -481,8 +411,8 @@ if (heroStage && canvas3d) {
 
     for (let i = 0; i < ringStart; i++) {
       const pt = projected[i];
-      const alpha = Math.max(0.2, Math.min(0.65, 0.45 - pt.z * 0.14));
-      const r = Math.max(1.8, 3.2 * pt.p);
+      const alpha = Math.max(0.28, Math.min(0.78, 0.54 - pt.z * 0.16));
+      const r = Math.max(2, 3.6 * pt.p);
       ctx.fillStyle = `rgba(${nodeRgb}, ${alpha.toFixed(3)})`;
       ctx.beginPath();
       ctx.arc(pt.x, pt.y, r, 0, Math.PI * 2);
@@ -490,29 +420,8 @@ if (heroStage && canvas3d) {
     }
   };
 
-  const tick = () => {
-    if (isPlaying && !isDragging) {
-      rotY += 0.0045;
-      rotX += 0.0018;
-    }
-    drawFrame();
-    if (isPlaying) {
-      rafId = requestAnimationFrame(tick);
-    }
-  };
-
-  const startLoop = () => {
-    cancelAnimationFrame(rafId);
-    if (isPlaying) {
-      rafId = requestAnimationFrame(tick);
-    } else {
-      drawFrame();
-    }
-  };
-
   resizeCanvas();
-  updateToggleLabel();
-  startLoop();
+  drawFrame();
 
   new ResizeObserver(() => {
     resizeCanvas();
@@ -524,7 +433,6 @@ if (heroStage && canvas3d) {
   });
 
   heroStage.addEventListener("pointerdown", (event) => {
-    if (event.target.closest("a, button")) return;
     isDragging = true;
     lastX = event.clientX;
     lastY = event.clientY;
@@ -537,17 +445,16 @@ if (heroStage && canvas3d) {
       const dy = event.clientY - lastY;
       lastX = event.clientX;
       lastY = event.clientY;
-      rotY += dx * 0.008;
-      rotX += dy * 0.008;
-      if (!isPlaying) drawFrame();
-    }
-
-    if (workbench3d && !motionReduced.matches && window.matchMedia("(hover: hover)").matches) {
-      const rect = workbench3d.getBoundingClientRect();
-      const nx = Math.max(-1, Math.min(1, ((event.clientX - rect.left) / rect.width - 0.5) * 2));
-      const ny = Math.max(-1, Math.min(1, ((event.clientY - rect.top) / rect.height - 0.5) * 2));
-      workbench3d.style.setProperty("--wb-rx", `${(-ny * 3.5).toFixed(2)}deg`);
-      workbench3d.style.setProperty("--wb-ry", `${(nx * 4).toFixed(2)}deg`);
+      rotY += dx * 0.009;
+      rotX += dy * 0.009;
+      drawFrame();
+    } else if (!motionReduced.matches && window.matchMedia("(hover: hover)").matches) {
+      const rect = heroStage.getBoundingClientRect();
+      const nx = (event.clientX - rect.left) / rect.width - 0.5;
+      const ny = (event.clientY - rect.top) / rect.height - 0.5;
+      rotY = 0.55 + nx * 0.65;
+      rotX = 0.42 + ny * 0.45;
+      drawFrame();
     }
   });
 
@@ -556,25 +463,19 @@ if (heroStage && canvas3d) {
   };
   heroStage.addEventListener("pointerup", endDrag);
   heroStage.addEventListener("pointercancel", endDrag);
-  heroStage.addEventListener("pointerleave", () => {
-    isDragging = false;
-    workbench3d?.style.setProperty("--wb-rx", "0deg");
-    workbench3d?.style.setProperty("--wb-ry", "0deg");
-  });
 
-  toggle3dBtn?.addEventListener("click", () => {
-    isPlaying = !isPlaying;
-    updateToggleLabel();
-    startLoop();
-  });
-
-  reset3dBtn?.addEventListener("click", () => {
-    rotX = 0.42;
-    rotY = 0.55;
-    workbench3d?.style.setProperty("--wb-rx", "0deg");
-    workbench3d?.style.setProperty("--wb-ry", "0deg");
-    drawFrame();
-  });
+  if (!motionReduced.matches) {
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!isDragging) {
+          rotY = 0.55 + window.scrollY * 0.0022;
+          drawFrame();
+        }
+      },
+      { passive: true }
+    );
+  }
 }
 
 // Subtle CSS 3D pointer tilt on surface cards
