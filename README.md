@@ -29,14 +29,13 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ---
 
-## Design System (Nude & Mist Blue — Apple 60-30-10 Color Rule)
+## Design System (50/50 Nude & Mist Blue)
 
-Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a **Nude (`#bca88e`) & Mist Blue (`#e3e8e9`)** 60-30-10 color palette (no stark `#000000` black or `#ffffff` white in screen palettes):
+Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a **50/50 split of Nude (`#bca88e`) and Mist Blue (`#e3e8e9`)** (avoiding stark `#000000` black or `#ffffff` white in screen palettes):
 
-- **60% Dominant Canvas:** Mist Blue `#e3e8e9` (Light) / Warm Espresso-Slate `#1c1a17` (Dark)
-- **30% Secondary Surfaces & Structural Cards:** `#d8dfe1`, `#f1f4f5`, `#d8cbb8` (Light) / `#211e1b`, `#25221e`, `#322d27` (Dark)
-- **10% Accent:** Nude `#bca88e` / WCAG AA Deep Nude `#6d583f` (Light) and `#bca88e` (Dark) reserved for primary CTAs, role accent, links, active segmented controls, and the 3D orbital mesh
-- **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, clean top navigation bar, squircle cards, segmented pill controls, macOS window chrome, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
+- **50% Mist Blue:** `#e3e8e9` (Light) / `#1b2226` (Dark) — Header, Hero content, Projects, Contact, and Resume canvas
+- **50% Nude:** `#bca88e` (Light) / `#2a231b` (Dark) — Hero 3D stage, About, Skills, and Footer bands
+- **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, seamless tonal section transitions without horizontal divider lines, squircle cards, segmented pill controls, macOS window chrome, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
@@ -45,13 +44,23 @@ Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/u
 
 ```text
 .
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md            # Bug report template
+│   │   └── feature_request.md       # Feature request template
+│   └── PULL_REQUEST_TEMPLATE.md     # Pull request checklist
 ├── .agents/
 │   └── skills/
 │       └── unslop/                  # Imported unslop skill (SKILL.md, references/, scripts/)
+├── .gitignore                       # Git ignore rules
+├── LICENSE                          # MIT License (with CC BY 4.0 skill credit note)
+├── CONTRIBUTING.md                  # Contribution guidelines & design checklist
+├── SECURITY.md                      # Responsible vulnerability reporting policy
+├── CODE_OF_CONDUCT.md               # Contributor Covenant Code of Conduct
 ├── index.html                       # Semantic document structure, landmarks, workbench & modal
 ├── resume.html                      # Printable ATS-friendly web resume
 ├── RESUME.md                        # Markdown resume compiled from GitHub & profile links
-├── styles.css                       # Nude & Mist Blue 60-30-10 tokens, layout & print rules
+├── styles.css                       # 50/50 Nude & Mist Blue tokens, layout & print rules
 ├── app.js                           # Theme toggle, nav fit observer, workbench tabs, 3D & print
 ├── favicon.svg                      # Espresso-Slate & Nude PB SVG favicon
 ├── og-image.svg                     # Open Graph / social preview card (1200x630)

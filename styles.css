@@ -1,22 +1,16 @@
 :root {
   /* =========================================================
-     Nude (#bca88e) & Mist Blue (#e3e8e9) — 60-30-10 Color System
-     Light: 60% Mist Blue (#e3e8e9) | 30% Soft Mist & Sand | 10% Deep Nude
-     Dark:  60% Warm Slate (#1c1a17)| 30% Elevated Taupe   | 10% Nude (#bca88e)
+     50/50 Nude (#bca88e) & Mist Blue (#e3e8e9) Color System
+     Alternating 50/50 sections across Light and Dark schemes
      ========================================================= */
-  /* 60% Canvas */
   --bg-light: #e3e8e9;
-  /* 30% Surfaces */
-  --bg-tint-light: #d8dfe1;
   --surface-light: #f1f4f5;
-  --surface-raised-light: #d8cbb8;
+  --surface-raised-light: #d5dde0;
   --text-light: #1e2428;
   --text-secondary-light: #434a4f;
   --text-muted-light: #5b6268;
   --hairline-light: rgb(30 36 40 / 0.11);
   --border-control-light: #6c7276;
-  /* 10% Accent (Nude #bca88e / WCAG AA #6d583f) */
-  --accent-brand-light: #bca88e;
   --accent-light: #6d583f;
   --accent-hover-light: #5a4833;
   --accent-soft-light: rgb(188 168 142 / 0.25);
@@ -25,23 +19,32 @@
   --btn-primary-text-light: #f1f4f5;
   --positive-light: #2d6a4f;
   --negative-light: #9b2c2c;
-  --header-bg-light: rgb(227 232 233 / 0.86);
   --shadow-sm-light: 0 2px 10px rgb(30 36 40 / 0.05);
   --shadow-lg-light: 0 14px 36px rgb(30 36 40 / 0.09);
 
-  /* 60% Canvas (Warm Espresso-Slate) */
-  --bg-dark: #1c1a17;
-  /* 30% Surfaces (Elevated Taupe-Slate) */
-  --bg-tint-dark: #211e1b;
-  --surface-dark: #25221e;
-  --surface-raised-dark: #322d27;
+  /* Nude band tokens (Light) */
+  --nude-bg-light: #bca88e;
+  --nude-surface-light: #d5c6b3;
+  --nude-surface-raised-light: #cbbba4;
+  --nude-text-light: #1c1a17;
+  --nude-text-secondary-light: #2e2923;
+  --nude-text-muted-light: #3b342c;
+  --nude-hairline-light: rgb(28 26 23 / 0.14);
+  --nude-border-control-light: #574b3d;
+  --nude-accent-light: #1e2428;
+  --nude-btn-bg-light: #1e2428;
+  --nude-btn-hover-light: #2f383e;
+  --nude-btn-text-light: #e3e8e9;
+
+  /* Dark Mist-Slate (50%) & Dark Nude-Espresso (50%) */
+  --bg-dark: #1b2226;
+  --surface-dark: #232c31;
+  --surface-raised-dark: #2c373d;
   --text-dark: #e3e8e9;
   --text-secondary-dark: #c5c9ca;
   --text-muted-dark: #9aa0a3;
   --hairline-dark: rgb(227 232 233 / 0.12);
-  --border-control-dark: #7a7670;
-  /* 10% Accent (Exact Nude #bca88e) */
-  --accent-brand-dark: #bca88e;
+  --border-control-dark: #707c82;
   --accent-dark: #bca88e;
   --accent-hover-dark: #cbb9a1;
   --accent-soft-dark: rgb(188 168 142 / 0.18);
@@ -50,13 +53,24 @@
   --btn-primary-text-dark: #1c1a17;
   --positive-dark: #68b684;
   --negative-dark: #e07a7a;
-  --header-bg-dark: rgb(28 26 23 / 0.84);
   --shadow-sm-dark: 0 2px 12px rgb(15 13 11 / 0.3);
   --shadow-lg-dark: 0 16px 40px rgb(15 13 11 / 0.45);
 
+  --nude-bg-dark: #2a231b;
+  --nude-surface-dark: #352c23;
+  --nude-surface-raised-dark: #42372c;
+  --nude-text-dark: #e3e8e9;
+  --nude-text-secondary-dark: #d2c8ba;
+  --nude-text-muted-dark: #b6aa9a;
+  --nude-hairline-dark: rgb(227 232 233 / 0.14);
+  --nude-border-control-dark: #857868;
+  --nude-accent-dark: #bca88e;
+  --nude-btn-bg-dark: #e3e8e9;
+  --nude-btn-hover-dark: #f1f4f5;
+  --nude-btn-text-dark: #1c1a17;
+
   /* Fallbacks for browsers without light-dark() */
   --bg: var(--bg-light);
-  --bg-tint: var(--bg-tint-light);
   --surface: var(--surface-light);
   --surface-raised: var(--surface-raised-light);
   --text: var(--text-light);
@@ -72,13 +86,11 @@
   --btn-primary-text: var(--btn-primary-text-light);
   --positive: var(--positive-light);
   --negative: var(--negative-light);
-  --header-bg: var(--header-bg-light);
   --shadow-sm: var(--shadow-sm-light);
   --shadow-lg: var(--shadow-lg-light);
 
   @media (prefers-color-scheme: dark) {
     --bg: var(--bg-dark);
-    --bg-tint: var(--bg-tint-dark);
     --surface: var(--surface-dark);
     --surface-raised: var(--surface-raised-dark);
     --text: var(--text-dark);
@@ -94,14 +106,12 @@
     --btn-primary-text: var(--btn-primary-text-dark);
     --positive: var(--positive-dark);
     --negative: var(--negative-dark);
-    --header-bg: var(--header-bg-dark);
     --shadow-sm: var(--shadow-sm-dark);
     --shadow-lg: var(--shadow-lg-dark);
   }
 
   @supports (color: light-dark(white, black)) {
     --bg: light-dark(var(--bg-light), var(--bg-dark));
-    --bg-tint: light-dark(var(--bg-tint-light), var(--bg-tint-dark));
     --surface: light-dark(var(--surface-light), var(--surface-dark));
     --surface-raised: light-dark(var(--surface-raised-light), var(--surface-raised-dark));
     --text: light-dark(var(--text-light), var(--text-dark));
@@ -117,7 +127,6 @@
     --btn-primary-text: light-dark(var(--btn-primary-text-light), var(--btn-primary-text-dark));
     --positive: light-dark(var(--positive-light), var(--positive-dark));
     --negative: light-dark(var(--negative-light), var(--negative-dark));
-    --header-bg: light-dark(var(--header-bg-light), var(--header-bg-dark));
     --shadow-sm: light-dark(var(--shadow-sm-light), var(--shadow-sm-dark));
     --shadow-lg: light-dark(var(--shadow-lg-light), var(--shadow-lg-dark));
   }
@@ -544,15 +553,15 @@ body {
   background: var(--surface);
 }
 
-/* 3D Spatial Stage & Workbench preview card */
+/* 3D Spatial Stage & Workbench preview card (Nude half of Hero 50/50 split) */
 .hero-stage {
   position: relative;
   display: grid;
   gap: 0.75rem;
   padding: 1.5rem;
-  border: 1px solid var(--hairline);
   border-radius: var(--radius-panel);
-  background: var(--bg-tint);
+  background: var(--bg);
+  color: var(--text);
   perspective: 1200px;
   overflow: hidden;
   cursor: grab;
@@ -769,8 +778,57 @@ a.wb-val:hover {
   scroll-margin-block-start: 1.5rem;
 }
 
-.section-tinted {
-  background: var(--bg-tint);
+.section-nude {
+  --bg: var(--nude-bg-light);
+  --surface: var(--nude-surface-light);
+  --surface-raised: var(--nude-surface-raised-light);
+  --text: var(--nude-text-light);
+  --text-secondary: var(--nude-text-secondary-light);
+  --text-muted: var(--nude-text-muted-light);
+  --hairline: var(--nude-hairline-light);
+  --border-control: var(--nude-border-control-light);
+  --accent: var(--nude-accent-light);
+  --btn-primary-bg: var(--nude-btn-bg-light);
+  --btn-primary-hover: var(--nude-btn-hover-light);
+  --btn-primary-text: var(--nude-btn-text-light);
+
+  @media (prefers-color-scheme: dark) {
+    --bg: var(--nude-bg-dark);
+    --surface: var(--nude-surface-dark);
+    --surface-raised: var(--nude-surface-raised-dark);
+    --text: var(--nude-text-dark);
+    --text-secondary: var(--nude-text-secondary-dark);
+    --text-muted: var(--nude-text-muted-dark);
+    --hairline: var(--nude-hairline-dark);
+    --border-control: var(--nude-border-control-dark);
+    --accent: var(--nude-accent-dark);
+    --btn-primary-bg: var(--nude-btn-bg-dark);
+    --btn-primary-hover: var(--nude-btn-hover-dark);
+    --btn-primary-text: var(--nude-btn-text-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --bg: light-dark(var(--nude-bg-light), var(--nude-bg-dark));
+    --surface: light-dark(var(--nude-surface-light), var(--nude-surface-dark));
+    --surface-raised: light-dark(var(--nude-surface-raised-light), var(--nude-surface-raised-dark));
+    --text: light-dark(var(--nude-text-light), var(--nude-text-dark));
+    --text-secondary: light-dark(var(--nude-text-secondary-light), var(--nude-text-secondary-dark));
+    --text-muted: light-dark(var(--nude-text-muted-light), var(--nude-text-muted-dark));
+    --hairline: light-dark(var(--nude-hairline-light), var(--nude-hairline-dark));
+    --border-control: light-dark(var(--nude-border-control-light), var(--nude-border-control-dark));
+    --accent: light-dark(var(--nude-accent-light), var(--nude-accent-dark));
+    --btn-primary-bg: light-dark(var(--nude-btn-bg-light), var(--nude-btn-bg-dark));
+    --btn-primary-hover: light-dark(var(--nude-btn-hover-light), var(--nude-btn-hover-dark));
+    --btn-primary-text: light-dark(var(--nude-btn-text-light), var(--nude-btn-text-dark));
+  }
+
+  background: var(--bg);
+  color: var(--text);
+}
+
+.section-mist {
+  background: var(--bg);
+  color: var(--text);
 }
 
 .section-header {
@@ -1167,7 +1225,8 @@ a.wb-val:hover {
    ========================================================= */
 .site-footer {
   padding-block: 2.5rem;
-  background: var(--surface);
+  background: var(--bg);
+  color: var(--text);
 }
 
 .footer-inner {
