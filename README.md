@@ -29,12 +29,14 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ---
 
-## Unslop Skill & Design Direction
+## Design System (Apple Design & 60-30-10 Color Rule)
 
-This workspace includes the [`unslop`](.agents/skills/unslop/SKILL.md) skill imported into [`.agents/skills/unslop/`](.agents/skills/unslop/) for local Antigravity discovery.
+Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a strict **60-30-10 color rule**:
 
-- **Direction:** `calm, technical, exact` — built around a developer workbench aesthetic using the **Ink** neutral ramp, quiet `6–9%` hairlines, `Inter` + `JetBrains Mono` (`400`–`500` weights, tabular figures), `4px` spacing rhythm, nested border radii, and one easing curve (`cubic-bezier(0.22, 1, 0.36, 1)`).
-- **Passes Applied:** Spacing, Color (Ink ramp + single cobalt accent, zero gradients/blobs/glows), Icons (unified `1.5` stroke line icons), Copy (sentence case, plain statements), Typography, Layout (split hero with coded workbench tabs + two hero actions), Details, Visuals (flat `PB` favicon mark), and Motion.
+- **60% Dominant Canvas:** `#fbfbfd` (Light) / `#000000` (Dark)
+- **30% Secondary Surfaces & Structural Cards:** `#f5f5f7`, `#ffffff`, `#e8e8ed` (Light) / `#161617`, `#1d1d1f`, `#2c2c2e` (Dark)
+- **10% Accent (Apple System Blue):** `#0066cc` (Light) / `#2997ff` (Dark) reserved for primary CTAs, role accent, links, active segmented tabs, and the 3D orbital mesh
+- **Apple Surfaces & Typography:** SF Pro system font stack paired with SF/JetBrains Mono, translucent `saturate(180%) blur(20px)` sticky navigation bar, squircle cards, segmented pill controls, macOS window chrome, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---

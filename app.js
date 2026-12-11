@@ -493,8 +493,8 @@ if (heroStage && canvas3d) {
     ctx.clearRect(0, 0, width, height);
 
     const isDark = getEffectiveScheme() === "dark";
-    const lineRgb = isDark ? "96, 165, 250" : "29, 78, 216";
-    const nodeRgb = isDark ? "238, 240, 245" : "17, 24, 39";
+    const lineRgb = isDark ? "41, 151, 255" : "0, 102, 204";
+    const nodeRgb = isDark ? "245, 245, 247" : "29, 29, 31";
 
     const projected = rawVerts.map((v) => project(v, width, height));
 

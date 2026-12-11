@@ -1,44 +1,55 @@
 :root {
-  /* Ink neutral ramp + disciplined cobalt accent (derived from unslop tokens) */
-  --bg-light: #f5f7fa;
-  --bg-tint-light: #eef1f6;
+  /* =========================================================
+     Apple Design System — 60-30-10 Color Architecture
+     60% Dominant canvas | 30% Secondary surfaces | 10% Apple Blue
+     ========================================================= */
+  /* 60% Canvas */
+  --bg-light: #fbfbfd;
+  /* 30% Surfaces */
+  --bg-tint-light: #f5f5f7;
   --surface-light: #ffffff;
-  --surface-raised-light: #eceff4;
-  --text-light: #111827;
-  --text-secondary-light: #4b5565;
-  --text-muted-light: #6b7487;
-  --hairline-light: rgb(17 24 39 / 0.08);
-  --border-control-light: #6b7487;
-  --accent-light: #1d4ed8;
-  --accent-hover-light: #1e40af;
-  --accent-soft-light: rgb(29 78 216 / 0.09);
-  --btn-primary-bg-light: #111827;
-  --btn-primary-hover-light: #1f2937;
+  --surface-raised-light: #e8e8ed;
+  --text-light: #1d1d1f;
+  --text-secondary-light: #424245;
+  --text-muted-light: #6e6e73;
+  --hairline-light: rgb(29 29 31 / 0.09);
+  --border-control-light: #86868b;
+  /* 10% Accent (Apple System Blue) */
+  --accent-light: #0066cc;
+  --accent-hover-light: #0055b3;
+  --accent-soft-light: rgb(0 102 204 / 0.1);
+  --btn-primary-bg-light: #0066cc;
+  --btn-primary-hover-light: #0055b3;
   --btn-primary-text-light: #ffffff;
-  --positive-light: #16a34a;
-  --negative-light: #dc2626;
-  --shadow-sm-light: 0 1px 2px rgb(0 0 0 / 0.05);
-  --shadow-lg-light: 0 8px 24px rgb(0 0 0 / 0.08);
+  --positive-light: #1a7f37;
+  --negative-light: #d70015;
+  --header-bg-light: rgb(251 251 253 / 0.82);
+  --shadow-sm-light: 0 2px 10px rgb(0 0 0 / 0.04);
+  --shadow-lg-light: 0 14px 36px rgb(0 0 0 / 0.08);
 
-  --bg-dark: #0b0d14;
-  --bg-tint-dark: #0e111a;
-  --surface-dark: #11141c;
-  --surface-raised-dark: #1a1e28;
-  --text-dark: #eef0f5;
-  --text-secondary-dark: #a3a9b8;
-  --text-muted-dark: #7a8296;
-  --hairline-dark: rgb(238 240 245 / 0.09);
-  --border-control-dark: #6c768e;
-  --accent-dark: #60a5fa;
-  --accent-hover-dark: #93c5fd;
-  --accent-soft-dark: rgb(96 165 250 / 0.12);
-  --btn-primary-bg-dark: #eef0f5;
-  --btn-primary-hover-dark: #ffffff;
-  --btn-primary-text-dark: #0b0d14;
-  --positive-dark: #4cc38a;
-  --negative-dark: #e5484d;
-  --shadow-sm-dark: none;
-  --shadow-lg-dark: none;
+  /* 60% Canvas (Dark) */
+  --bg-dark: #000000;
+  /* 30% Surfaces (Dark) */
+  --bg-tint-dark: #161617;
+  --surface-dark: #1d1d1f;
+  --surface-raised-dark: #2c2c2e;
+  --text-dark: #f5f5f7;
+  --text-secondary-dark: #a1a1a6;
+  --text-muted-dark: #86868b;
+  --hairline-dark: rgb(245 245 247 / 0.11);
+  --border-control-dark: #787880;
+  /* 10% Accent (Apple Dark Blue) */
+  --accent-dark: #2997ff;
+  --accent-hover-dark: #4da9ff;
+  --accent-soft-dark: rgb(41 151 255 / 0.14);
+  --btn-primary-bg-dark: #2997ff;
+  --btn-primary-hover-dark: #4da9ff;
+  --btn-primary-text-dark: #000000;
+  --positive-dark: #30d158;
+  --negative-dark: #ff453a;
+  --header-bg-dark: rgb(22 22 23 / 0.78);
+  --shadow-sm-dark: 0 2px 10px rgb(0 0 0 / 0.24);
+  --shadow-lg-dark: 0 16px 40px rgb(0 0 0 / 0.45);
 
   /* Fallbacks for browsers without light-dark() */
   --bg: var(--bg-light);
@@ -58,6 +69,7 @@
   --btn-primary-text: var(--btn-primary-text-light);
   --positive: var(--positive-light);
   --negative: var(--negative-light);
+  --header-bg: var(--header-bg-light);
   --shadow-sm: var(--shadow-sm-light);
   --shadow-lg: var(--shadow-lg-light);
 
@@ -79,6 +91,7 @@
     --btn-primary-text: var(--btn-primary-text-dark);
     --positive: var(--positive-dark);
     --negative: var(--negative-dark);
+    --header-bg: var(--header-bg-dark);
     --shadow-sm: var(--shadow-sm-dark);
     --shadow-lg: var(--shadow-lg-dark);
   }
@@ -101,6 +114,7 @@
     --btn-primary-text: light-dark(var(--btn-primary-text-light), var(--btn-primary-text-dark));
     --positive: light-dark(var(--positive-light), var(--positive-dark));
     --negative: light-dark(var(--negative-light), var(--negative-dark));
+    --header-bg: light-dark(var(--header-bg-light), var(--header-bg-dark));
     --shadow-sm: light-dark(var(--shadow-sm-light), var(--shadow-sm-dark));
     --shadow-lg: light-dark(var(--shadow-lg-light), var(--shadow-lg-dark));
   }
@@ -109,19 +123,20 @@
   accent-color: var(--accent);
   scrollbar-color: var(--border-control) var(--bg);
 
-  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, monospace;
 
-  /* Radii on nested math: card 16px, control 8px, tag 6px */
-  --radius-tag: 0.375rem;
-  --radius-control: 0.5rem;
-  --radius-card: 1rem;
-  --radius-panel: 1.25rem;
+  /* Apple squircle & pill radii */
+  --radius-tag: 0.5rem;
+  --radius-control: 0.75rem;
+  --radius-card: 1.125rem;
+  --radius-panel: 1.5rem;
+  --radius-pill: 980px;
 
   /* Single easing curve across UI */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --dur-fast: 150ms;
-  --dur-menu: 180ms;
+  --dur-fast: 160ms;
+  --dur-menu: 200ms;
   --dur-enter: 340ms;
 }
 
@@ -212,6 +227,8 @@ body {
   z-index: 40;
   border-block-end: 1px solid var(--hairline);
   background-color: var(--bg);
+  background-color: var(--header-bg);
+  backdrop-filter: saturate(180%) blur(20px);
 }
 
 .site-header.is-measuring * {
@@ -458,25 +475,27 @@ body {
 
 .hero-title {
   margin: 0;
-  font-size: clamp(2.25rem, 1.6rem + 2.5vw, 3.75rem);
-  font-weight: 500;
-  line-height: 1.06;
-  letter-spacing: -0.025em;
+  font-size: clamp(2.5rem, 1.8rem + 2.8vw, 4.25rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-feature-settings: "kern" 1, "liga" 1;
   text-wrap: balance;
 }
 
 .hero-role {
   margin: 0.625rem 0 0;
-  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  font-size: clamp(1.125rem, 1rem + 0.35vw, 1.375rem);
   font-weight: 500;
+  letter-spacing: -0.015em;
   color: var(--accent);
 }
 
 .hero-summary {
-  margin-block: 1.25rem 1.75rem;
+  margin-block: 1.25rem 2rem;
   max-inline-size: 36rem;
   font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
-  line-height: 1.55;
+  line-height: 1.5;
   color: var(--text-secondary);
   text-wrap: pretty;
 }
@@ -493,12 +512,13 @@ body {
   justify-content: center;
   gap: 0.5rem;
   min-block-size: 44px;
-  padding: 0.5rem 1.25rem;
-  border-radius: var(--radius-control);
+  padding: 0.5rem 1.375rem;
+  border-radius: var(--radius-pill);
   border: 1px solid transparent;
   font: inherit;
   font-size: 0.9375rem;
   font-weight: 500;
+  letter-spacing: -0.01em;
   text-decoration: none;
   cursor: pointer;
   transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
@@ -633,12 +653,15 @@ body {
 }
 
 .chrome-dot {
-  inline-size: 0.625rem;
-  block-size: 0.625rem;
+  inline-size: 0.6875rem;
+  block-size: 0.6875rem;
   border-radius: 50%;
   background: var(--text-muted);
-  opacity: 0.45;
 }
+
+.chrome-dot:nth-child(1) { background: #ff5f57; }
+.chrome-dot:nth-child(2) { background: #febc2e; }
+.chrome-dot:nth-child(3) { background: #28c840; }
 
 .workbench-label {
   font-size: 0.75rem;
@@ -652,24 +675,26 @@ body {
 }
 
 .workbench-tabs {
-  display: flex;
+  display: inline-flex;
   gap: 0.25rem;
-  padding: 0.5rem 1rem;
-  border-block-end: 1px solid var(--hairline);
+  margin: 0.75rem 1rem 0;
+  padding: 0.25rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-raised);
 }
 
 .wb-tab {
-  min-block-size: 32px;
+  min-block-size: 30px;
   padding: 0.25rem 0.75rem;
-  border: 1px solid transparent;
-  border-radius: var(--radius-tag);
+  border: 0;
+  border-radius: var(--radius-pill);
   background: transparent;
   color: var(--text-secondary);
   font: inherit;
   font-size: 0.8125rem;
   font-weight: 500;
   cursor: pointer;
-  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
 }
 
 .wb-tab:hover {
@@ -677,10 +702,9 @@ body {
 }
 
 .wb-tab[aria-selected="true"] {
-  background: var(--surface-raised);
-  border-color: var(--hairline);
+  background: var(--surface);
   color: var(--text);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
 }
 
 .workbench-body {
@@ -766,10 +790,10 @@ a.wb-val:hover {
 
 .section-header h2 {
   margin: 0;
-  font-size: clamp(1.75rem, 1.4rem + 1.1vw, 2.25rem);
-  font-weight: 500;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.75rem, 1.4rem + 1.25vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.022em;
   text-wrap: balance;
 }
 
@@ -871,23 +895,27 @@ a.wb-val:hover {
 }
 
 .filter-bar {
-  display: flex;
+  display: inline-flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-pill);
+  background: var(--surface-raised);
 }
 
 .filter-chip {
-  min-block-size: 36px;
-  padding: 0.375rem 0.875rem;
-  border: 1px solid var(--border-control);
-  border-radius: var(--radius-control);
-  background: var(--surface);
+  min-block-size: 34px;
+  padding: 0.375rem 0.9375rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
   color: var(--text-secondary);
   font: inherit;
   font-size: 0.875rem;
   font-weight: 500;
   cursor: pointer;
-  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
 }
 
 .filter-chip:hover {
@@ -895,9 +923,9 @@ a.wb-val:hover {
 }
 
 .filter-chip[aria-pressed="true"] {
-  background: var(--btn-primary-bg);
+  background: var(--accent);
   color: var(--btn-primary-text);
-  border-color: var(--btn-primary-bg);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
 }
 
 .projects-count {
