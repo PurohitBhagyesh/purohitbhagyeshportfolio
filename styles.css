@@ -1,49 +1,47 @@
 :root {
   /* =========================================================
-     Transparent Rolex 3D Glass Tokens + Interactive Koi Pond Water
-     Light: Crystal Spring Water (#dfe9e2) + Ultra-Clear Glass + 3D Beveled Edges
-     Dark:  Nocturnal Evergreen Water (#031810) + Smoked Emerald Glass + Gold 3D Rims
+     Colorless Crystal Water Physics & 3D Optical Glass Tokens
+     Light: Sunlit Clear Water (#e6eef3) + Frosted Crystal Glass + 3D Ice Bevels
+     Dark:  Abyssal Night Water (#061118) + Smoked Water Glass + Specular Crystal Rims
      ========================================================= */
-  --bg: #dfe9e2;
-  --surface: rgb(252 250 245 / 0.24);
-  --surface-alt: rgb(252 250 245 / 0.22);
-  --surface-strong: rgb(252 250 245 / 0.40);
-  --surface-raised: rgb(248 245 238 / 0.30);
-  --text: #071f14;
-  --text-secondary: #163829;
-  --text-muted: #2e5141;
-  --hairline: rgb(9 34 23 / 0.14);
-  --border-glass: rgb(254 252 248 / 0.62);
-  --bevel-top: rgb(254 252 248 / 0.88);
-  --bevel-side: rgb(252 250 245 / 0.52);
-  --bevel-bottom: rgb(0 72 42 / 0.24);
-  --border-control: #466355;
-  --accent: #005c36;
-  --accent-hover: #004528;
-  --accent-gold: #6b4e10;
-  --accent-gold-pure: #a37e2c;
-  --accent-soft: rgb(0 96 57 / 0.14);
-  --btn-primary-bg: rgb(0 96 57 / 0.80);
-  --btn-primary-hover: rgb(0 75 44 / 0.90);
-  --btn-primary-text: #f7f5f0;
-  --positive: #005c36;
-  --negative: #9f1239;
-  --glass-blur: blur(14px) saturate(165%);
+  --bg: #e6eef3;
+  --surface: rgb(248 252 255 / 0.16);
+  --surface-strong: rgb(248 252 255 / 0.34);
+  --surface-raised: rgb(242 248 252 / 0.22);
+  --text: #0a151d;
+  --text-secondary: #1a2b36;
+  --text-muted: #334857;
+  --hairline: rgb(10 21 29 / 0.14);
+  --border-glass: rgb(248 252 255 / 0.65);
+  --bevel-top: rgb(250 253 255 / 0.92);
+  --bevel-side: rgb(242 248 252 / 0.56);
+  --bevel-bottom: rgb(14 34 48 / 0.22);
+  --border-control: #3a5060;
+  --accent: #0c202e;
+  --accent-hover: #1a3648;
+  --accent-role: #243847;
+  --accent-soft: rgb(12 32 46 / 0.10);
+  --btn-primary-bg: rgb(14 30 42 / 0.74);
+  --btn-primary-hover: rgb(10 21 29 / 0.88);
+  --btn-primary-text: #eef5fa;
+  --positive: #163242;
+  --negative: #8f2438;
+  --glass-blur: blur(12px) saturate(110%);
   --edge-3d:
-    inset 0 1.5px 0 0 rgb(254 252 248 / 0.90),
-    inset 1.5px 0 0 0 rgb(254 252 248 / 0.52),
-    inset -1.5px 0 0 0 rgb(0 72 42 / 0.10),
-    inset 0 -3px 0 0 rgb(0 72 42 / 0.18),
-    0 2px 0 0 rgb(0 60 36 / 0.12);
+    inset 0 1.5px 0 0 rgb(252 254 255 / 0.92),
+    inset 1.5px 0 0 0 rgb(252 254 255 / 0.54),
+    inset -1.5px 0 0 0 rgb(12 30 44 / 0.10),
+    inset 0 -3px 0 0 rgb(12 30 44 / 0.16),
+    0 2px 0 0 rgb(10 25 36 / 0.12);
   --edge-3d-control:
-    inset 0 1.5px 0 0 rgb(254 252 248 / 0.78),
-    inset 0 -2.5px 0 0 rgb(0 54 32 / 0.22),
-    0 2px 0 0 rgb(0 54 32 / 0.14);
-  --edge-sheen: rgb(254 252 248 / 0.38);
-  --glass-pill-active: rgb(0 96 57 / 0.14);
-  --shadow-sm: 0 12px 28px -6px rgb(7 31 20 / 0.11), 0 4px 10px -2px rgb(7 31 20 / 0.06);
-  --shadow-lg: 0 26px 52px -10px rgb(7 31 20 / 0.19), 0 8px 18px -4px rgb(7 31 20 / 0.09);
-  --backdrop-scrim: rgb(4 28 18 / 0.48);
+    inset 0 1.5px 0 0 rgb(252 254 255 / 0.80),
+    inset 0 -2.5px 0 0 rgb(10 25 36 / 0.20),
+    0 2px 0 0 rgb(10 25 36 / 0.12);
+  --edge-sheen: rgb(252 254 255 / 0.44);
+  --glass-pill-active: rgb(248 252 255 / 0.36);
+  --shadow-sm: 0 12px 28px -6px rgb(10 25 36 / 0.12), 0 4px 10px -2px rgb(10 25 36 / 0.06);
+  --shadow-lg: 0 26px 52px -10px rgb(10 25 36 / 0.20), 0 8px 18px -4px rgb(10 25 36 / 0.09);
+  --backdrop-scrim: rgb(8 20 28 / 0.48);
 
   color-scheme: light dark;
   accent-color: var(--accent);
@@ -68,90 +66,86 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]):not(:has(> head > meta[name="color-scheme"][content="light"])) {
-    --bg: #031810;
-    --surface: rgb(6 34 22 / 0.28);
-    --surface-alt: rgb(8 40 26 / 0.28);
-    --surface-strong: rgb(5 28 19 / 0.48);
-    --surface-raised: rgb(10 48 32 / 0.34);
-    --text: #f5f2eb;
-    --text-secondary: #d2e0d9;
-    --text-muted: #9fb9ac;
-    --hairline: rgb(245 242 235 / 0.16);
-    --border-glass: rgb(201 164 76 / 0.34);
-    --bevel-top: rgb(245 242 235 / 0.34);
-    --bevel-side: rgb(201 164 76 / 0.24);
-    --bevel-bottom: rgb(1 10 6 / 0.72);
-    --border-control: #6c9280;
-    --accent: #d6b25e;
-    --accent-hover: #e5c372;
-    --accent-gold: #d6b25e;
-    --accent-gold-pure: #c9a44c;
-    --accent-soft: rgb(201 164 76 / 0.18);
-    --btn-primary-bg: rgb(201 164 76 / 0.80);
-    --btn-primary-hover: rgb(219 184 99 / 0.92);
-    --btn-primary-text: #041c12;
-    --positive: #4dbd88;
-    --negative: #fb7185;
+    --bg: #061118;
+    --surface: rgb(10 22 31 / 0.22);
+    --surface-strong: rgb(10 22 31 / 0.40);
+    --surface-raised: rgb(18 35 48 / 0.28);
+    --text: #ecf3f8;
+    --text-secondary: #c8d8e3;
+    --text-muted: #94aab9;
+    --hairline: rgb(236 243 248 / 0.16);
+    --border-glass: rgb(232 242 250 / 0.26);
+    --bevel-top: rgb(242 249 255 / 0.38);
+    --bevel-side: rgb(224 238 248 / 0.22);
+    --bevel-bottom: rgb(3 9 14 / 0.72);
+    --border-control: #6c8596;
+    --accent: #e2eef6;
+    --accent-hover: #f4f9fc;
+    --accent-role: #b8cbd8;
+    --accent-soft: rgb(226 238 246 / 0.14);
+    --btn-primary-bg: rgb(232 242 250 / 0.78);
+    --btn-primary-hover: rgb(244 250 255 / 0.90);
+    --btn-primary-text: #08141c;
+    --positive: #d8e9f5;
+    --negative: #f29ca8;
     --edge-3d:
-      inset 0 1.5px 0 0 rgb(245 242 235 / 0.28),
-      inset 1.5px 0 0 0 rgb(201 164 76 / 0.20),
-      inset -1.5px 0 0 0 rgb(1 10 6 / 0.45),
-      inset 0 -3px 0 0 rgb(1 10 6 / 0.62),
-      0 2.5px 0 0 rgb(2 14 9 / 0.56);
+      inset 0 1.5px 0 0 rgb(242 249 255 / 0.30),
+      inset 1.5px 0 0 0 rgb(232 242 250 / 0.18),
+      inset -1.5px 0 0 0 rgb(3 9 14 / 0.48),
+      inset 0 -3px 0 0 rgb(3 9 14 / 0.62),
+      0 2.5px 0 0 rgb(4 12 18 / 0.56);
     --edge-3d-control:
-      inset 0 1.5px 0 0 rgb(245 242 235 / 0.32),
-      inset 0 -2.5px 0 0 rgb(1 10 6 / 0.52),
-      0 2px 0 0 rgb(2 14 9 / 0.52);
-    --edge-sheen: rgb(201 164 76 / 0.18);
-    --glass-pill-active: rgb(201 164 76 / 0.22);
-    --shadow-sm: 0 14px 32px -6px rgb(1 10 6 / 0.44), 0 4px 12px -2px rgb(1 10 6 / 0.30);
-    --shadow-lg: 0 28px 60px -10px rgb(1 10 6 / 0.65), 0 8px 20px -4px rgb(1 10 6 / 0.42);
-    --backdrop-scrim: rgb(2 14 9 / 0.66);
+      inset 0 1.5px 0 0 rgb(242 249 255 / 0.32),
+      inset 0 -2.5px 0 0 rgb(3 9 14 / 0.52),
+      0 2px 0 0 rgb(4 12 18 / 0.52);
+    --edge-sheen: rgb(236 245 252 / 0.18);
+    --glass-pill-active: rgb(232 242 250 / 0.20);
+    --shadow-sm: 0 14px 32px -6px rgb(2 8 12 / 0.46), 0 4px 12px -2px rgb(2 8 12 / 0.32);
+    --shadow-lg: 0 28px 60px -10px rgb(2 8 12 / 0.68), 0 8px 20px -4px rgb(2 8 12 / 0.44);
+    --backdrop-scrim: rgb(4 12 18 / 0.68);
   }
 }
 
 :root[data-theme="dark"],
 :root:has(> head > meta[name="color-scheme"][content="dark"]) {
   color-scheme: dark;
-  --bg: #031810;
-  --surface: rgb(6 34 22 / 0.28);
-  --surface-alt: rgb(8 40 26 / 0.28);
-  --surface-strong: rgb(5 28 19 / 0.48);
-  --surface-raised: rgb(10 48 32 / 0.34);
-  --text: #f5f2eb;
-  --text-secondary: #d2e0d9;
-  --text-muted: #9fb9ac;
-  --hairline: rgb(245 242 235 / 0.16);
-  --border-glass: rgb(201 164 76 / 0.34);
-  --bevel-top: rgb(245 242 235 / 0.34);
-  --bevel-side: rgb(201 164 76 / 0.24);
-  --bevel-bottom: rgb(1 10 6 / 0.72);
-  --border-control: #6c9280;
-  --accent: #d6b25e;
-  --accent-hover: #e5c372;
-  --accent-gold: #d6b25e;
-  --accent-gold-pure: #c9a44c;
-  --accent-soft: rgb(201 164 76 / 0.18);
-  --btn-primary-bg: rgb(201 164 76 / 0.80);
-  --btn-primary-hover: rgb(219 184 99 / 0.92);
-  --btn-primary-text: #041c12;
-  --positive: #4dbd88;
-  --negative: #fb7185;
+  --bg: #061118;
+  --surface: rgb(10 22 31 / 0.22);
+  --surface-strong: rgb(10 22 31 / 0.40);
+  --surface-raised: rgb(18 35 48 / 0.28);
+  --text: #ecf3f8;
+  --text-secondary: #c8d8e3;
+  --text-muted: #94aab9;
+  --hairline: rgb(236 243 248 / 0.16);
+  --border-glass: rgb(232 242 250 / 0.26);
+  --bevel-top: rgb(242 249 255 / 0.38);
+  --bevel-side: rgb(224 238 248 / 0.22);
+  --bevel-bottom: rgb(3 9 14 / 0.72);
+  --border-control: #6c8596;
+  --accent: #e2eef6;
+  --accent-hover: #f4f9fc;
+  --accent-role: #b8cbd8;
+  --accent-soft: rgb(226 238 246 / 0.14);
+  --btn-primary-bg: rgb(232 242 250 / 0.78);
+  --btn-primary-hover: rgb(244 250 255 / 0.90);
+  --btn-primary-text: #08141c;
+  --positive: #d8e9f5;
+  --negative: #f29ca8;
   --edge-3d:
-    inset 0 1.5px 0 0 rgb(245 242 235 / 0.28),
-    inset 1.5px 0 0 0 rgb(201 164 76 / 0.20),
-    inset -1.5px 0 0 0 rgb(1 10 6 / 0.45),
-    inset 0 -3px 0 0 rgb(1 10 6 / 0.62),
-    0 2.5px 0 0 rgb(2 14 9 / 0.56);
+    inset 0 1.5px 0 0 rgb(242 249 255 / 0.30),
+    inset 1.5px 0 0 0 rgb(232 242 250 / 0.18),
+    inset -1.5px 0 0 0 rgb(3 9 14 / 0.48),
+    inset 0 -3px 0 0 rgb(3 9 14 / 0.62),
+    0 2.5px 0 0 rgb(4 12 18 / 0.56);
   --edge-3d-control:
-    inset 0 1.5px 0 0 rgb(245 242 235 / 0.32),
-    inset 0 -2.5px 0 0 rgb(1 10 6 / 0.52),
-    0 2px 0 0 rgb(2 14 9 / 0.52);
-  --edge-sheen: rgb(201 164 76 / 0.18);
-  --glass-pill-active: rgb(201 164 76 / 0.22);
-  --shadow-sm: 0 14px 32px -6px rgb(1 10 6 / 0.44), 0 4px 12px -2px rgb(1 10 6 / 0.30);
-  --shadow-lg: 0 28px 60px -10px rgb(1 10 6 / 0.65), 0 8px 20px -4px rgb(1 10 6 / 0.42);
-  --backdrop-scrim: rgb(2 14 9 / 0.66);
+    inset 0 1.5px 0 0 rgb(242 249 255 / 0.32),
+    inset 0 -2.5px 0 0 rgb(3 9 14 / 0.52),
+    0 2px 0 0 rgb(4 12 18 / 0.52);
+  --edge-sheen: rgb(236 245 252 / 0.18);
+  --glass-pill-active: rgb(232 242 250 / 0.20);
+  --shadow-sm: 0 14px 32px -6px rgb(2 8 12 / 0.46), 0 4px 12px -2px rgb(2 8 12 / 0.32);
+  --shadow-lg: 0 28px 60px -10px rgb(2 8 12 / 0.68), 0 8px 20px -4px rgb(2 8 12 / 0.44);
+  --backdrop-scrim: rgb(4 12 18 / 0.68);
 }
 
 :root[data-theme="light"],
@@ -532,7 +526,7 @@ main,
   font-size: clamp(1.125rem, 1rem + 0.5vw, 1.5625rem);
   font-weight: 500;
   letter-spacing: -0.016em;
-  color: var(--accent-gold);
+  color: var(--accent-role);
 }
 
 .hero-summary {
@@ -727,7 +721,7 @@ main,
   .pillar-card:hover,
   .skill-group:hover,
   .project-card:hover {
-    border-color: var(--accent-gold);
+    border-color: var(--bevel-top);
     border-top-color: var(--bevel-top);
     box-shadow: var(--shadow-lg), var(--edge-3d);
     translate: 0 -3px;
@@ -1018,7 +1012,7 @@ main,
 
 .contact-links a:hover {
   background: var(--surface-raised);
-  border-color: var(--accent-gold);
+  border-color: var(--bevel-top);
 }
 
 .contact-label {
@@ -1094,7 +1088,7 @@ main,
   background: var(--surface);
   backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
-  box-shadow: inset 0 2px 5px rgb(4 28 18 / 0.14), 0 1px 0 var(--bevel-top);
+  box-shadow: inset 0 2px 5px rgb(10 21 29 / 0.14), 0 1px 0 var(--bevel-top);
   color: var(--text);
   transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
 }

@@ -2,10 +2,10 @@
 
 > Personal portfolio and interactive web resume for **Purohit Bhagyesh (Software Developer)**, live at [https://purohitbhagyesh.devs.li](https://purohitbhagyesh.devs.li) and refined with the imported [`unslop`](.agents/skills/unslop/SKILL.md) craft workflow.
 
-[![Live Site](https://img.shields.io/badge/Live-purohitbhagyesh.devs.li-006039?style=flat-square)](https://purohitbhagyesh.devs.li)
-[![Resume](https://img.shields.io/badge/Resume-Online%20%26%20PDF-7a5b18?style=flat-square)](https://purohitbhagyesh.devs.li/resume.html)
-[![Zero Dependencies](https://img.shields.io/badge/Stack-HTML5%20%C2%B7%20CSS3%20%C2%B7%20ES6%2B-041c12?style=flat-square)](#overview)
-[![License: MIT](https://img.shields.io/badge/License-MIT-c9a44c?style=flat-square)](LICENSE)
+[![Live Site](https://img.shields.io/badge/Live-purohitbhagyesh.devs.li-0c202e?style=flat-square)](https://purohitbhagyesh.devs.li)
+[![Resume](https://img.shields.io/badge/Resume-Online%20%26%20PDF-243847?style=flat-square)](https://purohitbhagyesh.devs.li/resume.html)
+[![Zero Dependencies](https://img.shields.io/badge/Stack-HTML5%20%C2%B7%20CSS3%20%C2%B7%20ES6%2B-061118?style=flat-square)](#overview)
+[![License: MIT](https://img.shields.io/badge/License-MIT-3a5060?style=flat-square)](LICENSE)
 
 ## Connect
 
@@ -25,8 +25,8 @@ A zero-dependency personal portfolio and print-ready resume engineered with sema
 
 ### Key Capabilities
 
-- **Interactive Koi Pond & Rippling Water Canvas:** Full-viewport `<canvas id="pond-bg">` inspired by classic mobile live water wallpapers—rendering articulated multi-segment Koi fish, flowing fins, riverbed depth, drifting sunlit/moonlit caustics, cursor wake ripples, and tap/click splash physics that scatter nearby fish. Automatically renders a static accessible scene when `prefers-reduced-motion` is enabled and pauses in hidden tabs.
-- **Transparent 3D-Edged Glass UI:** All sections and chrome float cleanly over the interactive pond with translucent blurred glass (`backdrop-filter: blur(14px) saturate(165%)`), sculpted 3D chamfered bevel borders (`--bevel-top`, `--bevel-side`, `--bevel-bottom`, `--edge-3d`), tactile control press depth, and pointer-tracked surface tilt + edge sheen.
+- **2D Water Wave Physics & Real Koi Pond Background:** Full-viewport `<canvas id="pond-bg">` powered by a 2D shallow-water height-field wave equation solver (`bufPrev` / `bufCurr`) over an imported river-pebble texture (`assets/water-bed.jpg`). Real top-down Koi sprites (`assets/koi-kohaku.png`, `assets/koi-platinum.png`, `assets/koi-silver.png`) swim via 14-segment spine deformation, inject tail-fin wakes, optically bend under wave gradients, and scatter smoothly when tapped or clicked—with a static `prefers-reduced-motion` fallback.
+- **Colorless 3D-Edged Crystal Glass UI:** Removes colored UI accents in favor of pure colorless optical water transparency (`backdrop-filter: blur(12px) saturate(110%)`), sculpted 3D ice-glass bevel rims (`--bevel-top`, `--bevel-side`, `--bevel-bottom`, `--edge-3d`), tactile control press depth, and pointer-tracked surface tilt + edge sheen.
 - **Synchronized Light & Dark Modes:** Pre-paint FOUC script and two-state theme toggle sync both `<meta name="color-scheme">` and `html[data-theme]` plus live `prefers-color-scheme` changes across Safari, Chrome, and Firefox.
 - **Mobile-First Responsive Layout:** Adaptive `ResizeObserver` header pill (`is-wide` inline links vs. native `popover="auto"` drawer), symmetrical 2×2 filter grid on small viewports, vertical contact link stacking under `32rem`, generous viewport-scaled rhythm, and `100%` keyboard accessibility.
 - **Full ATS-Friendly Resume:** Dedicated [resume.html](resume.html) and [RESUME.md](RESUME.md) with structured JSON-LD schema and monochrome `@media print` paper styling.
@@ -46,16 +46,16 @@ A zero-dependency personal portfolio and print-ready resume engineered with sema
 
 ---
 
-## Design System (Rolex Palette + Transparent 3D Glass)
+## Design System (Colorless Crystal Water + 3D Optical Glass)
 
-Built on an Apple-inspired translucent aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) design workflow and a Rolex-inspired color system (without stark `#000000` black or `#ffffff` white in screen palettes):
+Built on a translucent crystal-water Apple interface paired with the [`unslop`](.agents/skills/unslop/SKILL.md) design workflow (without decorative accent paint or stark `#000000` / `#ffffff` screen colors):
 
-| Mode | Pond Floor | Glass Panels | Primary Ink | Accent & CTA |
+| Mode | Optical Pond Base | Glass Panels | Primary Ink | Crystal Controls |
 | :--- | :--- | :--- | :--- | :--- |
-| **Light** | Crystal Ivory-Jade (`#edf2ed`–`#cedfd4`) | Warm Translucent Ivory (`rgb(252 250 245 / 0.24–0.40)`) | Deep Evergreen (`#071f14`) | Rolex Green (`#005c36`) · Heritage Gold (`#6b4e10`) |
-| **Dark** | Nocturnal Evergreen (`#031810`–`#052619`) | Smoked Emerald Glass (`rgb(6 34 22 / 0.28–0.48)`) | Warm Ivory (`#f5f2eb`) | Champagne Gold (`#c9a44c` / `#d6b25e`) |
+| **Light** | Sunlit Clear Water (`#e6eef3` + `water-bed.jpg`) | Clear Crystal Glass (`rgb(248 252 255 / 0.16–0.34)`) | Deep Slate Ink (`#0a151d`) | Deep Water Glass (`rgb(14 30 42 / 0.74)`) |
+| **Dark** | Abyssal Night Water (`#061118` + `water-bed.jpg`) | Smoked Night Glass (`rgb(10 22 31 / 0.22–0.40)`) | Mist Ice Ink (`#ecf3f8`) | Frosted Mist Glass (`rgb(232 242 250 / 0.78)`) |
 
-- **UI Craft Rules:** Zero horizontal divider lines (`border-block`), zero eyebrow labels, SF Pro + SF/JetBrains Mono typography, `44px+` touch targets where interactive, WCAG AA/AAA text contrast over animated water (`5.53:1–17.06:1`), and `cubic-bezier(0.22, 1, 0.36, 1)` transitions.
+- **UI Craft Rules:** Zero horizontal divider lines (`border-block`), zero eyebrow labels, SF Pro + SF/JetBrains Mono typography, `44px+` touch targets where interactive, WCAG AAA contrast over animated water (`12.47:1–15.56:1` primary text), and `cubic-bezier(0.22, 1, 0.36, 1)` transitions.
 - **Attribution:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
@@ -77,12 +77,17 @@ Built on an Apple-inspired translucent aesthetic paired with the [`unslop`](.age
 ├── CONTRIBUTING.md                  # Contribution guidelines & design checklist
 ├── SECURITY.md                      # Responsible vulnerability reporting policy
 ├── CODE_OF_CONDUCT.md               # Contributor Covenant Code of Conduct
+├── assets/
+│   ├── koi-kohaku.png               # Real transparent Kohaku Koi top-down sprite
+│   ├── koi-platinum.png             # Real transparent Platinum Koi top-down sprite
+│   ├── koi-silver.png               # Real transparent Silver Asagi Koi top-down sprite
+│   └── water-bed.jpg                # Real clear spring river-pebble pond texture
 ├── index.html                       # Main portfolio page, JSON-LD, landmarks & preview dialog
 ├── resume.html                      # Printable web resume with monochrome @media print rules
 ├── RESUME.md                        # Markdown resume mirror
-├── styles.css                       # Transparent 3D glass tokens, Rolex palette & mobile layout
-├── app.js                           # Koi pond canvas, theme sync, nav observer, filters & 3D tilt
-├── favicon.svg                      # Rolex Green & Gold PB SVG favicon
+├── styles.css                       # Colorless 3D crystal glass tokens & mobile layout
+├── app.js                           # 2D wave-equation water physics, spine-deformed Koi, nav & tilt
+├── favicon.svg                      # Abyssal Crystal PB SVG favicon
 ├── og-image.svg                     # Open Graph / social preview card (1200x630)
 ├── google5fefb455a4f252a7.html      # Google Search Console verification file
 ├── robots.txt                       # Search engine crawler rules

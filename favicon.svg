@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="16" fill="#006039"/>
-  <rect x="2.5" y="2.5" width="59" height="59" rx="13.5" fill="none" stroke="#c9a44c" stroke-width="2"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#f7f5f0" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-weight="600" font-size="24" letter-spacing="-1">PB</text>
+  <rect width="64" height="64" rx="16" fill="#0a151d"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="13.5" fill="none" stroke="#dce8ef" stroke-opacity="0.7" stroke-width="2"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#eef5fa" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-weight="600" font-size="24" letter-spacing="-1">PB</text>
 </svg>
