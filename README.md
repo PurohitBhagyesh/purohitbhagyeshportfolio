@@ -1,9 +1,16 @@
 # Purohit Bhagyesh — Software Developer Portfolio
 
-> Personal portfolio website for **Purohit Bhagyesh (Software Developer)**, live at [https://purohitbhagyesh.devs.li](https://purohitbhagyesh.devs.li) and refined with the imported [`unslop`](.agents/skills/unslop/SKILL.md) design skill.
+> Personal portfolio and interactive web resume for **Purohit Bhagyesh (Software Developer)**, live at [https://purohitbhagyesh.devs.li](https://purohitbhagyesh.devs.li) and refined with the imported [`unslop`](.agents/skills/unslop/SKILL.md) craft workflow.
+
+[![Live Site](https://img.shields.io/badge/Live-purohitbhagyesh.devs.li-006039?style=flat-square)](https://purohitbhagyesh.devs.li)
+[![Resume](https://img.shields.io/badge/Resume-Online%20%26%20PDF-7a5b18?style=flat-square)](https://purohitbhagyesh.devs.li/resume.html)
+[![Zero Dependencies](https://img.shields.io/badge/Stack-HTML5%20%C2%B7%20CSS3%20%C2%B7%20ES6%2B-041c12?style=flat-square)](#overview)
+[![License: MIT](https://img.shields.io/badge/License-MIT-c9a44c?style=flat-square)](LICENSE)
+
+## Connect
 
 - **Live Website:** [https://purohitbhagyesh.devs.li](https://purohitbhagyesh.devs.li)
-- **Repository:** [https://github.com/PurohitBhagyesh/purohitbhagyeshportfolio](https://github.com/PurohitBhagyesh/purohitbhagyeshportfolio)
+- **Web Resume:** [https://purohitbhagyesh.devs.li/resume.html](https://purohitbhagyesh.devs.li/resume.html) ([Markdown version](RESUME.md))
 - **GitHub:** [@PurohitBhagyesh](https://github.com/PurohitBhagyesh)
 - **LinkedIn:** [linkedin.com/in/purohitbhgyesh](https://www.linkedin.com/in/purohitbhgyesh)
 - **Instagram:** [@purohitshivam23](https://www.instagram.com/purohitshivam23/)
@@ -14,30 +21,42 @@
 
 ## Overview
 
-A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS, and vanilla JavaScript. Designed to deploy cleanly as a static site on Vercel at [`https://purohitbhagyesh.devs.li`](https://purohitbhagyesh.devs.li) without build-step friction.
+A zero-dependency personal portfolio and print-ready resume engineered with semantic HTML5, modern CSS custom properties, and modular vanilla JavaScript. There is no bundler or framework overhead—the repository deploys directly as a static site at [`https://purohitbhagyesh.devs.li`](https://purohitbhagyesh.devs.li).
 
-### Features
+### Key Capabilities
 
-- **Header & Hero:** Features **Purohit Bhagyesh** · **Software Developer** in the site header and hero section with direct project and GitHub actions.
-- **Interactive Koi Pond & Rippling Water Background:** Full-viewport HTML5 `<canvas>` pond inspired by classic interactive water wallpapers—featuring articulated swimming Koi fish, smooth riverbed depth, cursor wake ripples, and tap/click splash physics that gently scatter nearby fish while respecting `prefers-reduced-motion`.
-- **Transparent 3D-Edged Glass UI:** All sections and chrome float cleanly over the interactive pond with translucent blurred surfaces, sculpted 3D chamfered bevel edges, and pointer-driven 3D tilt.
-- **Adaptive Navigation:** Single semantic `<nav>` landmark that switches seamlessly between an inline header bar and a native `popover="auto"` menu with CSS Anchor Positioning fallback.
-- **Light & Dark Theme Support:** System-first `color-scheme: light dark` synchronized across both `<meta name="color-scheme">` and `html[data-theme]` with pre-paint FOUC prevention and an accessible two-state theme override toggle.
-- **Featured Projects & Interactive Filtering:** Showcases real public repositories across Web, Python & AI, and macOS / Swift with category filters and a native `<dialog>` quick-preview modal.
-- **Capabilities & Toolkit:** Overview of core engineering areas (Web applications, Python & AI workflows, Native macOS apps).
-- **Full Printable Resume:** Dedicated [resume.html](resume.html) (`https://purohitbhagyesh.devs.li/resume.html`) and [RESUME.md](RESUME.md) compiled from verified GitHub repositories and social profiles, with print-to-PDF styling.
-- **Contact:** Direct links for Email, WhatsApp, LinkedIn, GitHub, and Instagram plus an accessible contact form with validation and `mailto:` handoff.
+- **Interactive Koi Pond & Rippling Water Canvas:** Full-viewport `<canvas id="pond-bg">` inspired by classic mobile live water wallpapers—rendering articulated multi-segment Koi fish, flowing fins, riverbed depth, drifting sunlit/moonlit caustics, cursor wake ripples, and tap/click splash physics that scatter nearby fish. Automatically renders a static accessible scene when `prefers-reduced-motion` is enabled and pauses in hidden tabs.
+- **Transparent 3D-Edged Glass UI:** All sections and chrome float cleanly over the interactive pond with translucent blurred glass (`backdrop-filter: blur(14px) saturate(165%)`), sculpted 3D chamfered bevel borders (`--bevel-top`, `--bevel-side`, `--bevel-bottom`, `--edge-3d`), tactile control press depth, and pointer-tracked surface tilt + edge sheen.
+- **Synchronized Light & Dark Modes:** Pre-paint FOUC script and two-state theme toggle sync both `<meta name="color-scheme">` and `html[data-theme]` plus live `prefers-color-scheme` changes across Safari, Chrome, and Firefox.
+- **Mobile-First Responsive Layout:** Adaptive `ResizeObserver` header pill (`is-wide` inline links vs. native `popover="auto"` drawer), symmetrical 2×2 filter grid on small viewports, vertical contact link stacking under `32rem`, generous viewport-scaled rhythm, and `100%` keyboard accessibility.
+- **Full ATS-Friendly Resume:** Dedicated [resume.html](resume.html) and [RESUME.md](RESUME.md) with structured JSON-LD schema and monochrome `@media print` paper styling.
 
 ---
 
-## Design System (Rolex Palette + Apple UI Liquid Glass)
+## Featured Projects
 
-Built on an Apple Liquid Glass interface paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a Rolex-inspired color system (avoiding stark `#000000` black or `#ffffff` white in screen palettes):
+| Project | Category | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **OpenLid** | macOS / Swift | Swift, macOS, Homebrew | [Live](https://openlid.devs.li) · [Repo](https://github.com/PurohitBhagyesh/openlid) |
+| **SynapseLab** | Web & Python | HTML5 / 3D, Python, Zero-Dep | [Live](https://synapselab.devs.li/) · [Repo](https://github.com/PurohitBhagyesh/synapselab) |
+| **AnimeSenpai** | Web App | TypeScript, GraphQL, AniList API | [Live](https://www.animesenpai.online/) · [Repo](https://github.com/PurohitBhagyesh/anime-watch-recommendation) |
+| **Classroom to Calendar Sync** | Python & AI | Python, Google APIs, Gemini AI | [Repo](https://github.com/PurohitBhagyesh/classroom-to-calendar-sync) |
+| **Web Elements** | Web Toolkit | JavaScript, CSS Variables, Web Share API | [Live](https://purohitbhagyesh.github.io/web-elements/) · [Repo](https://github.com/PurohitBhagyesh/web-elements) |
+| **Chibi Companion** | macOS / Swift | Swift, SwiftUI, AppKit | [Repo](https://github.com/PurohitBhagyesh/ChibiCompanion-macApp) |
 
-- **Light Mode:** Warm Rolex Ivory (`#f4f2ec`) and Champagne Stone (`#eae6dc`) surfaces with translucent Ivory Liquid Glass cards, Deep Evergreen (`#092217`) ink, official Rolex Green (`#006039`) primary actions, and Heritage Gold (`#7a5b18`) accents.
-- **Dark Mode:** Nocturnal Evergreen (`#041c12`) and Deep Heritage Forest (`#072619`) surfaces with translucent Emerald Liquid Glass cards, Warm Ivory (`#f4f1ea`) text, and Rolex Champagne Gold (`#c9a44c`) highlights and CTAs.
-- **Liquid Glass & 3D Edges:** Floating frosted capsule header, ultra-transparent blurred panels (`backdrop-filter: blur(14px) saturate(165%)`) with sculpted 3D bevel rims and bottom thickness lips, generous section pacing, SF Pro & SF/JetBrains Mono system typography, zero horizontal section divider lines, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
-- **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+---
+
+## Design System (Rolex Palette + Transparent 3D Glass)
+
+Built on an Apple-inspired translucent aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) design workflow and a Rolex-inspired color system (without stark `#000000` black or `#ffffff` white in screen palettes):
+
+| Mode | Pond Floor | Glass Panels | Primary Ink | Accent & CTA |
+| :--- | :--- | :--- | :--- | :--- |
+| **Light** | Crystal Ivory-Jade (`#edf2ed`–`#cedfd4`) | Warm Translucent Ivory (`rgb(252 250 245 / 0.24–0.40)`) | Deep Evergreen (`#071f14`) | Rolex Green (`#005c36`) · Heritage Gold (`#6b4e10`) |
+| **Dark** | Nocturnal Evergreen (`#031810`–`#052619`) | Smoked Emerald Glass (`rgb(6 34 22 / 0.28–0.48)`) | Warm Ivory (`#f5f2eb`) | Champagne Gold (`#c9a44c` / `#d6b25e`) |
+
+- **UI Craft Rules:** Zero horizontal divider lines (`border-block`), zero eyebrow labels, SF Pro + SF/JetBrains Mono typography, `44px+` touch targets where interactive, WCAG AA/AAA text contrast over animated water (`5.53:1–17.06:1`), and `cubic-bezier(0.22, 1, 0.36, 1)` transitions.
+- **Attribution:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
 
@@ -58,30 +77,34 @@ Built on an Apple Liquid Glass interface paired with the [`unslop`](.agents/skil
 ├── CONTRIBUTING.md                  # Contribution guidelines & design checklist
 ├── SECURITY.md                      # Responsible vulnerability reporting policy
 ├── CODE_OF_CONDUCT.md               # Contributor Covenant Code of Conduct
-├── index.html                       # Semantic document structure, landmarks & modal
-├── resume.html                      # Printable ATS-friendly web resume
-├── RESUME.md                        # Markdown resume compiled from GitHub & profile links
-├── styles.css                       # Transparent Rolex 3D glass UI & theme tokens
-├── app.js                           # Koi pond canvas, theme sync, nav, filters & 3D tilt
+├── index.html                       # Main portfolio page, JSON-LD, landmarks & preview dialog
+├── resume.html                      # Printable web resume with monochrome @media print rules
+├── RESUME.md                        # Markdown resume mirror
+├── styles.css                       # Transparent 3D glass tokens, Rolex palette & mobile layout
+├── app.js                           # Koi pond canvas, theme sync, nav observer, filters & 3D tilt
 ├── favicon.svg                      # Rolex Green & Gold PB SVG favicon
 ├── og-image.svg                     # Open Graph / social preview card (1200x630)
-├── google5fefb455a4f252a7.html      # Google Search Console site verification file
-├── robots.txt                       # Search engine crawler directives
+├── google5fefb455a4f252a7.html      # Google Search Console verification file
+├── robots.txt                       # Search engine crawler rules
 ├── sitemap.xml                      # XML sitemap for portfolio and resume pages
-└── README.md                        # Project documentation
+└── README.md                        # Repository documentation
 ```
 
 ---
 
-## Local Preview
+## Local Development & Verification
 
-Since this site uses standard web platform APIs with zero build dependencies, preview it locally with any static server:
+Zero packages or build tools are required. Serve the repository root with any static HTTP server:
 
 ```bash
 python3 -m http.server 4173
 ```
 
-Then open [http://localhost:4173](http://localhost:4173) in your browser.
+Then visit [http://localhost:4173](http://localhost:4173). Before committing changes, validate JavaScript syntax:
+
+```bash
+node --check app.js
+```
 
 ---
 
@@ -90,4 +113,4 @@ Then open [http://localhost:4173](http://localhost:4173) in your browser.
 Connected to Vercel for [`https://purohitbhagyesh.devs.li`](https://purohitbhagyesh.devs.li):
 
 1. Push commits to the `main` branch of `PurohitBhagyesh/purohitbhagyeshportfolio`.
-2. Vercel serves the root directory (`./`) directly with **Framework Preset: Other** (no build command or custom output directory required).
+2. Vercel serves `./` directly with **Framework Preset: Other** (no build command or custom output directory needed).
