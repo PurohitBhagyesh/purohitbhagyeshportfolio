@@ -1,58 +1,58 @@
 :root {
   /* =========================================================
-     Mint Green (#dbe8d8) & Teal Blue (#01949a) — 60-30-10 System
-     Light: 60% Mint Green (#dbe8d8) | 30% Soft Mint Surfaces | 10% Teal Blue
-     Dark:  60% Deep Teal (#072226)  | 30% Elevated Teal      | 10% Mint & Teal
+     Nude (#bca88e) & Mist Blue (#e3e8e9) — 60-30-10 Color System
+     Light: 60% Mist Blue (#e3e8e9) | 30% Soft Mist & Sand | 10% Deep Nude
+     Dark:  60% Warm Slate (#1c1a17)| 30% Elevated Taupe   | 10% Nude (#bca88e)
      ========================================================= */
   /* 60% Canvas */
-  --bg-light: #dbe8d8;
+  --bg-light: #e3e8e9;
   /* 30% Surfaces */
-  --bg-tint-light: #d0e0cc;
-  --surface-light: #eef5ec;
-  --surface-raised-light: #c5d8c1;
-  --text-light: #0f292c;
-  --text-secondary-light: #27474a;
-  --text-muted-light: #3d5e61;
-  --hairline-light: rgb(15 41 44 / 0.11);
-  --border-control-light: #4a6d70;
-  /* 10% Accent (Teal Blue #01949a / WCAG AA #006c72) */
-  --accent-brand-light: #01949a;
-  --accent-light: #006c72;
-  --accent-hover-light: #00555a;
-  --accent-soft-light: rgb(1 148 154 / 0.14);
-  --btn-primary-bg-light: #006c72;
-  --btn-primary-hover-light: #00555a;
-  --btn-primary-text-light: #eef5ec;
-  --positive-light: #166534;
-  --negative-light: #9f1239;
-  --header-bg-light: rgb(219 232 216 / 0.86);
-  --shadow-sm-light: 0 2px 10px rgb(15 41 44 / 0.06);
-  --shadow-lg-light: 0 14px 36px rgb(15 41 44 / 0.1);
+  --bg-tint-light: #d8dfe1;
+  --surface-light: #f1f4f5;
+  --surface-raised-light: #d8cbb8;
+  --text-light: #1e2428;
+  --text-secondary-light: #434a4f;
+  --text-muted-light: #5b6268;
+  --hairline-light: rgb(30 36 40 / 0.11);
+  --border-control-light: #6c7276;
+  /* 10% Accent (Nude #bca88e / WCAG AA #6d583f) */
+  --accent-brand-light: #bca88e;
+  --accent-light: #6d583f;
+  --accent-hover-light: #5a4833;
+  --accent-soft-light: rgb(188 168 142 / 0.25);
+  --btn-primary-bg-light: #6d583f;
+  --btn-primary-hover-light: #5a4833;
+  --btn-primary-text-light: #f1f4f5;
+  --positive-light: #2d6a4f;
+  --negative-light: #9b2c2c;
+  --header-bg-light: rgb(227 232 233 / 0.86);
+  --shadow-sm-light: 0 2px 10px rgb(30 36 40 / 0.05);
+  --shadow-lg-light: 0 14px 36px rgb(30 36 40 / 0.09);
 
-  /* 60% Canvas (Deep Teal Ocean) */
-  --bg-dark: #072226;
-  /* 30% Surfaces (Elevated Teal) */
-  --bg-tint-dark: #0a2a2f;
-  --surface-dark: #0e353b;
-  --surface-raised-dark: #14444b;
-  --text-dark: #dbe8d8;
-  --text-secondary-dark: #b4cbb1;
-  --text-muted-dark: #8fb098;
-  --hairline-dark: rgb(219 232 216 / 0.12);
-  --border-control-dark: #4b7f84;
-  /* 10% Accent (Teal Blue) */
-  --accent-brand-dark: #01949a;
-  --accent-dark: #2fc4ca;
-  --accent-hover-dark: #54d8dd;
-  --accent-soft-dark: rgb(47 196 202 / 0.16);
-  --btn-primary-bg-dark: #2fc4ca;
-  --btn-primary-hover-dark: #54d8dd;
-  --btn-primary-text-dark: #072226;
-  --positive-dark: #4ade80;
-  --negative-dark: #fb7185;
-  --header-bg-dark: rgb(7 34 38 / 0.84);
-  --shadow-sm-dark: 0 2px 12px rgb(3 15 17 / 0.3);
-  --shadow-lg-dark: 0 16px 40px rgb(3 15 17 / 0.48);
+  /* 60% Canvas (Warm Espresso-Slate) */
+  --bg-dark: #1c1a17;
+  /* 30% Surfaces (Elevated Taupe-Slate) */
+  --bg-tint-dark: #211e1b;
+  --surface-dark: #25221e;
+  --surface-raised-dark: #322d27;
+  --text-dark: #e3e8e9;
+  --text-secondary-dark: #c5c9ca;
+  --text-muted-dark: #9aa0a3;
+  --hairline-dark: rgb(227 232 233 / 0.12);
+  --border-control-dark: #7a7670;
+  /* 10% Accent (Exact Nude #bca88e) */
+  --accent-brand-dark: #bca88e;
+  --accent-dark: #bca88e;
+  --accent-hover-dark: #cbb9a1;
+  --accent-soft-dark: rgb(188 168 142 / 0.18);
+  --btn-primary-bg-dark: #bca88e;
+  --btn-primary-hover-dark: #cbb9a1;
+  --btn-primary-text-dark: #1c1a17;
+  --positive-dark: #68b684;
+  --negative-dark: #e07a7a;
+  --header-bg-dark: rgb(28 26 23 / 0.84);
+  --shadow-sm-dark: 0 2px 12px rgb(15 13 11 / 0.3);
+  --shadow-lg-dark: 0 16px 40px rgb(15 13 11 / 0.45);
 
   /* Fallbacks for browsers without light-dark() */
   --bg: var(--bg-light);
