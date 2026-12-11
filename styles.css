@@ -452,30 +452,14 @@ body {
 }
 
 /* =========================================================
-   Hero & 3D Spatial Stage
+   Hero
    ========================================================= */
 .hero {
-  padding-block: clamp(3rem, 6dvw, 6rem);
+  padding-block: clamp(3.5rem, 7dvw, 6.5rem);
 }
 
-.hero-grid {
-  display: grid;
-  gap: 2.5rem;
-  align-items: center;
-}
-
-@media (min-width: 56rem) {
-  .hero-grid {
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-    gap: 3rem;
-  }
-}
-
-.status-dot {
-  inline-size: 0.5rem;
-  block-size: 0.5rem;
-  border-radius: 50%;
-  background: var(--positive);
+.hero-content {
+  max-inline-size: 44rem;
 }
 
 .hero-title {
@@ -551,31 +535,6 @@ body {
 
 .btn-secondary:hover {
   background: var(--surface);
-}
-
-/* 3D Spatial Stage (Nude half of Hero 50/50 split) */
-.hero-stage {
-  position: relative;
-  min-block-size: clamp(18rem, 28dvw, 24rem);
-  border-radius: var(--radius-panel);
-  background: var(--bg);
-  color: var(--text);
-  perspective: 1200px;
-  overflow: hidden;
-  cursor: grab;
-  touch-action: pan-y;
-}
-
-.hero-stage:active {
-  cursor: grabbing;
-}
-
-.scene-3d {
-  position: absolute;
-  inset: 0;
-  inline-size: 100%;
-  block-size: 100%;
-  pointer-events: none;
 }
 
 /* =========================================================
@@ -1173,7 +1132,6 @@ body {
 /* Forced Colors Mode */
 @media (forced-colors: active) {
   .site-header,
-  .hero-stage,
   .pillar-card,
   .project-card,
   .skill-group,
