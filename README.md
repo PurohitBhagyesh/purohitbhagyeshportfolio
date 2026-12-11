@@ -33,10 +33,9 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a cohesive four-tone luxury emerald palette (avoiding stark `#000000` black or `#ffffff` white in screen palettes):
 
-- **Mint Whisper (`#d1f2eb`) & Soft Mint:** Light-mode Header, Hero, Projects, Contact, and Resume canvas
-- **Royal Amethyst (`#0b6e4f`) & Dark Evergreen (`#013220`):** Light-mode alternating bands (`About`, `Skills`, `Footer`) and dark-mode primary canvas
-- **Emerald Green (`#50c878`):** Vibrant high-contrast interactive accent across dark surfaces and primary buttons
-- **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, seamless tonal section transitions without horizontal divider lines, squircle cards, segmented pill controls, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
+- **Light Mode:** Airy Mint Whisper (`#d1f2eb`) and Soft Mint Sage (`#c3ebe1`) surfaces paired with Luminous Mint-Porcelain (`#effcf9`) cards, Dark Evergreen (`#013220`) text, and Royal Amethyst (`#0b6e4f`) accents
+- **Dark Mode:** Deep Dark Evergreen (`#013220`) and Deep Royal Pine (`#053f2a`) surfaces paired with Mint Whisper (`#d1f2eb`) text, Royal Amethyst (`#0b6e4f`) controls, and Emerald Green (`#50c878`) interactive highlights
+- **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, editorial Hero and 2-column About split, seamless tonal section transitions without horizontal divider lines, squircle cards with inner sheen, segmented pill controls, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
