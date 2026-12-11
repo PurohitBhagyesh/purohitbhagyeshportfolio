@@ -387,26 +387,253 @@ dialog?.addEventListener("click", (event) => {
 });
 
 /* =========================================================
-   6. Copy Portfolio URL & Demo Contact Form Validation
+   6. Interactive 3D Geodesic Mesh & Surface Tilt Engine
    ========================================================= */
-const copyUrlBtn = document.getElementById("copy-site-url");
-const copyBadge = document.getElementById("copy-badge");
+const heroStage = document.getElementById("hero-stage");
+const canvas3d = document.getElementById("scene-3d");
+const workbench3d = document.getElementById("workbench-3d");
+const toggle3dBtn = document.getElementById("toggle-3d-motion");
+const reset3dBtn = document.getElementById("reset-3d-view");
+const motionReduced = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-copyUrlBtn?.addEventListener("click", async () => {
-  const url = "https://purohitbhagyesh.devs.li";
-  try {
-    await navigator.clipboard.writeText(url);
-    if (copyBadge) {
-      copyBadge.textContent = "Copied";
-      setTimeout(() => {
-        copyBadge.textContent = "Copy";
-      }, 2200);
+if (heroStage && canvas3d) {
+  const ctx = canvas3d.getContext("2d");
+  const phi = (1 + Math.sqrt(5)) / 2;
+
+  // Normalized icosahedron vertices + subdivided edge midpoints for a 3D lattice
+  const rawVerts = [
+    [-1, phi, 0], [1, phi, 0], [-1, -phi, 0], [1, -phi, 0],
+    [0, -1, phi], [0, 1, phi], [0, -1, -phi], [0, 1, -phi],
+    [phi, 0, -1], [phi, 0, 1], [-phi, 0, -1], [-phi, 0, 1]
+  ].map(([x, y, z]) => {
+    const len = Math.hypot(x, y, z);
+    return [x / len, y / len, z / len];
+  });
+
+  const faces = [
+    [0, 11, 5], [0, 5, 1], [0, 1, 7], [0, 7, 10], [0, 10, 11],
+    [1, 5, 9], [5, 11, 4], [11, 10, 2], [10, 7, 6], [7, 1, 8],
+    [3, 9, 4], [3, 4, 2], [3, 2, 6], [3, 6, 8], [3, 8, 9],
+    [4, 9, 5], [2, 4, 11], [6, 2, 10], [8, 6, 7], [9, 8, 1]
+  ];
+
+  const edgeSet = new Set();
+  const edges = [];
+  const addEdge = (a, b) => {
+    const key = a < b ? `${a}-${b}` : `${b}-${a}`;
+    if (!edgeSet.has(key)) {
+      edgeSet.add(key);
+      edges.push([a, b]);
     }
-  } catch {
-    if (copyBadge) copyBadge.textContent = url;
+  };
+  for (const [a, b, c] of faces) {
+    addEdge(a, b);
+    addEdge(b, c);
+    addEdge(c, a);
   }
-});
 
+  // Add tilted equatorial orbital ring points
+  const ringStart = rawVerts.length;
+  const ringCount = 24;
+  for (let i = 0; i < ringCount; i++) {
+    const angle = (i / ringCount) * Math.PI * 2;
+    rawVerts.push([Math.cos(angle) * 1.32, Math.sin(angle) * 0.28, Math.sin(angle) * 1.32]);
+    addEdge(ringStart + i, ringStart + ((i + 1) % ringCount));
+  }
+
+  let rotX = 0.42;
+  let rotY = 0.55;
+  let isPlaying = !motionReduced.matches;
+  let isDragging = false;
+  let lastX = 0;
+  let lastY = 0;
+  let rafId = 0;
+
+  const updateToggleLabel = () => {
+    if (toggle3dBtn) {
+      toggle3dBtn.textContent = isPlaying ? "Pause 3D" : "Play 3D";
+    }
+  };
+
+  const resizeCanvas = () => {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const rect = heroStage.getBoundingClientRect();
+    canvas3d.width = Math.max(1, Math.floor(rect.width * dpr));
+    canvas3d.height = Math.max(1, Math.floor(rect.height * dpr));
+    ctx?.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+
+  const project = ([vx, vy, vz], width, height) => {
+    const cosY = Math.cos(rotY);
+    const sinY = Math.sin(rotY);
+    const x1 = vx * cosY - vz * sinY;
+    const z1 = vx * sinY + vz * cosY;
+
+    const cosX = Math.cos(rotX);
+    const sinX = Math.sin(rotX);
+    const y2 = vy * cosX - z1 * sinX;
+    const z2 = vy * sinX + z1 * cosX;
+
+    const scaleBase = Math.min(width, height) * 0.36;
+    const fov = 3.2;
+    const perspective = fov / (fov + z2 + 1.4);
+    return {
+      x: width * 0.5 + x1 * scaleBase * perspective,
+      y: height * 0.48 + y2 * scaleBase * perspective,
+      z: z2,
+      p: perspective
+    };
+  };
+
+  const drawFrame = () => {
+    if (!ctx) return;
+    const rect = heroStage.getBoundingClientRect();
+    const width = rect.width;
+    const height = rect.height;
+    ctx.clearRect(0, 0, width, height);
+
+    const isDark = getEffectiveScheme() === "dark";
+    const lineRgb = isDark ? "96, 165, 250" : "29, 78, 216";
+    const nodeRgb = isDark ? "238, 240, 245" : "17, 24, 39";
+
+    const projected = rawVerts.map((v) => project(v, width, height));
+
+    const sortedEdges = edges
+      .map(([a, b]) => ({
+        a: projected[a],
+        b: projected[b],
+        depth: (projected[a].z + projected[b].z) * 0.5
+      }))
+      .sort((u, v) => v.depth - u.depth);
+
+    for (const edge of sortedEdges) {
+      const alpha = Math.max(0.08, Math.min(0.42, 0.28 - edge.depth * 0.1));
+      ctx.strokeStyle = `rgba(${lineRgb}, ${alpha.toFixed(3)})`;
+      ctx.lineWidth = edge.depth < 0 ? 1.35 : 0.9;
+      ctx.beginPath();
+      ctx.moveTo(edge.a.x, edge.a.y);
+      ctx.lineTo(edge.b.x, edge.b.y);
+      ctx.stroke();
+    }
+
+    for (let i = 0; i < ringStart; i++) {
+      const pt = projected[i];
+      const alpha = Math.max(0.2, Math.min(0.65, 0.45 - pt.z * 0.14));
+      const r = Math.max(1.8, 3.2 * pt.p);
+      ctx.fillStyle = `rgba(${nodeRgb}, ${alpha.toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(pt.x, pt.y, r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  };
+
+  const tick = () => {
+    if (isPlaying && !isDragging) {
+      rotY += 0.0045;
+      rotX += 0.0018;
+    }
+    drawFrame();
+    if (isPlaying) {
+      rafId = requestAnimationFrame(tick);
+    }
+  };
+
+  const startLoop = () => {
+    cancelAnimationFrame(rafId);
+    if (isPlaying) {
+      rafId = requestAnimationFrame(tick);
+    } else {
+      drawFrame();
+    }
+  };
+
+  resizeCanvas();
+  updateToggleLabel();
+  startLoop();
+
+  new ResizeObserver(() => {
+    resizeCanvas();
+    drawFrame();
+  }).observe(heroStage);
+
+  themeToggle?.addEventListener("click", () => {
+    requestAnimationFrame(drawFrame);
+  });
+
+  heroStage.addEventListener("pointerdown", (event) => {
+    if (event.target.closest("a, button")) return;
+    isDragging = true;
+    lastX = event.clientX;
+    lastY = event.clientY;
+    heroStage.setPointerCapture(event.pointerId);
+  });
+
+  heroStage.addEventListener("pointermove", (event) => {
+    if (isDragging) {
+      const dx = event.clientX - lastX;
+      const dy = event.clientY - lastY;
+      lastX = event.clientX;
+      lastY = event.clientY;
+      rotY += dx * 0.008;
+      rotX += dy * 0.008;
+      if (!isPlaying) drawFrame();
+    }
+
+    if (workbench3d && !motionReduced.matches && window.matchMedia("(hover: hover)").matches) {
+      const rect = workbench3d.getBoundingClientRect();
+      const nx = Math.max(-1, Math.min(1, ((event.clientX - rect.left) / rect.width - 0.5) * 2));
+      const ny = Math.max(-1, Math.min(1, ((event.clientY - rect.top) / rect.height - 0.5) * 2));
+      workbench3d.style.setProperty("--wb-rx", `${(-ny * 3.5).toFixed(2)}deg`);
+      workbench3d.style.setProperty("--wb-ry", `${(nx * 4).toFixed(2)}deg`);
+    }
+  });
+
+  const endDrag = () => {
+    isDragging = false;
+  };
+  heroStage.addEventListener("pointerup", endDrag);
+  heroStage.addEventListener("pointercancel", endDrag);
+  heroStage.addEventListener("pointerleave", () => {
+    isDragging = false;
+    workbench3d?.style.setProperty("--wb-rx", "0deg");
+    workbench3d?.style.setProperty("--wb-ry", "0deg");
+  });
+
+  toggle3dBtn?.addEventListener("click", () => {
+    isPlaying = !isPlaying;
+    updateToggleLabel();
+    startLoop();
+  });
+
+  reset3dBtn?.addEventListener("click", () => {
+    rotX = 0.42;
+    rotY = 0.55;
+    workbench3d?.style.setProperty("--wb-rx", "0deg");
+    workbench3d?.style.setProperty("--wb-ry", "0deg");
+    drawFrame();
+  });
+}
+
+// Subtle CSS 3D pointer tilt on surface cards
+if (!motionReduced.matches && window.matchMedia("(hover: hover)").matches) {
+  for (const card of document.querySelectorAll(".pillar-card, .project-card, .skill-group")) {
+    card.addEventListener("pointermove", (event) => {
+      const rect = card.getBoundingClientRect();
+      const nx = ((event.clientX - rect.left) / rect.width - 0.5) * 2;
+      const ny = ((event.clientY - rect.top) / rect.height - 0.5) * 2;
+      card.style.setProperty("--card-rx", `${(-ny * 3).toFixed(2)}deg`);
+      card.style.setProperty("--card-ry", `${(nx * 3).toFixed(2)}deg`);
+    });
+    card.addEventListener("pointerleave", () => {
+      card.style.setProperty("--card-rx", "0deg");
+      card.style.setProperty("--card-ry", "0deg");
+    });
+  }
+}
+
+/* =========================================================
+   7. Demo Contact Form Validation
+   ========================================================= */
 const contactForm = document.getElementById("demo-contact-form");
 const formStatus = document.getElementById("form-status");
 

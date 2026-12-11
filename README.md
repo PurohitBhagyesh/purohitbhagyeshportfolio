@@ -18,7 +18,8 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ### What's in This Demo
 
-- **Header & Hero Lockup:** Features **Purohit Bhagyesh** · **Software Developer** in both the sticky site header and hero section, paired with a live interactive **Shipped Software Workbench** preview (`OpenLid`, `SynapseLab`, `AnimeSenpai`).
+- **Header & 3D Hero Workbench:** Features **Purohit Bhagyesh** · **Software Developer** in the sticky site header and hero section, paired with an interactive 3D geodesic lattice canvas (drag-to-orbit, pause/play, reset view) and a 3D-tilting **Shipped Software Workbench** (`OpenLid`, `SynapseLab`, `AnimeSenpai`).
+- **3D Surface Depth:** Capability, project, and toolkit cards respond to pointer hover with subtle CSS `perspective` 3D tilt while respecting `prefers-reduced-motion`.
 - **Adaptive Navigation & Scrollspy:** Single semantic `<nav>` landmark that switches seamlessly between an inline header bar and a native `popover="auto"` menu with CSS Anchor Positioning fallback and active-section tracking.
 - **Light & Dark Theme Support:** System-first `color-scheme: light dark` using CSS `light-dark()` tokens on an Ink neutral ramp, FOUC prevention, and an accessible two-state theme override toggle.
 - **Featured Projects & Interactive Filtering:** Showcases real public repositories across Web, Python & AI, and macOS / Swift with category filters and a native `<dialog>` quick-preview modal.

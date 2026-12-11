@@ -41,7 +41,6 @@
   <header class="site-header" id="top">
     <div class="header-inner">
       <a class="site-brand" href="#top">
-        <span class="brand-mark" aria-hidden="true">PB</span>
         <span class="brand-copy">
           <span class="brand-name">Purohit Bhagyesh</span>
           <span class="brand-role">Software Developer</span>
@@ -125,54 +124,66 @@
           </div>
         </div>
 
-        <!-- Coded product workbench moment -->
-        <aside class="workbench" aria-label="Shipped software preview">
-          <div class="workbench-head">
-            <div class="workbench-chrome" aria-hidden="true">
-              <span class="chrome-dot"></span>
-              <span class="chrome-dot"></span>
-              <span class="chrome-dot"></span>
-            </div>
-            <span class="workbench-label mono-text">shipped-index</span>
-            <span class="workbench-badge mono-text">3 live</span>
-          </div>
+        <!-- Interactive 3D spatial stage & workbench -->
+        <div class="hero-stage" id="hero-stage">
+          <canvas id="scene-3d" class="scene-3d" aria-hidden="true"></canvas>
 
-          <div class="workbench-tabs" role="tablist" aria-label="Featured software previews">
-            <button type="button" class="wb-tab" role="tab" aria-selected="true" aria-controls="wb-panel" data-wb="openlid">
-              OpenLid
-            </button>
-            <button type="button" class="wb-tab" role="tab" aria-selected="false" aria-controls="wb-panel" data-wb="synapselab">
-              SynapseLab
-            </button>
-            <button type="button" class="wb-tab" role="tab" aria-selected="false" aria-controls="wb-panel" data-wb="animesenpai">
-              AnimeSenpai
-            </button>
-          </div>
+          <aside class="workbench" id="workbench-3d" aria-label="Shipped software preview">
+            <div class="workbench-head">
+              <div class="workbench-chrome" aria-hidden="true">
+                <span class="chrome-dot"></span>
+                <span class="chrome-dot"></span>
+                <span class="chrome-dot"></span>
+              </div>
+              <span class="workbench-label mono-text">shipped-index</span>
+              <span class="workbench-badge mono-text">3 live</span>
+            </div>
 
-          <div class="workbench-body" id="wb-panel" role="tabpanel">
-            <div class="wb-row">
-              <span class="wb-key mono-text">Domain</span>
-              <a class="wb-val mono-text" id="wb-domain" href="https://openlid.devs.li" target="_blank" rel="noopener noreferrer">openlid.devs.li</a>
+            <div class="workbench-tabs" role="tablist" aria-label="Featured software previews">
+              <button type="button" class="wb-tab" role="tab" aria-selected="true" aria-controls="wb-panel" data-wb="openlid">
+                OpenLid
+              </button>
+              <button type="button" class="wb-tab" role="tab" aria-selected="false" aria-controls="wb-panel" data-wb="synapselab">
+                SynapseLab
+              </button>
+              <button type="button" class="wb-tab" role="tab" aria-selected="false" aria-controls="wb-panel" data-wb="animesenpai">
+                AnimeSenpai
+              </button>
             </div>
-            <div class="wb-row">
-              <span class="wb-key mono-text">Platform</span>
-              <span class="wb-val" id="wb-platform">macOS · Swift · Homebrew</span>
+
+            <div class="workbench-body" id="wb-panel" role="tabpanel">
+              <div class="wb-row">
+                <span class="wb-key mono-text">Domain</span>
+                <a class="wb-val mono-text" id="wb-domain" href="https://openlid.devs.li" target="_blank" rel="noopener noreferrer">openlid.devs.li</a>
+              </div>
+              <div class="wb-row">
+                <span class="wb-key mono-text">Platform</span>
+                <span class="wb-val" id="wb-platform">macOS · Swift · Homebrew</span>
+              </div>
+              <div class="wb-row">
+                <span class="wb-key mono-text">Purpose</span>
+                <span class="wb-val" id="wb-purpose">Keep MacBooks running cleanly with the lid closed without an external display</span>
+              </div>
+              <div class="wb-foot">
+                <span class="wb-status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span class="mono-text" id="wb-state">HTTP 200 · Public</span>
+                </span>
+                <a class="wb-repo mono-text" id="wb-repo" href="https://github.com/PurohitBhagyesh/openlid" target="_blank" rel="noopener noreferrer">
+                  Source →
+                </a>
+              </div>
             </div>
-            <div class="wb-row">
-              <span class="wb-key mono-text">Purpose</span>
-              <span class="wb-val" id="wb-purpose">Keep MacBooks running cleanly with the lid closed without an external display</span>
-            </div>
-            <div class="wb-foot">
-              <span class="wb-status">
-                <span class="status-dot" aria-hidden="true"></span>
-                <span class="mono-text" id="wb-state">HTTP 200 · Public</span>
-              </span>
-              <a class="wb-repo mono-text" id="wb-repo" href="https://github.com/PurohitBhagyesh/openlid" target="_blank" rel="noopener noreferrer">
-                Source →
-              </a>
+          </aside>
+
+          <div class="stage-controls">
+            <span class="stage-hint mono-text">Drag background to orbit 3D mesh</span>
+            <div class="stage-buttons">
+              <button type="button" class="stage-btn" id="toggle-3d-motion">Pause 3D</button>
+              <button type="button" class="stage-btn" id="reset-3d-view">Reset view</button>
             </div>
           </div>
-        </aside>
+        </div>
       </div>
     </section>
 
@@ -507,13 +518,6 @@
                 <span class="contact-label">Instagram</span>
                 <span class="contact-value mono-text">@purohitshivam23</span>
               </a>
-            </li>
-            <li>
-              <button type="button" class="copy-url-btn" id="copy-site-url">
-                <span class="contact-label">Portfolio URL</span>
-                <span class="contact-value mono-text">https://purohitbhagyesh.devs.li</span>
-                <span class="copy-badge mono-text" id="copy-badge">Copy</span>
-              </button>
             </li>
           </ul>
         </div>

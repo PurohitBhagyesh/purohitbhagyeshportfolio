@@ -237,24 +237,9 @@ body {
 .site-brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.75rem;
   min-block-size: 40px;
   text-decoration: none;
   color: var(--text);
-}
-
-.brand-mark {
-  display: grid;
-  place-items: center;
-  inline-size: 2rem;
-  block-size: 2rem;
-  border-radius: var(--radius-control);
-  border: 1px solid var(--hairline);
-  background: var(--surface-raised);
-  color: var(--text);
-  font-weight: 600;
-  font-size: 0.8125rem;
-  letter-spacing: -0.02em;
 }
 
 .brand-copy {
@@ -543,13 +528,92 @@ body {
   background: var(--surface);
 }
 
-/* Workbench preview card */
-.workbench {
+/* 3D Spatial Stage & Workbench preview card */
+.hero-stage {
+  position: relative;
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.5rem;
   border: 1px solid var(--hairline);
   border-radius: var(--radius-panel);
+  background: var(--bg-tint);
+  perspective: 1200px;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.hero-stage:active {
+  cursor: grabbing;
+}
+
+.scene-3d {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  pointer-events: none;
+}
+
+.workbench {
+  position: relative;
+  z-index: 1;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
   background: var(--surface);
   box-shadow: var(--shadow-lg);
-  overflow: hidden;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--wb-rx, 0deg)) rotateY(var(--wb-ry, 0deg));
+  transition: transform var(--dur-menu) var(--ease-out);
+  cursor: default;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .workbench-head {
+    transform: translateZ(14px);
+  }
+  .workbench-body {
+    transform: translateZ(8px);
+  }
+}
+
+.stage-controls {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.stage-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.stage-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.stage-btn {
+  min-block-size: 32px;
+  padding: 0.25rem 0.625rem;
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-tag);
+  background: var(--surface);
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+
+.stage-btn:hover {
+  background: var(--surface-raised);
+  color: var(--text);
 }
 
 .workbench-head {
@@ -557,6 +621,8 @@ body {
   align-items: center;
   gap: 0.75rem;
   padding: 0.75rem 1rem;
+  border-start-start-radius: calc(var(--radius-card) - 1px);
+  border-start-end-radius: calc(var(--radius-card) - 1px);
   border-block-end: 1px solid var(--hairline);
   background: var(--surface-raised);
 }
@@ -720,11 +786,13 @@ a.wb-val:hover {
   display: grid;
   gap: 1.25rem;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
+  perspective: 1200px;
 }
 
 .pillar-card,
 .skill-group,
 .project-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   padding: 1.5rem;
@@ -732,6 +800,17 @@ a.wb-val:hover {
   border-radius: var(--radius-card);
   background: var(--surface);
   box-shadow: var(--shadow-sm);
+  transform-style: preserve-3d;
+  transform: rotateX(var(--card-rx, 0deg)) rotateY(var(--card-ry, 0deg));
+  transition: transform var(--dur-menu) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .pillar-card:hover,
+  .skill-group:hover,
+  .project-card:hover {
+    border-color: var(--border-control);
+  }
 }
 
 .pillar-top {
@@ -831,6 +910,7 @@ a.wb-val:hover {
   display: grid;
   gap: 1.25rem;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  perspective: 1200px;
 }
 
 .project-card[hidden] {
@@ -942,8 +1022,7 @@ a.wb-val:hover {
   list-style: none;
 }
 
-.contact-links a,
-.copy-url-btn {
+.contact-links a {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -963,8 +1042,7 @@ a.wb-val:hover {
   transition: background-color var(--dur-fast) var(--ease-out);
 }
 
-.contact-links a:hover,
-.copy-url-btn:hover {
+.contact-links a:hover {
   background: var(--surface-raised);
 }
 
@@ -976,15 +1054,6 @@ a.wb-val:hover {
 .contact-value {
   color: var(--text-secondary);
   font-size: 0.8125rem;
-}
-
-.copy-badge {
-  padding: 0.125rem 0.5rem;
-  border-radius: var(--radius-tag);
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-size: 0.75rem;
-  font-weight: 500;
 }
 
 .contact-form {
