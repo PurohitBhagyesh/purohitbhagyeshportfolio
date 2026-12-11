@@ -1,73 +1,73 @@
 :root {
   /* =========================================================
-     50/50 Nude (#bca88e) & Mist Blue (#e3e8e9) Color System
-     Alternating 50/50 sections across Light and Dark schemes
+     Mint Whisper (#d1f2eb), Emerald Green (#50c878),
+     Royal Amethyst (#0b6e4f) & Dark Evergreen (#013220)
      ========================================================= */
-  --bg-light: #e3e8e9;
-  --surface-light: #f1f4f5;
-  --surface-raised-light: #d5dde0;
-  --text-light: #1e2428;
-  --text-secondary-light: #434a4f;
-  --text-muted-light: #5b6268;
-  --hairline-light: rgb(30 36 40 / 0.11);
-  --border-control-light: #6c7276;
-  --accent-light: #6d583f;
-  --accent-hover-light: #5a4833;
-  --accent-soft-light: rgb(188 168 142 / 0.25);
-  --btn-primary-bg-light: #6d583f;
-  --btn-primary-hover-light: #5a4833;
-  --btn-primary-text-light: #f1f4f5;
-  --positive-light: #2d6a4f;
-  --negative-light: #9b2c2c;
-  --shadow-sm-light: 0 2px 10px rgb(30 36 40 / 0.05);
-  --shadow-lg-light: 0 14px 36px rgb(30 36 40 / 0.09);
+  --bg-light: #d1f2eb;
+  --surface-light: #e6f8f4;
+  --surface-raised-light: #bde8de;
+  --text-light: #013220;
+  --text-secondary-light: #0b4a35;
+  --text-muted-light: #1c5742;
+  --hairline-light: rgb(1 50 32 / 0.12);
+  --border-control-light: #2e6f58;
+  --accent-light: #0b6e4f;
+  --accent-hover-light: #07523a;
+  --accent-soft-light: rgb(80 200 120 / 0.22);
+  --btn-primary-bg-light: #0b6e4f;
+  --btn-primary-hover-light: #07523a;
+  --btn-primary-text-light: #e6f8f4;
+  --positive-light: #0b6e4f;
+  --negative-light: #9f1239;
+  --shadow-sm-light: 0 2px 10px rgb(1 50 32 / 0.06);
+  --shadow-lg-light: 0 14px 36px rgb(1 50 32 / 0.11);
 
-  /* Nude band tokens (Light) */
-  --nude-bg-light: #bca88e;
-  --nude-surface-light: #d5c6b3;
-  --nude-surface-raised-light: #cbbba4;
-  --nude-text-light: #1c1a17;
-  --nude-text-secondary-light: #2e2923;
-  --nude-text-muted-light: #3b342c;
-  --nude-hairline-light: rgb(28 26 23 / 0.14);
-  --nude-border-control-light: #574b3d;
-  --nude-accent-light: #1e2428;
-  --nude-btn-bg-light: #1e2428;
-  --nude-btn-hover-light: #2f383e;
-  --nude-btn-text-light: #e3e8e9;
+  /* Alternating Forest / Royal Amethyst band tokens (Light) */
+  --forest-bg-light: #0b6e4f;
+  --forest-surface-light: #07523a;
+  --forest-surface-raised-light: #05442d;
+  --forest-text-light: #d1f2eb;
+  --forest-text-secondary-light: #b8e6da;
+  --forest-text-muted-light: #95d4c2;
+  --forest-hairline-light: rgb(209 242 235 / 0.15);
+  --forest-border-control-light: #7cc9ad;
+  --forest-accent-light: #7ee3a0;
+  --forest-btn-bg-light: #50c878;
+  --forest-btn-hover-light: #67d98c;
+  --forest-btn-text-light: #013220;
 
-  /* Dark Mist-Slate (50%) & Dark Nude-Espresso (50%) */
-  --bg-dark: #1b2226;
-  --surface-dark: #232c31;
-  --surface-raised-dark: #2c373d;
-  --text-dark: #e3e8e9;
-  --text-secondary-dark: #c5c9ca;
-  --text-muted-dark: #9aa0a3;
-  --hairline-dark: rgb(227 232 233 / 0.12);
-  --border-control-dark: #707c82;
-  --accent-dark: #bca88e;
-  --accent-hover-dark: #cbb9a1;
-  --accent-soft-dark: rgb(188 168 142 / 0.18);
-  --btn-primary-bg-dark: #bca88e;
-  --btn-primary-hover-dark: #cbb9a1;
-  --btn-primary-text-dark: #1c1a17;
-  --positive-dark: #68b684;
-  --negative-dark: #e07a7a;
-  --shadow-sm-dark: 0 2px 12px rgb(15 13 11 / 0.3);
-  --shadow-lg-dark: 0 16px 40px rgb(15 13 11 / 0.45);
+  /* Dark Evergreen (#013220) & Deep Royal Amethyst (#074a34) */
+  --bg-dark: #013220;
+  --surface-dark: #05442d;
+  --surface-raised-dark: #0b6e4f;
+  --text-dark: #d1f2eb;
+  --text-secondary-dark: #b8e6da;
+  --text-muted-dark: #95d4c2;
+  --hairline-dark: rgb(209 242 235 / 0.14);
+  --border-control-dark: #58a388;
+  --accent-dark: #50c878;
+  --accent-hover-dark: #67d98c;
+  --accent-soft-dark: rgb(80 200 120 / 0.18);
+  --btn-primary-bg-dark: #50c878;
+  --btn-primary-hover-dark: #67d98c;
+  --btn-primary-text-dark: #013220;
+  --positive-dark: #50c878;
+  --negative-dark: #fb7185;
+  --shadow-sm-dark: 0 2px 12px rgb(1 26 17 / 0.35);
+  --shadow-lg-dark: 0 16px 40px rgb(1 26 17 / 0.5);
 
-  --nude-bg-dark: #2a231b;
-  --nude-surface-dark: #352c23;
-  --nude-surface-raised-dark: #42372c;
-  --nude-text-dark: #e3e8e9;
-  --nude-text-secondary-dark: #d2c8ba;
-  --nude-text-muted-dark: #b6aa9a;
-  --nude-hairline-dark: rgb(227 232 233 / 0.14);
-  --nude-border-control-dark: #857868;
-  --nude-accent-dark: #bca88e;
-  --nude-btn-bg-dark: #e3e8e9;
-  --nude-btn-hover-dark: #f1f4f5;
-  --nude-btn-text-dark: #1c1a17;
+  --forest-bg-dark: #074a34;
+  --forest-surface-dark: #0b6e4f;
+  --forest-surface-raised-dark: #0f825e;
+  --forest-text-dark: #d1f2eb;
+  --forest-text-secondary-dark: #b8e6da;
+  --forest-text-muted-dark: #95d4c2;
+  --forest-hairline-dark: rgb(209 242 235 / 0.16);
+  --forest-border-control-dark: #7cc9ad;
+  --forest-accent-dark: #7ee3a0;
+  --forest-btn-bg-dark: #50c878;
+  --forest-btn-hover-dark: #67d98c;
+  --forest-btn-text-dark: #013220;
 
   /* Fallbacks for browsers without light-dark() */
   --bg: var(--bg-light);
@@ -545,55 +545,55 @@ body {
   scroll-margin-block-start: 1.5rem;
 }
 
-.section-nude {
-  --bg: var(--nude-bg-light);
-  --surface: var(--nude-surface-light);
-  --surface-raised: var(--nude-surface-raised-light);
-  --text: var(--nude-text-light);
-  --text-secondary: var(--nude-text-secondary-light);
-  --text-muted: var(--nude-text-muted-light);
-  --hairline: var(--nude-hairline-light);
-  --border-control: var(--nude-border-control-light);
-  --accent: var(--nude-accent-light);
-  --btn-primary-bg: var(--nude-btn-bg-light);
-  --btn-primary-hover: var(--nude-btn-hover-light);
-  --btn-primary-text: var(--nude-btn-text-light);
+.section-forest {
+  --bg: var(--forest-bg-light);
+  --surface: var(--forest-surface-light);
+  --surface-raised: var(--forest-surface-raised-light);
+  --text: var(--forest-text-light);
+  --text-secondary: var(--forest-text-secondary-light);
+  --text-muted: var(--forest-text-muted-light);
+  --hairline: var(--forest-hairline-light);
+  --border-control: var(--forest-border-control-light);
+  --accent: var(--forest-accent-light);
+  --btn-primary-bg: var(--forest-btn-bg-light);
+  --btn-primary-hover: var(--forest-btn-hover-light);
+  --btn-primary-text: var(--forest-btn-text-light);
 
   @media (prefers-color-scheme: dark) {
-    --bg: var(--nude-bg-dark);
-    --surface: var(--nude-surface-dark);
-    --surface-raised: var(--nude-surface-raised-dark);
-    --text: var(--nude-text-dark);
-    --text-secondary: var(--nude-text-secondary-dark);
-    --text-muted: var(--nude-text-muted-dark);
-    --hairline: var(--nude-hairline-dark);
-    --border-control: var(--nude-border-control-dark);
-    --accent: var(--nude-accent-dark);
-    --btn-primary-bg: var(--nude-btn-bg-dark);
-    --btn-primary-hover: var(--nude-btn-hover-dark);
-    --btn-primary-text: var(--nude-btn-text-dark);
+    --bg: var(--forest-bg-dark);
+    --surface: var(--forest-surface-dark);
+    --surface-raised: var(--forest-surface-raised-dark);
+    --text: var(--forest-text-dark);
+    --text-secondary: var(--forest-text-secondary-dark);
+    --text-muted: var(--forest-text-muted-dark);
+    --hairline: var(--forest-hairline-dark);
+    --border-control: var(--forest-border-control-dark);
+    --accent: var(--forest-accent-dark);
+    --btn-primary-bg: var(--forest-btn-bg-dark);
+    --btn-primary-hover: var(--forest-btn-hover-dark);
+    --btn-primary-text: var(--forest-btn-text-dark);
   }
 
   @supports (color: light-dark(white, black)) {
-    --bg: light-dark(var(--nude-bg-light), var(--nude-bg-dark));
-    --surface: light-dark(var(--nude-surface-light), var(--nude-surface-dark));
-    --surface-raised: light-dark(var(--nude-surface-raised-light), var(--nude-surface-raised-dark));
-    --text: light-dark(var(--nude-text-light), var(--nude-text-dark));
-    --text-secondary: light-dark(var(--nude-text-secondary-light), var(--nude-text-secondary-dark));
-    --text-muted: light-dark(var(--nude-text-muted-light), var(--nude-text-muted-dark));
-    --hairline: light-dark(var(--nude-hairline-light), var(--nude-hairline-dark));
-    --border-control: light-dark(var(--nude-border-control-light), var(--nude-border-control-dark));
-    --accent: light-dark(var(--nude-accent-light), var(--nude-accent-dark));
-    --btn-primary-bg: light-dark(var(--nude-btn-bg-light), var(--nude-btn-bg-dark));
-    --btn-primary-hover: light-dark(var(--nude-btn-hover-light), var(--nude-btn-hover-dark));
-    --btn-primary-text: light-dark(var(--nude-btn-text-light), var(--nude-btn-text-dark));
+    --bg: light-dark(var(--forest-bg-light), var(--forest-bg-dark));
+    --surface: light-dark(var(--forest-surface-light), var(--forest-surface-dark));
+    --surface-raised: light-dark(var(--forest-surface-raised-light), var(--forest-surface-raised-dark));
+    --text: light-dark(var(--forest-text-light), var(--forest-text-dark));
+    --text-secondary: light-dark(var(--forest-text-secondary-light), var(--forest-text-secondary-dark));
+    --text-muted: light-dark(var(--forest-text-muted-light), var(--forest-text-muted-dark));
+    --hairline: light-dark(var(--forest-hairline-light), var(--forest-hairline-dark));
+    --border-control: light-dark(var(--forest-border-control-light), var(--forest-border-control-dark));
+    --accent: light-dark(var(--forest-accent-light), var(--forest-accent-dark));
+    --btn-primary-bg: light-dark(var(--forest-btn-bg-light), var(--forest-btn-bg-dark));
+    --btn-primary-hover: light-dark(var(--forest-btn-hover-light), var(--forest-btn-hover-dark));
+    --btn-primary-text: light-dark(var(--forest-btn-text-light), var(--forest-btn-text-dark));
   }
 
   background: var(--bg);
   color: var(--text);
 }
 
-.section-mist {
+.section-mint {
   background: var(--bg);
   color: var(--text);
 }

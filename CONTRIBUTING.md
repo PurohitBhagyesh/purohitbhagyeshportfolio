@@ -17,7 +17,7 @@ Then open [http://localhost:4173](http://localhost:4173) in your browser.
 1. Fork the repository and create a descriptive branch from `main`.
 2. Keep changes zero-dependency (standard HTML5, modern CSS, and Vanilla ES6+).
 3. Follow the existing design rules:
-   - Maintain the 50/50 **Nude (`#bca88e`)** and **Mist Blue (`#e3e8e9`)** palette across light and dark modes.
+   - Maintain the **Mint Whisper (`#d1f2eb`), Emerald Green (`#50c878`), Royal Amethyst (`#0b6e4f`), and Dark Evergreen (`#013220`)** palette across light and dark modes.
    - Do not introduce horizontal divider lines between page sections or eyebrow labels above headings.
    - Verify WCAG AA color contrast, keyboard navigation (`:focus-visible`), and `prefers-reduced-motion` support.
 4. Run a syntax check on JavaScript before committing:

@@ -29,12 +29,13 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ---
 
-## Design System (50/50 Nude & Mist Blue)
+## Design System (Mint Whisper, Emerald Green, Royal Amethyst & Dark Evergreen)
 
-Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a **50/50 split of Nude (`#bca88e`) and Mist Blue (`#e3e8e9`)** (avoiding stark `#000000` black or `#ffffff` white in screen palettes):
+Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a cohesive four-tone luxury emerald palette (avoiding stark `#000000` black or `#ffffff` white in screen palettes):
 
-- **50% Mist Blue:** `#e3e8e9` (Light) / `#1b2226` (Dark) — Header, Hero, Projects, Contact, and Resume canvas
-- **50% Nude:** `#bca88e` (Light) / `#2a231b` (Dark) — About, Skills, and Footer bands
+- **Mint Whisper (`#d1f2eb`) & Soft Mint:** Light-mode Header, Hero, Projects, Contact, and Resume canvas
+- **Royal Amethyst (`#0b6e4f`) & Dark Evergreen (`#013220`):** Light-mode alternating bands (`About`, `Skills`, `Footer`) and dark-mode primary canvas
+- **Emerald Green (`#50c878`):** Vibrant high-contrast interactive accent across dark surfaces and primary buttons
 - **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, seamless tonal section transitions without horizontal divider lines, squircle cards, segmented pill controls, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -60,9 +61,9 @@ Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/u
 ├── index.html                       # Semantic document structure, landmarks & modal
 ├── resume.html                      # Printable ATS-friendly web resume
 ├── RESUME.md                        # Markdown resume compiled from GitHub & profile links
-├── styles.css                       # 50/50 Nude & Mist Blue tokens, layout & print rules
+├── styles.css                       # Mint Whisper, Emerald, Royal Amethyst & Dark Evergreen tokens
 ├── app.js                           # Theme toggle, nav fit observer, filters, 3D & print
-├── favicon.svg                      # Espresso-Slate & Nude PB SVG favicon
+├── favicon.svg                      # Dark Evergreen & Emerald PB SVG favicon
 ├── og-image.svg                     # Open Graph / social preview card (1200x630)
 ├── google5fefb455a4f252a7.html      # Google Search Console site verification file
 ├── robots.txt                       # Search engine crawler directives
