@@ -1,6 +1,6 @@
 # Purohit Bhagyesh — Software Developer Portfolio
 
-> **Demo Preview:** Initial portfolio website demo for **Purohit Bhagyesh (Software Developer)**, ready for deployment and iterative customization.
+> **Demo Preview:** Initial portfolio website demo for **Purohit Bhagyesh (Software Developer)**, refined with the imported [`unslop`](.agents/skills/unslop/SKILL.md) design skill and ready for deployment.
 
 - **Live Website:** [https://purohitbhagyesh.devs.li](https://purohitbhagyesh.devs.li)
 - **Repository:** [https://github.com/PurohitBhagyesh/purohitbhagyeshportfolio](https://github.com/PurohitBhagyesh/purohitbhagyeshportfolio)
@@ -18,12 +18,22 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ### What's in This Demo
 
-- **Header & Hero Lockup:** Features **Purohit Bhagyesh** · **Software Developer** prominently in both the persistent site header and hero banner, alongside a subtle demo status indicator.
+- **Header & Hero Lockup:** Features **Purohit Bhagyesh** · **Software Developer** in both the sticky site header and hero section, paired with a live interactive **Shipped Software Workbench** preview (`OpenLid`, `SynapseLab`, `AnimeSenpai`).
 - **Adaptive Navigation & Scrollspy:** Single semantic `<nav>` landmark that switches seamlessly between an inline header bar and a native `popover="auto"` menu with CSS Anchor Positioning fallback and active-section tracking.
-- **Light & Dark Theme Support:** System-first `color-scheme: light dark` using CSS `light-dark()` tokens, FOUC prevention, and an accessible two-state theme override toggle.
-- **Featured Projects & Interactive Filtering:** Showcases real public projects across Web, AI/Automation, and macOS/Swift with category filters and a native `<dialog>` quick-preview modal.
-- **Capabilities & Stack:** Overview of core engineering areas (Frontend & Interactive Web, Python Automation & AI, Native macOS Apps).
-- **Demo Contact Section:** Accessible contact form with validation and instant demo feedback (no backend required for the preview).
+- **Light & Dark Theme Support:** System-first `color-scheme: light dark` using CSS `light-dark()` tokens on an Ink neutral ramp, FOUC prevention, and an accessible two-state theme override toggle.
+- **Featured Projects & Interactive Filtering:** Showcases real public repositories across Web, Python & AI, and macOS / Swift with category filters and a native `<dialog>` quick-preview modal.
+- **Capabilities & Toolkit:** Overview of core engineering areas (Web applications, Python & AI workflows, Native macOS apps).
+- **Contact & Demo Form:** Direct links for Email, WhatsApp, LinkedIn, GitHub, and Instagram plus an accessible demo inquiry form with client-side validation.
+
+---
+
+## Unslop Skill & Design Direction
+
+This workspace includes the [`unslop`](.agents/skills/unslop/SKILL.md) skill imported into [`.agents/skills/unslop/`](.agents/skills/unslop/) for local Antigravity discovery.
+
+- **Direction:** `calm, technical, exact` — built around a developer workbench aesthetic using the **Ink** neutral ramp, quiet `6–9%` hairlines, `Inter` + `JetBrains Mono` (`400`–`500` weights, tabular figures), `4px` spacing rhythm, nested border radii, and one easing curve (`cubic-bezier(0.22, 1, 0.36, 1)`).
+- **Passes Applied:** Spacing, Color (Ink ramp + single cobalt accent, zero gradients/blobs/glows), Icons (unified `1.5` stroke line icons), Copy (sentence case, plain statements), Typography, Layout (split hero with coded workbench tabs + two hero actions), Details, Visuals (flat `PB` favicon mark), and Motion.
+- **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
 
@@ -31,18 +41,21 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ```text
 .
-├── index.html      # Semantic document structure, landmarks, metadata & Open Graph tags
-├── styles.css      # Design tokens, light-dark() themes, responsive layout & motion rules
-├── app.js          # Theme toggle, adaptive nav measurement, scrollspy, filters & modal
-├── favicon.svg     # Monogram SVG favicon
-└── README.md       # Project documentation
+├── .agents/
+│   └── skills/
+│       └── unslop/         # Imported unslop skill (SKILL.md, references/, scripts/)
+├── index.html              # Semantic document structure, landmarks, workbench & modal
+├── styles.css              # Ink ramp tokens, light-dark() themes, layout & motion rules
+├── app.js                  # Theme toggle, nav fit observer, workbench tabs, filters & modal
+├── favicon.svg             # Flat PB monogram SVG favicon
+└── README.md               # Project documentation
 ```
 
 ---
 
 ## Local Preview
 
-Since this demo uses standard web platform APIs with zero build dependencies, you can preview it with any local static server:
+Since this demo uses standard web platform APIs with zero build dependencies, preview it with any local static server:
 
 ```bash
 python3 -m http.server 4173
@@ -58,11 +71,3 @@ Connected to Vercel for [`https://purohitbhagyesh.devs.li`](https://purohitbhagy
 
 1. Push commits to the `main` branch of `PurohitBhagyesh/purohitbhagyeshportfolio`.
 2. Vercel serves the root directory (`./`) directly with **Framework Preset: Other** (no build command or custom output directory required).
-
----
-
-## Next Steps (Post-Demo)
-
-- [ ] Connect the contact form to an email/form backend (e.g., Formspree, Resend, or a Vercel Serverless Function).
-- [ ] Add project screenshots or interactive previews and downloadable resume/CV.
-- [ ] Expand case studies and metrics as new projects ship.

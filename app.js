@@ -93,7 +93,6 @@ if (siteHeader && headerInner && siteMenu) {
   ro.observe(siteMenu);
   updateNavLayout();
 
-  // Close mobile popover menu after selecting an in-page link
   siteMenu.addEventListener("click", (event) => {
     if (event.target.closest("a") && !siteHeader.classList.contains("is-wide")) {
       if (siteMenu.matches(":popover-open") && typeof siteMenu.hidePopover === "function") {
@@ -104,7 +103,64 @@ if (siteHeader && headerInner && siteMenu) {
 }
 
 /* =========================================================
-   3. Scrollspy (Native scroll-target-group + IntersectionObserver fallback)
+   3. Hero Interactive Workbench Switcher
+   ========================================================= */
+const WORKBENCH_ITEMS = {
+  openlid: {
+    domain: "openlid.devs.li",
+    href: "https://openlid.devs.li",
+    platform: "macOS · Swift · Homebrew",
+    purpose: "Keep MacBooks running cleanly with the lid closed without an external display",
+    state: "HTTP 200 · Public",
+    repo: "https://github.com/PurohitBhagyesh/openlid"
+  },
+  synapselab: {
+    domain: "synapselab.devs.li",
+    href: "https://synapselab.devs.li/",
+    platform: "Web · 3D Visualizer · Python",
+    purpose: "Interactive neural network visualizer and live Python code lab with zero dependencies",
+    state: "HTTP 200 · Public",
+    repo: "https://github.com/PurohitBhagyesh/synapselab"
+  },
+  animesenpai: {
+    domain: "animesenpai.online",
+    href: "https://www.animesenpai.online/",
+    platform: "TypeScript · GraphQL · AniList",
+    purpose: "Ad-free anime discovery catalog, seasonal tracker, and personal watchlist",
+    state: "HTTP 200 · Public",
+    repo: "https://github.com/PurohitBhagyesh/anime-watch-recommendation"
+  }
+};
+
+const wbTabs = Array.from(document.querySelectorAll(".wb-tab"));
+const wbDomain = document.getElementById("wb-domain");
+const wbPlatform = document.getElementById("wb-platform");
+const wbPurpose = document.getElementById("wb-purpose");
+const wbState = document.getElementById("wb-state");
+const wbRepo = document.getElementById("wb-repo");
+
+for (const tab of wbTabs) {
+  tab.addEventListener("click", () => {
+    const key = tab.dataset.wb;
+    const item = WORKBENCH_ITEMS[key];
+    if (!item) return;
+
+    for (const btn of wbTabs) {
+      btn.setAttribute("aria-selected", btn === tab ? "true" : "false");
+    }
+    if (wbDomain) {
+      wbDomain.textContent = item.domain;
+      wbDomain.href = item.href;
+    }
+    if (wbPlatform) wbPlatform.textContent = item.platform;
+    if (wbPurpose) wbPurpose.textContent = item.purpose;
+    if (wbState) wbState.textContent = item.state;
+    if (wbRepo) wbRepo.href = item.repo;
+  });
+}
+
+/* =========================================================
+   4. Scrollspy (Native scroll-target-group + IntersectionObserver fallback)
    ========================================================= */
 const navLinks = Array.from(document.querySelectorAll('.site-menu a[href^="#"]'));
 const trackedSections = Array.from(document.querySelectorAll("main section[id]"));
@@ -141,7 +197,7 @@ if (CSS.supports("scroll-target-group: auto")) {
 }
 
 /* =========================================================
-   4. Project Filtering & Native <dialog> Quick Preview
+   5. Project Filtering & Native <dialog> Quick Preview
    ========================================================= */
 const filterChips = Array.from(document.querySelectorAll(".filter-chip"));
 const projectCards = Array.from(document.querySelectorAll(".project-card"));
@@ -174,97 +230,97 @@ for (const chip of filterChips) {
 
 const PROJECT_DETAILS = {
   openlid: {
-    category: "macOS / Swift",
+    category: "01 · macOS / Swift",
     title: "OpenLid",
     summary:
       "A lightweight macOS utility that lets MacBooks stay awake and running cleanly with the lid closed—without needing an external display.",
     highlights: [
-      "Built natively in Swift for minimal background overhead.",
-      "Packaged with a dedicated Homebrew tap for easy installation.",
-      "Focused landing page live at openlid.devs.li."
+      "Built natively in Swift for minimal background overhead",
+      "Packaged with a dedicated Homebrew tap for easy installation",
+      "Landing page live at openlid.devs.li"
     ],
     stack: ["Swift", "macOS", "Homebrew"],
     links: [
-      { label: "Live Site", href: "https://openlid.devs.li", primary: true },
-      { label: "GitHub Repo", href: "https://github.com/PurohitBhagyesh/openlid", primary: false }
+      { label: "Live site", href: "https://openlid.devs.li", primary: true },
+      { label: "GitHub repo", href: "https://github.com/PurohitBhagyesh/openlid", primary: false }
     ]
   },
   synapselab: {
-    category: "Web · Python",
+    category: "02 · Web & Python",
     title: "SynapseLab",
     summary:
-      "An interactive 3D neural network visualizer paired with a live Python code lab designed to help students understand forward passes visually.",
+      "An interactive 3D neural network visualizer paired with a live Python code lab designed to help students inspect forward passes visually.",
     highlights: [
-      "Hardware-accelerated 3D neural connections rendered right in the browser.",
-      "Zero external runtime dependencies for instant classroom loading.",
-      "Live interactive demo deployed at synapselab.devs.li."
+      "Hardware-accelerated 3D neural connections rendered directly in the browser",
+      "Zero external runtime dependencies for instant loading",
+      "Live interactive demo deployed at synapselab.devs.li"
     ],
     stack: ["HTML5 / 3D", "Python", "Zero-Dep"],
     links: [
-      { label: "Live Site", href: "https://synapselab.devs.li/", primary: true },
-      { label: "GitHub Repo", href: "https://github.com/PurohitBhagyesh/synapselab", primary: false }
+      { label: "Live site", href: "https://synapselab.devs.li/", primary: true },
+      { label: "GitHub repo", href: "https://github.com/PurohitBhagyesh/synapselab", primary: false }
     ]
   },
   animesenpai: {
-    category: "Web App",
+    category: "03 · Web app",
     title: "AnimeSenpai",
     summary:
       "An independent, ad-free anime discovery catalog, seasonal airing tracker, and personal watchlist powered by the live AniList GraphQL API.",
     highlights: [
-      "Strongly typed TypeScript frontend consuming AniList GraphQL queries.",
-      "Fast seasonal filtering and distraction-free catalog browsing.",
-      "Deployed in production at animesenpai.online."
+      "Strongly typed TypeScript frontend consuming AniList GraphQL queries",
+      "Fast seasonal filtering and distraction-free catalog browsing",
+      "Deployed in production at animesenpai.online"
     ],
     stack: ["TypeScript", "GraphQL", "AniList API"],
     links: [
-      { label: "Live Site", href: "https://www.animesenpai.online/", primary: true },
-      { label: "GitHub Repo", href: "https://github.com/PurohitBhagyesh/anime-watch-recommendation", primary: false }
+      { label: "Live site", href: "https://www.animesenpai.online/", primary: true },
+      { label: "GitHub repo", href: "https://github.com/PurohitBhagyesh/anime-watch-recommendation", primary: false }
     ]
   },
   "classroom-sync": {
-    category: "Python & AI",
+    category: "04 · Python & AI",
     title: "Classroom to Calendar Sync",
     summary:
       "Automated productivity pipeline connecting Google Classroom assignments directly to Google Calendar and Tasks with PDF deadline extraction.",
     highlights: [
-      "Extracts assignment deadlines from attached course PDFs automatically.",
-      "Integrates Gemini AI workflows for structured homework assistance.",
-      "Syncs tasks across Google Classroom, Calendar, Tasks, and Gmail."
+      "Extracts assignment deadlines from attached course PDFs automatically",
+      "Integrates Gemini AI workflows for structured homework assistance",
+      "Syncs tasks across Google Classroom, Calendar, Tasks, and Gmail"
     ],
     stack: ["Python", "Google APIs", "Gemini AI"],
     links: [
-      { label: "GitHub Repo", href: "https://github.com/PurohitBhagyesh/classroom-to-calendar-sync", primary: true }
+      { label: "GitHub repo", href: "https://github.com/PurohitBhagyesh/classroom-to-calendar-sync", primary: true }
     ]
   },
   "web-elements": {
-    category: "Web Toolkit",
+    category: "05 · Web toolkit",
     title: "Web Elements",
     summary:
       "Zero-dependency floating web widgets tailored for indie developers and creators: direct 1-click UPI donations and native Web Share dialogs.",
     highlights: [
-      "Drop-in Vanilla ES6+ and CSS custom properties with zero external SDKs.",
-      "Direct UPI flow with 0% platform fees and instant settlement.",
-      "Interactive configurator live on GitHub Pages."
+      "Drop-in Vanilla ES6+ and CSS custom properties with zero external SDKs",
+      "Direct UPI flow with 0% platform fees and instant settlement",
+      "Interactive configurator live on GitHub Pages"
     ],
     stack: ["JavaScript", "CSS Variables", "Web Share API"],
     links: [
-      { label: "Live Configurator", href: "https://purohitbhagyesh.github.io/web-elements/", primary: true },
-      { label: "GitHub Repo", href: "https://github.com/PurohitBhagyesh/web-elements", primary: false }
+      { label: "Live configurator", href: "https://purohitbhagyesh.github.io/web-elements/", primary: true },
+      { label: "GitHub repo", href: "https://github.com/PurohitBhagyesh/web-elements", primary: false }
     ]
   },
   chibi: {
-    category: "macOS / Swift",
+    category: "06 · macOS / Swift",
     title: "Chibi Companion",
     summary:
-      "A playful, interactive desktop companion application for macOS combining SwiftUI views with native AppKit window management.",
+      "An interactive desktop companion application for macOS combining SwiftUI views with native AppKit window management.",
     highlights: [
-      "Interactive character state right on the macOS desktop.",
-      "Combines declarative SwiftUI layout with AppKit window APIs.",
-      "Open-source macOS application project on GitHub."
+      "Interactive character state right on the macOS desktop",
+      "Combines declarative SwiftUI layout with AppKit window APIs",
+      "Open-source macOS application project on GitHub"
     ],
     stack: ["Swift", "SwiftUI", "AppKit"],
     links: [
-      { label: "GitHub Repo", href: "https://github.com/PurohitBhagyesh/ChibiCompanion-macApp", primary: true }
+      { label: "GitHub repo", href: "https://github.com/PurohitBhagyesh/ChibiCompanion-macApp", primary: true }
     ]
   }
 };
@@ -331,7 +387,7 @@ dialog?.addEventListener("click", (event) => {
 });
 
 /* =========================================================
-   5. Copy Portfolio URL & Demo Contact Form Validation
+   6. Copy Portfolio URL & Demo Contact Form Validation
    ========================================================= */
 const copyUrlBtn = document.getElementById("copy-site-url");
 const copyBadge = document.getElementById("copy-badge");
@@ -341,7 +397,7 @@ copyUrlBtn?.addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText(url);
     if (copyBadge) {
-      copyBadge.textContent = "Copied!";
+      copyBadge.textContent = "Copied";
       setTimeout(() => {
         copyBadge.textContent = "Copy";
       }, 2200);
@@ -359,14 +415,14 @@ if (contactForm) {
     {
       input: document.getElementById("contact-name"),
       error: document.getElementById("name-error"),
-      message: (el) => (el.validity.valueMissing ? "Please enter your name." : "")
+      message: (el) => (el.validity.valueMissing ? "Please enter your name" : "")
     },
     {
       input: document.getElementById("contact-email"),
       error: document.getElementById("email-error"),
       message: (el) => {
-        if (el.validity.valueMissing) return "Please enter your email address.";
-        if (el.validity.typeMismatch) return "Please enter a valid email address.";
+        if (el.validity.valueMissing) return "Please enter your email address";
+        if (el.validity.typeMismatch) return "Please enter a valid email address";
         return "";
       }
     },
@@ -374,8 +430,8 @@ if (contactForm) {
       input: document.getElementById("contact-message"),
       error: document.getElementById("message-error"),
       message: (el) => {
-        if (el.validity.valueMissing) return "Please enter a short message.";
-        if (el.validity.tooShort) return "Message must be at least 10 characters.";
+        if (el.validity.valueMissing) return "Please enter a short message";
+        if (el.validity.tooShort) return "Message must be at least 10 characters";
         return "";
       }
     }
@@ -423,7 +479,7 @@ if (contactForm) {
 
     if (formStatus) {
       formStatus.hidden = false;
-      formStatus.textContent = `Demo preview: Thanks, ${senderName}! No message was transmitted because this demo has no backend yet—reach out directly via Email, WhatsApp, LinkedIn, Instagram, or GitHub.`;
+      formStatus.textContent = `Demo preview for ${senderName}. No message was transmitted because this preview has no backend yet—reach out via Email, WhatsApp, LinkedIn, Instagram, or GitHub.`;
     }
     contactForm.reset();
     for (const field of fields) {

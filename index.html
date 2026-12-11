@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Purohit Bhagyesh — Software Developer</title>
-  <meta name="description" content="Portfolio demo for Purohit Bhagyesh, Software Developer building web apps, Python automation & AI tools, and native macOS software.">
+  <meta name="description" content="Portfolio demo for Purohit Bhagyesh, Software Developer building web applications, Python automation tools, and native macOS software.">
   <meta name="author" content="Purohit Bhagyesh">
   <link rel="canonical" href="https://purohitbhagyesh.devs.li/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -26,12 +26,12 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://purohitbhagyesh.devs.li/">
   <meta property="og:title" content="Purohit Bhagyesh — Software Developer">
-  <meta property="og:description" content="Software Developer building web applications, Python & AI automation, and native macOS apps.">
+  <meta property="og:description" content="Software Developer building web applications, Python automation, and native macOS utilities.">
 
-  <!-- Typography (gracefully falls back to system fonts) -->
+  <!-- Typography (Inter + JetBrains Mono with system fallbacks) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -43,7 +43,7 @@
       <a class="site-brand" href="#top">
         <span class="brand-mark" aria-hidden="true">PB</span>
         <span class="brand-copy">
-          <strong class="brand-name">Purohit Bhagyesh</strong>
+          <span class="brand-name">Purohit Bhagyesh</span>
           <span class="brand-role">Software Developer</span>
         </span>
       </a>
@@ -57,7 +57,7 @@
             popovertargetaction="toggle"
             aria-controls="site-menu"
           >
-            <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
               <line x1="4" y1="7" x2="20" y2="7"/>
               <line x1="4" y1="12" x2="20" y2="12"/>
               <line x1="4" y1="17" x2="20" y2="17"/>
@@ -79,13 +79,13 @@
           type="button"
         >
           <span class="theme-option theme-to-dark">
-            <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
             </svg>
             <span class="visually-hidden">Switch to dark theme</span>
           </span>
           <span class="theme-option theme-to-light">
-            <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="4"/>
               <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
             </svg>
@@ -101,24 +101,23 @@
     <section class="hero" aria-labelledby="main-heading">
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="demo-pill">
+          <p class="hero-meta">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>Portfolio Demo</span>
-            <span class="pill-sep" aria-hidden="true">·</span>
             <span class="mono-text">purohitbhagyesh.devs.li</span>
-          </div>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <span>Portfolio demo</span>
+          </p>
 
           <p class="hero-role">Software Developer</p>
           <h1 id="main-heading" class="hero-title" tabindex="-1">Purohit Bhagyesh</h1>
 
           <p class="hero-summary">
-            Computer Engineering student building fast, practical software across
-            <strong>modern web apps</strong>, <strong>Python &amp; AI automation</strong>, and
-            <strong>native macOS utilities</strong>.
+            Computer Engineering student building web applications, Python automation pipelines,
+            and native macOS utilities.
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-primary" href="#projects">View projects</a>
             <a
               class="btn btn-secondary"
               href="https://github.com/PurohitBhagyesh"
@@ -126,33 +125,60 @@
               rel="noopener noreferrer"
             >
               <span>GitHub</span>
-              <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M7 17 17 7M7 7h10v10"/>
               </svg>
             </a>
-            <a class="btn btn-ghost" href="#contact">Contact</a>
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Developer snapshot">
-          <div class="card-chrome" aria-hidden="true">
-            <span class="chrome-dot"></span>
-            <span class="chrome-dot"></span>
-            <span class="chrome-dot"></span>
-            <span class="chrome-title">developer.profile.json</span>
+        <!-- Coded product workbench moment -->
+        <aside class="workbench" aria-label="Shipped software preview">
+          <div class="workbench-head">
+            <div class="workbench-chrome" aria-hidden="true">
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+            </div>
+            <span class="workbench-label mono-text">shipped-index</span>
+            <span class="workbench-badge mono-text">3 live</span>
           </div>
-          <pre class="profile-code"><code><span class="tok-brace">{</span>
-  <span class="tok-key">"name"</span>: <span class="tok-str">"Purohit Bhagyesh"</span>,
-  <span class="tok-key">"title"</span>: <span class="tok-str">"Software Developer"</span>,
-  <span class="tok-key">"website"</span>: <span class="tok-str">"https://purohitbhagyesh.devs.li"</span>,
-  <span class="tok-key">"education"</span>: <span class="tok-str">"Diploma in Computer Engineering"</span>,
-  <span class="tok-key">"focus"</span>: <span class="tok-brace">[</span>
-    <span class="tok-str">"Web Platforms"</span>,
-    <span class="tok-str">"Python &amp; AI Workflows"</span>,
-    <span class="tok-str">"macOS / Swift Apps"</span>
-  <span class="tok-brace">]</span>,
-  <span class="tok-key">"build"</span>: <span class="tok-str">"Interactive Demo v1"</span>
-<span class="tok-brace">}</span></code></pre>
+
+          <div class="workbench-tabs" role="tablist" aria-label="Featured software previews">
+            <button type="button" class="wb-tab" role="tab" aria-selected="true" aria-controls="wb-panel" data-wb="openlid">
+              OpenLid
+            </button>
+            <button type="button" class="wb-tab" role="tab" aria-selected="false" aria-controls="wb-panel" data-wb="synapselab">
+              SynapseLab
+            </button>
+            <button type="button" class="wb-tab" role="tab" aria-selected="false" aria-controls="wb-panel" data-wb="animesenpai">
+              AnimeSenpai
+            </button>
+          </div>
+
+          <div class="workbench-body" id="wb-panel" role="tabpanel">
+            <div class="wb-row">
+              <span class="wb-key mono-text">Domain</span>
+              <a class="wb-val mono-text" id="wb-domain" href="https://openlid.devs.li" target="_blank" rel="noopener noreferrer">openlid.devs.li</a>
+            </div>
+            <div class="wb-row">
+              <span class="wb-key mono-text">Platform</span>
+              <span class="wb-val" id="wb-platform">macOS · Swift · Homebrew</span>
+            </div>
+            <div class="wb-row">
+              <span class="wb-key mono-text">Purpose</span>
+              <span class="wb-val" id="wb-purpose">Keep MacBooks running cleanly with the lid closed without an external display</span>
+            </div>
+            <div class="wb-foot">
+              <span class="wb-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span class="mono-text" id="wb-state">HTTP 200 · Public</span>
+              </span>
+              <a class="wb-repo mono-text" id="wb-repo" href="https://github.com/PurohitBhagyesh/openlid" target="_blank" rel="noopener noreferrer">
+                Source →
+              </a>
+            </div>
+          </div>
         </aside>
       </div>
     </section>
@@ -161,55 +187,54 @@
     <section id="about" class="section" tabindex="-1" aria-labelledby="about-heading">
       <div class="container">
         <div class="section-header">
-          <p class="section-kicker">01 / About</p>
-          <h2 id="about-heading">Engineering across web, automation, and desktop</h2>
+          <p class="section-index mono-text">01 · About</p>
+          <h2 id="about-heading">Focused software across web, automation, and desktop</h2>
           <p class="section-lead">
-            I enjoy turning complex problems into clean, zero-bloat tools—whether that means
-            interactive browser experiences, AI-assisted student productivity pipelines, or native
-            macOS apps shipped with Homebrew.
+            Pursuing a Diploma in Computer Engineering while shipping practical tools—from zero-dependency
+            browser apps and Google Classroom sync scripts to native Swift utilities for macOS.
           </p>
         </div>
 
         <div class="pillars-grid">
           <article class="pillar-card reveal-card">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <div class="pillar-top">
+              <svg class="icon-svg pillar-icon" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="16 18 22 12 16 6"/>
                 <polyline points="8 6 2 12 8 18"/>
               </svg>
+              <h3>Web applications</h3>
             </div>
-            <h3>Web Applications</h3>
             <p>
-              Responsive interfaces, GraphQL integrations, Web Audio DSP, and lightweight
-              zero-dependency UI components built on modern web standards.
+              Responsive interfaces, GraphQL clients, Web Audio processing, and zero-dependency
+              drop-in components built on web standards.
             </p>
           </article>
 
           <article class="pillar-card reveal-card">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <div class="pillar-top">
+              <svg class="icon-svg pillar-icon" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
               </svg>
+              <h3>Python and AI workflows</h3>
             </div>
-            <h3>Python &amp; AI Automation</h3>
             <p>
-              Practical automation combining Google Classroom, Calendar, Tasks, PDF deadline
-              extraction, and Gemini AI workflows.
+              Automated sync between Google Classroom, Calendar, and Tasks with PDF deadline
+              parsing and Gemini-assisted study tooling.
             </p>
           </article>
 
           <article class="pillar-card reveal-card">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <div class="pillar-top">
+              <svg class="icon-svg pillar-icon" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="2" y="3" width="20" height="14" rx="2"/>
                 <line x1="8" y1="21" x2="16" y2="21"/>
                 <line x1="12" y1="17" x2="12" y2="21"/>
               </svg>
+              <h3>Native macOS apps</h3>
             </div>
-            <h3>Native macOS Apps</h3>
             <p>
-              Focused desktop utilities written in Swift, SwiftUI, and AppKit with clean system
-              integration and simple distribution.
+              Lightweight desktop utilities written in Swift, SwiftUI, and AppKit with clean
+              system integration and Homebrew packaging.
             </p>
           </article>
         </div>
@@ -221,11 +246,11 @@
       <div class="container">
         <div class="section-header projects-header">
           <div>
-            <p class="section-kicker">02 / Selected Work</p>
+            <p class="section-index mono-text">02 · Selected work</p>
             <h2 id="projects-heading">Featured projects</h2>
             <p class="section-lead">
-              A demo showcase of public repositories and live deployments. Filter by domain or
-              open any project for an overview.
+              Public repositories and live deployments. Filter by platform or open a project
+              for architecture notes.
             </p>
           </div>
 
@@ -237,15 +262,15 @@
           </div>
         </div>
 
-        <p id="projects-count" class="projects-count" role="status" aria-live="polite">
+        <p id="projects-count" class="projects-count mono-text" role="status" aria-live="polite">
           Showing 6 of 6 projects
         </p>
 
         <div class="projects-grid" id="projects-grid">
           <article class="project-card reveal-card" data-categories="macos">
             <div class="project-meta">
-              <span class="project-tag">macOS / Swift</span>
-              <span class="project-status">Live</span>
+              <span class="project-tag mono-text">01 · macOS / Swift</span>
+              <span class="project-status mono-text">Live</span>
             </div>
             <h3>OpenLid</h3>
             <p>
@@ -272,8 +297,8 @@
 
           <article class="project-card reveal-card" data-categories="web python">
             <div class="project-meta">
-              <span class="project-tag">Web · Python</span>
-              <span class="project-status">Live</span>
+              <span class="project-tag mono-text">02 · Web &amp; Python</span>
+              <span class="project-status mono-text">Live</span>
             </div>
             <h3>SynapseLab</h3>
             <p>
@@ -300,8 +325,8 @@
 
           <article class="project-card reveal-card" data-categories="web">
             <div class="project-meta">
-              <span class="project-tag">Web App</span>
-              <span class="project-status">Live</span>
+              <span class="project-tag mono-text">03 · Web app</span>
+              <span class="project-status mono-text">Live</span>
             </div>
             <h3>AnimeSenpai</h3>
             <p>
@@ -328,12 +353,12 @@
 
           <article class="project-card reveal-card" data-categories="python">
             <div class="project-meta">
-              <span class="project-tag">Python &amp; AI</span>
-              <span class="project-status">Open Source</span>
+              <span class="project-tag mono-text">04 · Python &amp; AI</span>
+              <span class="project-status mono-text">Open source</span>
             </div>
             <h3>Classroom to Calendar Sync</h3>
             <p>
-              Automated Google Classroom to Calendar &amp; Tasks sync featuring PDF deadline
+              Automated Google Classroom to Calendar and Tasks sync featuring PDF deadline
               extraction and Gemini AI homework tooling.
             </p>
             <ul class="tech-list" aria-label="Technologies used">
@@ -353,8 +378,8 @@
 
           <article class="project-card reveal-card" data-categories="web">
             <div class="project-meta">
-              <span class="project-tag">Web Toolkit</span>
-              <span class="project-status">Live</span>
+              <span class="project-tag mono-text">05 · Web toolkit</span>
+              <span class="project-status mono-text">Live</span>
             </div>
             <h3>Web Elements</h3>
             <p>
@@ -381,8 +406,8 @@
 
           <article class="project-card reveal-card" data-categories="macos">
             <div class="project-meta">
-              <span class="project-tag">macOS / Swift</span>
-              <span class="project-status">Open Source</span>
+              <span class="project-tag mono-text">06 · macOS / Swift</span>
+              <span class="project-status mono-text">Open source</span>
             </div>
             <h3>Chibi Companion</h3>
             <p>
@@ -411,10 +436,10 @@
     <section id="skills" class="section" tabindex="-1" aria-labelledby="skills-heading">
       <div class="container">
         <div class="section-header">
-          <p class="section-kicker">03 / Toolkit</p>
-          <h2 id="skills-heading">Languages &amp; technologies</h2>
+          <p class="section-index mono-text">03 · Toolkit</p>
+          <h2 id="skills-heading">Languages and technologies</h2>
           <p class="section-lead">
-            Core languages, frameworks, and platforms used across recent shipped work.
+            Core languages, frameworks, and platforms used across shipped repositories.
           </p>
         </div>
 
@@ -432,7 +457,7 @@
           </div>
 
           <div class="skill-group reveal-card">
-            <h3>Frameworks &amp; APIs</h3>
+            <h3>Frameworks and APIs</h3>
             <ul class="pill-list">
               <li>SwiftUI &amp; AppKit</li>
               <li>GraphQL (AniList)</li>
@@ -444,7 +469,7 @@
           </div>
 
           <div class="skill-group reveal-card">
-            <h3>Workflow &amp; Deployment</h3>
+            <h3>Workflow and deployment</h3>
             <ul class="pill-list">
               <li>Git &amp; GitHub</li>
               <li>Vercel</li>
@@ -462,49 +487,49 @@
     <section id="contact" class="section section-tinted" tabindex="-1" aria-labelledby="contact-heading">
       <div class="container contact-grid">
         <div class="contact-info">
-          <p class="section-kicker">04 / Contact</p>
-          <h2 id="contact-heading">Let&apos;s build something together</h2>
+          <p class="section-index mono-text">04 · Contact</p>
+          <h2 id="contact-heading">Get in touch</h2>
           <p class="section-lead">
-            This portfolio is currently running as an interactive demo. Reach out directly via
-            GitHub or LinkedIn, or test the demo inquiry form.
+            Reach out directly via email, WhatsApp, or social links, or test the demo inquiry
+            form below.
           </p>
 
           <ul class="contact-links">
             <li>
               <a href="mailto:purohitunofficialbhagyesh@gmail.com">
-                <strong>Email</strong>
-                <span>purohitunofficialbhagyesh@gmail.com</span>
+                <span class="contact-label">Email</span>
+                <span class="contact-value mono-text">purohitunofficialbhagyesh@gmail.com</span>
               </a>
             </li>
             <li>
               <a href="https://wa.me/917861965480" target="_blank" rel="noopener noreferrer">
-                <strong>WhatsApp</strong>
-                <span>Chat on WhatsApp</span>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">Chat on WhatsApp</span>
               </a>
             </li>
             <li>
               <a href="https://www.linkedin.com/in/purohitbhgyesh" target="_blank" rel="noopener noreferrer">
-                <strong>LinkedIn</strong>
-                <span>linkedin.com/in/purohitbhgyesh</span>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value mono-text">linkedin.com/in/purohitbhgyesh</span>
               </a>
             </li>
             <li>
               <a href="https://github.com/PurohitBhagyesh" target="_blank" rel="noopener noreferrer">
-                <strong>GitHub</strong>
-                <span>github.com/PurohitBhagyesh</span>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value mono-text">github.com/PurohitBhagyesh</span>
               </a>
             </li>
             <li>
               <a href="https://www.instagram.com/purohitshivam23/" target="_blank" rel="noopener noreferrer">
-                <strong>Instagram</strong>
-                <span>@purohitshivam23</span>
+                <span class="contact-label">Instagram</span>
+                <span class="contact-value mono-text">@purohitshivam23</span>
               </a>
             </li>
             <li>
               <button type="button" class="copy-url-btn" id="copy-site-url">
-                <strong>Portfolio URL</strong>
-                <span>https://purohitbhagyesh.devs.li</span>
-                <span class="copy-badge" id="copy-badge">Copy</span>
+                <span class="contact-label">Portfolio URL</span>
+                <span class="contact-value mono-text">https://purohitbhagyesh.devs.li</span>
+                <span class="copy-badge mono-text" id="copy-badge">Copy</span>
               </button>
             </li>
           </ul>
@@ -513,7 +538,7 @@
         <form class="contact-form" id="demo-contact-form" aria-labelledby="form-heading" novalidate>
           <div class="form-top">
             <h3 id="form-heading">Send a message</h3>
-            <span class="demo-tag">Demo Mode</span>
+            <span class="demo-tag mono-text">Demo mode</span>
           </div>
 
           <div class="form-field">
@@ -555,11 +580,11 @@
               required
               aria-describedby="message-hint message-error"
             ></textarea>
-            <p class="field-hint" id="message-hint">At least 10 characters.</p>
+            <p class="field-hint" id="message-hint">At least 10 characters</p>
             <p class="field-error" id="message-error" aria-live="polite"></p>
           </div>
 
-          <button type="submit" class="btn btn-primary btn-submit">Preview Demo Submission</button>
+          <button type="submit" class="btn btn-primary btn-submit">Preview demo submission</button>
 
           <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
         </form>
@@ -570,7 +595,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <p class="footer-brand"><strong>Purohit Bhagyesh</strong> · Software Developer</p>
+        <p class="footer-brand">Purohit Bhagyesh · Software Developer</p>
         <p class="footer-note">Demo build for <a href="https://purohitbhagyesh.devs.li">purohitbhagyesh.devs.li</a></p>
       </div>
       <div class="footer-links">
@@ -590,11 +615,11 @@
     <div class="dialog-shell">
       <div class="dialog-head">
         <div>
-          <p class="section-kicker" id="dialog-category">Project</p>
+          <p class="section-index mono-text" id="dialog-category">Project</p>
           <h2 id="dialog-title">Project Title</h2>
         </div>
         <button type="button" class="dialog-close" id="dialog-close" aria-label="Close preview">
-          <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <svg class="icon-svg" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
             <line x1="18" y1="6" x2="6" y2="18"/>
             <line x1="6" y1="6" x2="18" y2="18"/>
           </svg>
