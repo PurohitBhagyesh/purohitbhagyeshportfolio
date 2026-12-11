@@ -19,7 +19,8 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 ### Features
 
 - **Header & Hero:** Features **Purohit Bhagyesh** · **Software Developer** in the site header and hero section with direct project and GitHub actions.
-- **3D Surface Depth:** Capability, project, and toolkit cards respond to pointer hover with subtle CSS `perspective` 3D tilt while respecting `prefers-reduced-motion`.
+- **Interactive Koi Pond & Rippling Water Background:** Full-viewport HTML5 `<canvas>` pond inspired by classic interactive water wallpapers—featuring articulated swimming Koi fish, smooth riverbed depth, cursor wake ripples, and tap/click splash physics that gently scatter nearby fish while respecting `prefers-reduced-motion`.
+- **Transparent 3D-Edged Glass UI:** All sections and chrome float cleanly over the interactive pond with translucent blurred surfaces, sculpted 3D chamfered bevel edges, and pointer-driven 3D tilt.
 - **Adaptive Navigation:** Single semantic `<nav>` landmark that switches seamlessly between an inline header bar and a native `popover="auto"` menu with CSS Anchor Positioning fallback.
 - **Light & Dark Theme Support:** System-first `color-scheme: light dark` synchronized across both `<meta name="color-scheme">` and `html[data-theme]` with pre-paint FOUC prevention and an accessible two-state theme override toggle.
 - **Featured Projects & Interactive Filtering:** Showcases real public repositories across Web, Python & AI, and macOS / Swift with category filters and a native `<dialog>` quick-preview modal.
@@ -35,7 +36,7 @@ Built on an Apple Liquid Glass interface paired with the [`unslop`](.agents/skil
 
 - **Light Mode:** Warm Rolex Ivory (`#f4f2ec`) and Champagne Stone (`#eae6dc`) surfaces with translucent Ivory Liquid Glass cards, Deep Evergreen (`#092217`) ink, official Rolex Green (`#006039`) primary actions, and Heritage Gold (`#7a5b18`) accents.
 - **Dark Mode:** Nocturnal Evergreen (`#041c12`) and Deep Heritage Forest (`#072619`) surfaces with translucent Emerald Liquid Glass cards, Warm Ivory (`#f4f1ea`) text, and Rolex Champagne Gold (`#c9a44c`) highlights and CTAs.
-- **Liquid Glass & Layout:** Floating frosted capsule header, `backdrop-filter: blur(24px) saturate(185%)` translucent panels with specular rim highlights, generous section pacing, SF Pro & SF/JetBrains Mono system typography, seamless tonal section transitions without horizontal divider lines, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
+- **Liquid Glass & 3D Edges:** Floating frosted capsule header, ultra-transparent blurred panels (`backdrop-filter: blur(14px) saturate(165%)`) with sculpted 3D bevel rims and bottom thickness lips, generous section pacing, SF Pro & SF/JetBrains Mono system typography, zero horizontal section divider lines, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
@@ -60,8 +61,8 @@ Built on an Apple Liquid Glass interface paired with the [`unslop`](.agents/skil
 ├── index.html                       # Semantic document structure, landmarks & modal
 ├── resume.html                      # Printable ATS-friendly web resume
 ├── RESUME.md                        # Markdown resume compiled from GitHub & profile links
-├── styles.css                       # Rolex palette + Apple UI Liquid Glass & theme tokens
-├── app.js                           # Theme sync, nav fit observer, filters, 3D & print
+├── styles.css                       # Transparent Rolex 3D glass UI & theme tokens
+├── app.js                           # Koi pond canvas, theme sync, nav, filters & 3D tilt
 ├── favicon.svg                      # Rolex Green & Gold PB SVG favicon
 ├── og-image.svg                     # Open Graph / social preview card (1200x630)
 ├── google5fefb455a4f252a7.html      # Google Search Console site verification file
