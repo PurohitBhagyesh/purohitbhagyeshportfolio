@@ -8,8 +8,8 @@
   <meta name="keywords" content="Purohit Bhagyesh, Software Developer, Web Developer, Python Automation, Swift macOS Developer, OpenLid, SynapseLab, AnimeSenpai, Portfolio">
   <meta name="author" content="Purohit Bhagyesh">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="theme-color" content="#d1f2eb" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#013220" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f2ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#041c12" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://purohitbhagyesh.devs.li/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
@@ -20,6 +20,7 @@
       const savedScheme = localStorage.getItem("color-scheme");
       if (savedScheme === "light" || savedScheme === "dark") {
         document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+        document.documentElement.dataset.theme = savedScheme;
       }
     } catch {
       // Ignore storage access errors in restricted browsing contexts.
@@ -97,7 +98,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
@@ -626,6 +627,6 @@
     </div>
   </dialog>
 
-  <script type="module" src="app.js?v=6"></script>
+  <script type="module" src="app.js?v=7"></script>
 </body>
 </html>

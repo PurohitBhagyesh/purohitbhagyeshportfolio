@@ -15,14 +15,31 @@ function getSystemScheme() {
 }
 
 function getEffectiveScheme() {
-  const content = schemeMeta.getAttribute("content");
+  const forced = document.documentElement.dataset.theme;
+  if (forced === "light" || forced === "dark") return forced;
+  const content = schemeMeta?.getAttribute("content");
   if (content === "light" || content === "dark") return content;
   return getSystemScheme();
 }
 
-function applyStoredScheme(value) {
-  schemeMeta.setAttribute("content", value === "light" || value === "dark" ? value : "light dark");
+function syncThemeToggleState() {
+  const isDark = getEffectiveScheme() === "dark";
+  themeToggle?.setAttribute("aria-pressed", String(isDark));
 }
+
+function applyStoredScheme(value) {
+  const normalized = value === "light" || value === "dark" ? value : "light dark";
+  schemeMeta?.setAttribute("content", normalized);
+  if (normalized === "light" || normalized === "dark") {
+    document.documentElement.dataset.theme = normalized;
+  } else {
+    delete document.documentElement.dataset.theme;
+  }
+  syncThemeToggleState();
+}
+
+syncThemeToggleState();
+darkQuery.addEventListener("change", syncThemeToggleState);
 
 themeToggle?.addEventListener("click", () => {
   const targetScheme = getEffectiveScheme() === "dark" ? "light" : "dark";

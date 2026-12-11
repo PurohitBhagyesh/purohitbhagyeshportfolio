@@ -21,7 +21,7 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 - **Header & Hero:** Features **Purohit Bhagyesh** · **Software Developer** in the site header and hero section with direct project and GitHub actions.
 - **3D Surface Depth:** Capability, project, and toolkit cards respond to pointer hover with subtle CSS `perspective` 3D tilt while respecting `prefers-reduced-motion`.
 - **Adaptive Navigation:** Single semantic `<nav>` landmark that switches seamlessly between an inline header bar and a native `popover="auto"` menu with CSS Anchor Positioning fallback.
-- **Light & Dark Theme Support:** System-first `color-scheme: light dark` using CSS `light-dark()` tokens on an Ink neutral ramp, FOUC prevention, and an accessible two-state theme override toggle.
+- **Light & Dark Theme Support:** System-first `color-scheme: light dark` synchronized across both `<meta name="color-scheme">` and `html[data-theme]` with pre-paint FOUC prevention and an accessible two-state theme override toggle.
 - **Featured Projects & Interactive Filtering:** Showcases real public repositories across Web, Python & AI, and macOS / Swift with category filters and a native `<dialog>` quick-preview modal.
 - **Capabilities & Toolkit:** Overview of core engineering areas (Web applications, Python & AI workflows, Native macOS apps).
 - **Full Printable Resume:** Dedicated [resume.html](resume.html) (`https://purohitbhagyesh.devs.li/resume.html`) and [RESUME.md](RESUME.md) compiled from verified GitHub repositories and social profiles, with print-to-PDF styling.
@@ -29,13 +29,13 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ---
 
-## Design System (Mint Whisper, Emerald Green, Royal Amethyst & Dark Evergreen)
+## Design System (Rolex Palette + Apple UI Liquid Glass)
 
-Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a cohesive four-tone luxury emerald palette (avoiding stark `#000000` black or `#ffffff` white in screen palettes):
+Built on an Apple Liquid Glass interface paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a Rolex-inspired color system (avoiding stark `#000000` black or `#ffffff` white in screen palettes):
 
-- **Light Mode:** Airy Mint Whisper (`#d1f2eb`) and Soft Mint Sage (`#c3ebe1`) surfaces paired with Luminous Mint-Porcelain (`#effcf9`) cards, Dark Evergreen (`#013220`) text, and Royal Amethyst (`#0b6e4f`) accents
-- **Dark Mode:** Deep Dark Evergreen (`#013220`) and Deep Royal Pine (`#053f2a`) surfaces paired with Mint Whisper (`#d1f2eb`) text, Royal Amethyst (`#0b6e4f`) controls, and Emerald Green (`#50c878`) interactive highlights
-- **Typography & Surfaces:** SF Pro system font stack paired with SF/JetBrains Mono, editorial Hero and 2-column About split, seamless tonal section transitions without horizontal divider lines, squircle cards with inner sheen, segmented pill controls, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
+- **Light Mode:** Warm Rolex Ivory (`#f4f2ec`) and Champagne Stone (`#eae6dc`) surfaces with translucent Ivory Liquid Glass cards, Deep Evergreen (`#092217`) ink, official Rolex Green (`#006039`) primary actions, and Heritage Gold (`#7a5b18`) accents.
+- **Dark Mode:** Nocturnal Evergreen (`#041c12`) and Deep Heritage Forest (`#072619`) surfaces with translucent Emerald Liquid Glass cards, Warm Ivory (`#f4f1ea`) text, and Rolex Champagne Gold (`#c9a44c`) highlights and CTAs.
+- **Liquid Glass & Layout:** Floating frosted capsule header, `backdrop-filter: blur(24px) saturate(185%)` translucent panels with specular rim highlights, generous section pacing, SF Pro & SF/JetBrains Mono system typography, seamless tonal section transitions without horizontal divider lines, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
@@ -60,9 +60,9 @@ Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/u
 ├── index.html                       # Semantic document structure, landmarks & modal
 ├── resume.html                      # Printable ATS-friendly web resume
 ├── RESUME.md                        # Markdown resume compiled from GitHub & profile links
-├── styles.css                       # Mint Whisper, Emerald, Royal Amethyst & Dark Evergreen tokens
-├── app.js                           # Theme toggle, nav fit observer, filters, 3D & print
-├── favicon.svg                      # Dark Evergreen & Emerald PB SVG favicon
+├── styles.css                       # Rolex palette + Apple UI Liquid Glass & theme tokens
+├── app.js                           # Theme sync, nav fit observer, filters, 3D & print
+├── favicon.svg                      # Rolex Green & Gold PB SVG favicon
 ├── og-image.svg                     # Open Graph / social preview card (1200x630)
 ├── google5fefb455a4f252a7.html      # Google Search Console site verification file
 ├── robots.txt                       # Search engine crawler directives
