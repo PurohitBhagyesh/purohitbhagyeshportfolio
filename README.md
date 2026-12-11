@@ -53,6 +53,8 @@ This workspace includes the [`unslop`](.agents/skills/unslop/SKILL.md) skill imp
 ├── app.js                           # Theme toggle, nav fit observer, workbench tabs, 3D & print
 ├── favicon.svg                      # Flat PB monogram SVG favicon
 ├── google5fefb455a4f252a7.html      # Google Search Console site verification file
+├── robots.txt                       # Search engine crawler directives
+├── sitemap.xml                      # XML sitemap for portfolio and resume pages
 └── README.md                        # Project documentation
 ```
 

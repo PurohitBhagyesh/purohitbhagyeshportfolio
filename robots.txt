@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://purohitbhagyesh.devs.li/sitemap.xml

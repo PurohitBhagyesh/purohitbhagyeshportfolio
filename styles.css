@@ -1319,6 +1319,12 @@ a.wb-val:hover {
   margin-block-end: 1.5rem;
 }
 
+.resume-toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
 .resume-sheet {
   max-inline-size: 56rem;
   margin-inline: auto;
