@@ -29,13 +29,13 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 
 ---
 
-## Design System (Apple Design & 60-30-10 Color Rule)
+## Design System (Warm Luxury Apple Aesthetic & 60-30-10 Color Rule)
 
-Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a strict **60-30-10 color rule**:
+Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/unslop/SKILL.md) craft discipline and a strict **60-30-10 color rule** (avoiding stark `#000000` black or `#ffffff` white in screen palettes):
 
-- **60% Dominant Canvas:** `#fbfbfd` (Light) / `#000000` (Dark)
-- **30% Secondary Surfaces & Structural Cards:** `#f5f5f7`, `#ffffff`, `#e8e8ed` (Light) / `#161617`, `#1d1d1f`, `#2c2c2e` (Dark)
-- **10% Accent (Apple System Blue):** `#0066cc` (Light) / `#2997ff` (Dark) reserved for primary CTAs, role accent, links, active segmented tabs, and the 3D orbital mesh
+- **60% Dominant Canvas:** Warm Alabaster `#f4efe6` (Light) / Midnight Slate `#121722` (Dark)
+- **30% Secondary Surfaces & Structural Cards:** `#eae3d6`, `#faf7f2`, `#e4dccd` (Light) / `#171d2b`, `#1c2333`, `#252e42` (Dark)
+- **10% Accent:** Prussian Sapphire `#1b4d89` (Light) / Champagne Gold `#d4a853` (Dark) reserved for primary CTAs, role accent, links, active segmented tabs, and the 3D orbital mesh
 - **Apple Surfaces & Typography:** SF Pro system font stack paired with SF/JetBrains Mono, translucent `saturate(180%) blur(20px)` sticky navigation bar, squircle cards, segmented pill controls, macOS window chrome, and `cubic-bezier(0.22, 1, 0.36, 1)` motion.
 - **Credit:** `unslop` was created by **Damir Sokolovsky** ([@heydamir](https://x.com/heydamir)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -53,7 +53,8 @@ Built on an Apple-inspired aesthetic paired with the [`unslop`](.agents/skills/u
 ├── RESUME.md                        # Markdown resume compiled from GitHub & profile links
 ├── styles.css                       # Ink ramp tokens, light-dark() themes, layout & print rules
 ├── app.js                           # Theme toggle, nav fit observer, workbench tabs, 3D & print
-├── favicon.svg                      # Flat PB monogram SVG favicon
+├── favicon.svg                      # Midnight Slate & Champagne Gold PB SVG favicon
+├── og-image.svg                     # Open Graph / social preview card (1200x630)
 ├── google5fefb455a4f252a7.html      # Google Search Console site verification file
 ├── robots.txt                       # Search engine crawler directives
 ├── sitemap.xml                      # XML sitemap for portfolio and resume pages
