@@ -1,6 +1,6 @@
 # Purohit Bhagyesh — Software Developer Portfolio
 
-> **Demo Preview:** Initial portfolio website demo for **Purohit Bhagyesh (Software Developer)**, refined with the imported [`unslop`](.agents/skills/unslop/SKILL.md) design skill and ready for deployment.
+> Personal portfolio website for **Purohit Bhagyesh (Software Developer)**, live at [https://purohitbhagyesh.devs.li](https://purohitbhagyesh.devs.li) and refined with the imported [`unslop`](.agents/skills/unslop/SKILL.md) design skill.
 
 - **Live Website:** [https://purohitbhagyesh.devs.li](https://purohitbhagyesh.devs.li)
 - **Repository:** [https://github.com/PurohitBhagyesh/purohitbhagyeshportfolio](https://github.com/PurohitBhagyesh/purohitbhagyeshportfolio)
@@ -16,7 +16,7 @@
 
 A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS, and vanilla JavaScript. Designed to deploy cleanly as a static site on Vercel at [`https://purohitbhagyesh.devs.li`](https://purohitbhagyesh.devs.li) without build-step friction.
 
-### What's in This Demo
+### Features
 
 - **Header & 3D Hero Workbench:** Features **Purohit Bhagyesh** · **Software Developer** in the sticky site header and hero section, paired with an interactive 3D geodesic lattice canvas (drag-to-orbit, pause/play, reset view) and a 3D-tilting **Shipped Software Workbench** (`OpenLid`, `SynapseLab`, `AnimeSenpai`).
 - **3D Surface Depth:** Capability, project, and toolkit cards respond to pointer hover with subtle CSS `perspective` 3D tilt while respecting `prefers-reduced-motion`.
@@ -24,7 +24,7 @@ A fast, zero-dependency personal portfolio built with semantic HTML, modern CSS,
 - **Light & Dark Theme Support:** System-first `color-scheme: light dark` using CSS `light-dark()` tokens on an Ink neutral ramp, FOUC prevention, and an accessible two-state theme override toggle.
 - **Featured Projects & Interactive Filtering:** Showcases real public repositories across Web, Python & AI, and macOS / Swift with category filters and a native `<dialog>` quick-preview modal.
 - **Capabilities & Toolkit:** Overview of core engineering areas (Web applications, Python & AI workflows, Native macOS apps).
-- **Contact & Demo Form:** Direct links for Email, WhatsApp, LinkedIn, GitHub, and Instagram plus an accessible demo inquiry form with client-side validation.
+- **Contact:** Direct links for Email, WhatsApp, LinkedIn, GitHub, and Instagram plus an accessible contact form with validation and `mailto:` handoff.
 
 ---
 
@@ -57,7 +57,7 @@ This workspace includes the [`unslop`](.agents/skills/unslop/SKILL.md) skill imp
 
 ## Local Preview
 
-Since this demo uses standard web platform APIs with zero build dependencies, preview it with any local static server:
+Since this site uses standard web platform APIs with zero build dependencies, preview it locally with any static server:
 
 ```bash
 python3 -m http.server 4173

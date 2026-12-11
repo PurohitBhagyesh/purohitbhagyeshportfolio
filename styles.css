@@ -1078,15 +1078,6 @@ a.wb-val:hover {
   font-weight: 500;
 }
 
-.demo-tag {
-  padding: 0.125rem 0.5rem;
-  border: 1px solid var(--hairline);
-  border-radius: var(--radius-tag);
-  background: var(--surface-raised);
-  color: var(--text-secondary);
-  font-size: 0.75rem;
-}
-
 .form-field {
   display: flex;
   flex-direction: column;

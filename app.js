@@ -253,7 +253,7 @@ const PROJECT_DETAILS = {
     highlights: [
       "Hardware-accelerated 3D neural connections rendered directly in the browser",
       "Zero external runtime dependencies for instant loading",
-      "Live interactive demo deployed at synapselab.devs.li"
+      "Live interactive site deployed at synapselab.devs.li"
     ],
     stack: ["HTML5 / 3D", "Python", "Zero-Dep"],
     links: [
@@ -632,9 +632,9 @@ if (!motionReduced.matches && window.matchMedia("(hover: hover)").matches) {
 }
 
 /* =========================================================
-   7. Demo Contact Form Validation
+   7. Contact Form Validation & Mailto Handoff
    ========================================================= */
-const contactForm = document.getElementById("demo-contact-form");
+const contactForm = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
 
 if (contactForm) {
@@ -703,10 +703,16 @@ if (contactForm) {
 
     const data = new FormData(contactForm);
     const senderName = String(data.get("name") || "").trim();
+    const senderEmail = String(data.get("email") || "").trim();
+    const senderMessage = String(data.get("message") || "").trim();
+
+    const subject = encodeURIComponent(`Portfolio inquiry from ${senderName}`);
+    const body = encodeURIComponent(`Name: ${senderName}\nEmail: ${senderEmail}\n\n${senderMessage}`);
+    window.location.href = `mailto:purohitunofficialbhagyesh@gmail.com?subject=${subject}&body=${body}`;
 
     if (formStatus) {
       formStatus.hidden = false;
-      formStatus.textContent = `Demo preview for ${senderName}. No message was transmitted because this preview has no backend yet—reach out via Email, WhatsApp, LinkedIn, Instagram, or GitHub.`;
+      formStatus.textContent = `Opening your email client to send your message to purohitunofficialbhagyesh@gmail.com.`;
     }
     contactForm.reset();
     for (const field of fields) {
