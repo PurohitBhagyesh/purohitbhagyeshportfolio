@@ -43,12 +43,13 @@ This workspace includes the [`unslop`](.agents/skills/unslop/SKILL.md) skill imp
 .
 ├── .agents/
 │   └── skills/
-│       └── unslop/         # Imported unslop skill (SKILL.md, references/, scripts/)
-├── index.html              # Semantic document structure, landmarks, workbench & modal
-├── styles.css              # Ink ramp tokens, light-dark() themes, layout & motion rules
-├── app.js                  # Theme toggle, nav fit observer, workbench tabs, filters & modal
-├── favicon.svg             # Flat PB monogram SVG favicon
-└── README.md               # Project documentation
+│       └── unslop/                  # Imported unslop skill (SKILL.md, references/, scripts/)
+├── index.html                       # Semantic document structure, landmarks, workbench & modal
+├── styles.css                       # Ink ramp tokens, light-dark() themes, layout & motion rules
+├── app.js                           # Theme toggle, nav fit observer, workbench tabs, filters & modal
+├── favicon.svg                      # Flat PB monogram SVG favicon
+├── google5fefb455a4f252a7.html      # Google Search Console site verification file
+└── README.md                        # Project documentation
 ```
 
 ---

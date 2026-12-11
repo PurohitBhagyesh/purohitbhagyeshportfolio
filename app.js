@@ -230,7 +230,7 @@ for (const chip of filterChips) {
 
 const PROJECT_DETAILS = {
   openlid: {
-    category: "01 · macOS / Swift",
+    category: "macOS / Swift",
     title: "OpenLid",
     summary:
       "A lightweight macOS utility that lets MacBooks stay awake and running cleanly with the lid closed—without needing an external display.",
@@ -246,7 +246,7 @@ const PROJECT_DETAILS = {
     ]
   },
   synapselab: {
-    category: "02 · Web & Python",
+    category: "Web & Python",
     title: "SynapseLab",
     summary:
       "An interactive 3D neural network visualizer paired with a live Python code lab designed to help students inspect forward passes visually.",
@@ -262,7 +262,7 @@ const PROJECT_DETAILS = {
     ]
   },
   animesenpai: {
-    category: "03 · Web app",
+    category: "Web app",
     title: "AnimeSenpai",
     summary:
       "An independent, ad-free anime discovery catalog, seasonal airing tracker, and personal watchlist powered by the live AniList GraphQL API.",
@@ -278,7 +278,7 @@ const PROJECT_DETAILS = {
     ]
   },
   "classroom-sync": {
-    category: "04 · Python & AI",
+    category: "Python & AI",
     title: "Classroom to Calendar Sync",
     summary:
       "Automated productivity pipeline connecting Google Classroom assignments directly to Google Calendar and Tasks with PDF deadline extraction.",
@@ -293,7 +293,7 @@ const PROJECT_DETAILS = {
     ]
   },
   "web-elements": {
-    category: "05 · Web toolkit",
+    category: "Web toolkit",
     title: "Web Elements",
     summary:
       "Zero-dependency floating web widgets tailored for indie developers and creators: direct 1-click UPI donations and native Web Share dialogs.",
@@ -309,7 +309,7 @@ const PROJECT_DETAILS = {
     ]
   },
   chibi: {
-    category: "06 · macOS / Swift",
+    category: "macOS / Swift",
     title: "Chibi Companion",
     summary:
       "An interactive desktop companion application for macOS combining SwiftUI views with native AppKit window management.",
